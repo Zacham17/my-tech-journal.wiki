@@ -1,3 +1,3 @@
 # Zach's Tech Journal
 ## Courses
-### [[SYS-140-01]]
+###* [[SYS-140-01]]
