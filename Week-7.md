@@ -1,1 +1,1 @@
-* 10/12/20 : [[[PC Purchase Lab]]: In this lab, I picked out some parts for an ideal PC, with a budget of $1000.
+* 10/12/20 : [[PC Purchase Lab]]: In this lab, I picked out some parts for an ideal PC, with a budget of $1000.
