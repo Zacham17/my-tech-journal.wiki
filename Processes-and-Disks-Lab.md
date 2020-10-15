@@ -35,11 +35,11 @@ Run Process Explorer with administrative rights in your Windows 10 VM. Answer th
 
 ** 2. Which Process is using the most memory (Private Bytes and Working Set combined)? How much of each?**
 
-	Chrome.exe is using the most memory. It is using 451,236K for Private Bytes, and is using 483,316K for Working Set.
+Chrome.exe is using the most memory. It is using 451,236K for Private Bytes, and is using 483,316K for Working Set.
 
  **3. What are “Private Bytes” and “Working Set?”  How are those relevant to the question in this assignment?**
 
-	Private Bytes is the amount of memory that the process is asking for to be reserved. The Working Set is the amount of memory that the process is actually using.
+Private Bytes is the amount of memory that the process is asking for to be reserved. The Working Set is the amount of memory that the process is actually using.
 
 **CITE the source(s) where you found the response to the question above.**
 
@@ -66,12 +66,12 @@ Be sure you have the text in bold below in your GitHub submission AND the answer
 **Autoruns**
 **1. Look through the entries.**
 **2. Click the Logon Tab. How many “Auto Entry” results do you see?**
-	13
+13
 **3. Look through all of the entries that startup at Logon. Find three to do some research on. What information can you find out about those processes after performing an online search?**
 
-	CCleaner Smart Cleaning: This is a feature of CCleaner. This can analyze files to see if there is any ‘junk’ taking up space, and can be removed.
-	Ibtusb: This is a driver. It is the Intel(R) Wireless Bluetooth(R) Filter driver.
-	IntcDAud: this is a windows driver. It is an intel audio driver. The full name is the Intel Display Audio Driver
+CCleaner Smart Cleaning: This is a feature of CCleaner. This can analyze files to see if there is any ‘junk’ taking up space, and can be removed.
+Ibtusb: This is a driver. It is the Intel(R) Wireless Bluetooth(R) Filter driver.
+IntcDAud: this is a windows driver. It is an intel audio driver. The full name is the Intel Display Audio Driver
 	
 
 NOTE: This is to help you start the process of learning to find out how to analyze your computer system.
@@ -91,7 +91,7 @@ https://www.file.net/process/intcdaud.sys.html
 I right clicked on the igfx(Intel Graphics Kernel Mode Driver). The options that appeared were, Delete, Copy, Jump to entry, Jump to Image, Verify Image, Check VirusTotal, Process explorer, search online, find, and properties. These option jump to entry brings you to a regedit entry. The jump to image option opens the file location . Verify Image does exactly that, and verifies the image. Check VirusTotal scans the file. ProcessExplorer shows the details in process explorer. Search online searches the process on the internet. Find lets you find a process. Properties shows the properties of the process.
 
  
- **5. Export the results of autoruns into a CSV file (you will need to download the commandline version of autoruns). Upload the CSV file as a separate file when you submit your link for this assignment**
+**5. Export the results of autoruns into a CSV file (you will need to download the commandline version of autoruns). Upload the CSV file as a separate file when you submit your link for this assignment**
 
 NOTE: Why is it important to save the data to a CSV file?  Comma-separated Values (CSV) provides a format that makes it easy to view the data in a spreadsheet so it can be sorted and searched.  CSV also provides a unified format to make it easy to parse using scripting and programming languages.  NOTE: Even though it is called “Comma-separated Values,” you can have the data separated by other values besides a comma.
 
@@ -118,7 +118,7 @@ and that will open the command prompt in the current directory to complete this 
 
 Paste the following line into the command prompt:**
  
-    du –c “c:\Program Files\*”
+du –c “c:\Program Files\*”
  
 **3. What information does this give you? How useful is this? Only handwritten submissions are required here. (1 point)**
 
