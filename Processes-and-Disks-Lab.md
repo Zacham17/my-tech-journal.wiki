@@ -27,14 +27,14 @@ Run Process Explorer with administrative rights in your Windows 10 VM. Answer th
 
 ## **Process Explorer**
 
-** 1. Which process (other than System Idle) is using the most CPU? (Click on the CPU tab to sort by the most used)  How much is it using?**
+**1. Which process (other than System Idle) is using the most CPU? (Click on the CPU tab to sort by the most used)  How much is it using?**
 
 **NOTE: This will change in real-time so use whatever is showing up the most often.**
 **NOTE: System Idle Process is **not** a real process.  It is how idle your Processor is on the system.**
 
 Chrome.exe is using the most CPU. It is using .82 of the CPU.
 
-** 2. Which Process is using the most memory (Private Bytes and Working Set combined)? How much of each?**
+**2. Which Process is using the most memory (Private Bytes and Working Set combined)? How much of each?**
 
 Chrome.exe is using the most memory. It is using 451,236K for Private Bytes, and is using 483,316K for Working Set.
 
