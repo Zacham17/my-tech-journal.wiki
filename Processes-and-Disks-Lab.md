@@ -1,29 +1,5 @@
 SYS140 - Week 7
 
-Instructions: (Follow instructions carefully!)
-
-
-Your submission will be in GitHub.  If you copy and paste the questions below with asterisks, it will automatically bold those questions for you.  
-
-Suggestion: put the questions and answers in a separate document and then post to a GitHub page when you are done.
-
-Reminder that the use of GitHub is so you can create a portfolio of your work and always have access to the information.  You’ll be using GitHub in other classes in this program the remainder of your academic career.
-Preparation 
-Login to your Windows 10 VM and use the AVG Secure Web Browser to download the tools for this lab.
-Download and run the tools and answer the questions for each tool. 
-The download site for SysInternals is https://docs.microsoft.com/en-us/sysinternals/.  You will have to navigate through the site to find each of the tools below.
-Objective
-
-In this lab you run some of the Windows Sysinternal tools dealing with processes, files and disks. Before running the tools you should read the pertinent sections in the Windows Sysinternals Administrators Reference Book (You will be prompted to enter your Champlain credentials to access the e-book).
-Processes
-Process Explorer
- 
-DISCUSSION: Sometimes it is necessary to look at what is happening with processes that are running on Windows.  Viewing the CPU processes and determining which ones are using the most memory is a very common task.  Some rogue malware may use a lot of CPU but those are the aggressive Fake AV and ransomware.  The malware written by professionals may not be so easily detected or use hardly any CPU.  Spambots can send dozens of emails in a few seconds without any noticeable performance problems.
-
-There have been times when an svchost.exe process was using 99% of the CPU at startup, but there were about 30 svchost processes running. How do you tell what is really going on? Process Explorer is a great tool to use.
-
-Run Process Explorer with administrative rights in your Windows 10 VM. Answer the following questions.  Be sure you have the text in bold below in your GitHub submission AND the answer underneath.
-
 
 ## **Process Explorer**
 
