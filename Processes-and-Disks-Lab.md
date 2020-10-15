@@ -91,19 +91,19 @@ Take a moment to look inside the file to see the formatting.
 
 
 
-## **DU **
+## **DU**
 ## **Preparation:**
 
 **1. Download DU from the sysinternals website**
 
-**2. Open the folder where you extracted the du program.  In the URL bar, type:
+**2. Open the folder where you extracted the du program.  In the URL bar, type:**
 
-cmd
-This is just one of the best CPUs on the market right now.
+**cmd**
+**This is just one of the best CPUs on the market right now.**
 
-and that will open the command prompt in the current directory to complete this lab.
+**and that will open the command prompt in the current directory to complete this lab.**
 
-Paste the following line into the command prompt:**
+**Paste the following line into the command prompt:**
  
 du –c “c:\Program Files\*”
  
