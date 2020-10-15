@@ -58,6 +58,7 @@ https://www.file.net/process/intcdaud.sys.html
 
 
 **4. Right-click on a startup entry. What options are available to you? What do they mean?  In the screenshot below, I did a right-click on the entry “Java” the questions “What do they mean?” is asking what the options in the context menu mean (“Delete”, “Copy”, etc.)**
+
 I right clicked on the igfx(Intel Graphics Kernel Mode Driver). The options that appeared were, Delete, Copy, Jump to entry, Jump to Image, Verify Image, Check VirusTotal, Process explorer, search online, find, and properties. These option jump to entry brings you to a regedit entry. The jump to image option opens the file location . Verify Image does exactly that, and verifies the image. Check VirusTotal scans the file. ProcessExplorer shows the details in process explorer. Search online searches the process on the internet. Find lets you find a process. Properties shows the properties of the process.
 
  
@@ -97,7 +98,9 @@ This provides the Path, CurrentFileCount, CurrentFileSize, FileCount, DirectoryC
 
 I don’t think this is more useful because nothing is shown other than the categories, but no numbers for any of the categories, so you don’t really learn anything from it. The command in general is useful though because you could use it to see which folders and files are taking up a lot of space on the hard drive.
 
-SUBMISSION SUMMARY:
+
+
+**SUBMISSION SUMMARY:**
     • Answers to questions #1 through #4 in ‘Processes’
     • Answer to questions #3 and #6 in ‘Autoruns’
     • CSV file from question #5 in ‘Autoruns.’  Upload it along with the link to your GitHub submission for this week.
