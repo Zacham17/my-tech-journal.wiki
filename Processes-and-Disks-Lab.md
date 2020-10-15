@@ -25,7 +25,7 @@ There have been times when an svchost.exe process was using 99% of the CPU at st
 Run Process Explorer with administrative rights in your Windows 10 VM. Answer the following questions.  Be sure you have the text in bold below in your GitHub submission AND the answer underneath.
 
 
-**Process Explorer**
+## **Process Explorer**
 
 ** 1. Which process (other than System Idle) is using the most CPU? (Click on the CPU tab to sort by the most used)  How much is it using?**
 **NOTE: This will change in real-time so use whatever is showing up the most often.**
@@ -63,7 +63,7 @@ Extract and run the Autoruns file (Autoruns64) and select the Everything Tab.
 
 Be sure you have the text in bold below in your GitHub submission AND the answer underneath. 
 
-**Autoruns**
+## **Autoruns**
 **1. Look through the entries.**
 **2. Click the Logon Tab. How many “Auto Entry” results do you see?**
 13
@@ -104,8 +104,8 @@ DISCUSSION: Have you ever found that your hard drive is running out of space and
 
 Be sure you have the text in bold below in your GitHub submission AND the answer underneath. 
 
-**DU **
-**Preparation:**
+## **DU **
+## **Preparation:**
 
 **1. Download DU from the sysinternals website**
 
