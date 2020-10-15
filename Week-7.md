@@ -1,1 +1,1 @@
-Nothing Here Yet ^.^
+* 10/15/20: [[Processes and Disks Lab]]: I used three utilities, Process Explorer, Autoruns, and Disk Usage(DU), to analyze my computer.
