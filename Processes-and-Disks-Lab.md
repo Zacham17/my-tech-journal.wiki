@@ -51,17 +51,6 @@ https://stackoverflow.com/questions/1984186/what-is-private-bytes-virtual-bytes-
 **4. What options does Process Explorer offer that Task Manager does not?**
 
 Process explorer offers the ability to show you the Signer, Version, Image Path, Company Name, Window Title, Session, Command Line, Comment, Autostart Location, VirusTotal, DEP Status, Integrity Level, if the program is virtualized, ASLR Enabled, UI Access, and Enterprise context of a process, which Task Manager doesn’t show.
-Autoruns
- 
-DISCUSSION: There are a lot of programs that autostart when you load Windows.  Some are required, but others are loaded by the manufacturer that you didn’t even know existed.
-
-Malware, the garden variety kind, will put itself into the startup folder so it can be reactivated on a reboot so this tool is useful for capturing that information..
-Preparation 
-Download Autoruns on your Windows 10 VM
-
-Extract and run the Autoruns file (Autoruns64) and select the Everything Tab.
-
-Be sure you have the text in bold below in your GitHub submission AND the answer underneath. 
 
 ## **Autoruns**
 **1. Look through the entries.**
@@ -98,11 +87,6 @@ NOTE: Why is it important to save the data to a CSV file?  Comma-separated Value
 Take a moment to look inside the file to see the formatting.
 
 
-Disk Utilities
- 
-DISCUSSION: Have you ever found that your hard drive is running out of space and you can’t figure out which directory is using the most data?  Du can come to your rescue, but you need to run it from the command prompt.
-
-Be sure you have the text in bold below in your GitHub submission AND the answer underneath. 
 
 ## **DU **
 ## **Preparation:**
