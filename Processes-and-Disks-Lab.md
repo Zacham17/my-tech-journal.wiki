@@ -68,8 +68,8 @@ Be sure you have the text in bold below in your GitHub submission AND the answer
 **2. Click the Logon Tab. How many “Auto Entry” results do you see?**
 	13
 **3. Look through all of the entries that startup at Logon. Find three to do some research on. What information can you find out about those processes after performing an online search?**
-	CCleaner Smart Cleaning: This is a feature of CCleaner. This can analyze files to see if there is any ‘junk’ taking up space, and can be removed.
 
+	CCleaner Smart Cleaning: This is a feature of CCleaner. This can analyze files to see if there is any ‘junk’ taking up space, and can be removed.
 	Ibtusb: This is a driver. It is the Intel(R) Wireless Bluetooth(R) Filter driver.
 	IntcDAud: this is a windows driver. It is an intel audio driver. The full name is the Intel Display Audio Driver
 	
