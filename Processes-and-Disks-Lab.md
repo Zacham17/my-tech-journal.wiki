@@ -28,7 +28,6 @@ Run Process Explorer with administrative rights in your Windows 10 VM. Answer th
 ## **Process Explorer**
 
 **1. Which process (other than System Idle) is using the most CPU? (Click on the CPU tab to sort by the most used)  How much is it using?**
-
 **NOTE: This will change in real-time so use whatever is showing up the most often.**
 **NOTE: System Idle Process is **not** a real process.  It is how idle your Processor is on the system.**
 
