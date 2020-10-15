@@ -56,6 +56,7 @@ Process explorer offers the ability to show you the Signer, Version, Image Path,
 **1. Look through the entries.**
 
 **2. Click the Logon Tab. How many “Auto Entry” results do you see?**
+
 13
 
 **3. Look through all of the entries that startup at Logon. Find three to do some research on. What information can you find out about those processes after performing an online search?**
