@@ -1,3 +1,7 @@
+These are notes that I took on the assigned sections of Chapter 14 in the A+ Textbook for week 8. This section contained information about operating systems, and the software of Operating Systems.
+
+
+
 ## **32-Bit VS. 64-Bit Operating Systems:**
 
 * The main difference between 32 and 64 bit OSs is the type of processors that can be supported
