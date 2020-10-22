@@ -31,7 +31,7 @@ These are notes that I took on the assigned sections of Chapter 14 in the A+ Tex
 * Setup errors and freezes: could be caused by insufficient disk space, RAM, or drivers
 * Drivers: divers may not be up to date to work with the updated software
 * Application Incompatibilities: Older applications may not work with updated OS
-* Data Loss: Backing up data can prevent this from happening.
+* Data Loss: Backing up data can prevent the loss of data. It is a good idea to back up data before doing an update.
 
 ## **Compatibility Concerns:**
 * **Software Compatibility:** refers to whether a particular application must be used with a specific CPU architecture. Compatibility can also be the ability of software to run on one or more operating systems or version of operating systems
