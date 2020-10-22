@@ -51,7 +51,8 @@ These are notes that I took on the assigned sections of Chapter 14 in the A+ Tex
 
 ## **Introduction to Windows Control Panel Utilities:**
 
-* **Control Panel:** configures all aspects of Windows; can be accessed from start button menu and in other ways.
+* **Control Panel:** configures all aspects of Windows; can be accessed from start button menu and in other ways. It contains many settings which can be changed.
+* You can also search for control panel in the Windows search bar.
 * Control Panel Categories Include:
   * System and Security
   * Network and Internet
@@ -62,12 +63,12 @@ These are notes that I took on the assigned sections of Chapter 14 in the A+ Tex
   * Appearance and Personalization
   * Clock, Language, and Region
   * Additional Options
-* Each category has more options contained within
+* Each category has more options contained within them. There are a lot of options and they can all be reached by accessing the control panel.
 
 ## **Windows Registry:**
 * **Registry:** a database in which every software and hardware configuration is stored
 * **User Profile:** contains configuration settings specific to a user; this is different between each user
-* The registry loads into RAM
+* The registry loads into RAM on startup
 * The registry is split into five subtrees
   * **Hkey_Local_Machine:** Global HArdware Configuration
   * **HKey_Users:** Keeps track of individual users and their preferences
