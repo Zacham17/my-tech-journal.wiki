@@ -26,12 +26,12 @@ These are notes that I took on the assigned sections of Chapter 14 in the A+ Tex
   * Performance and Reliability can decrease upon software reaching its end of life.
 
 ## **Update Concerns:**
-* Updating can cause potential issues:
-* Insufficient Hardware: Hardware may not be sufficient to run the newly updated software
-* Setup errors and freezes: could be caused by insufficient disk space, RAM, or drivers
-* Drivers: divers may not be up to date to work with the updated software
-* Application Incompatibilities: Older applications may not work with updated OS
-* Data Loss: Backing up data can prevent the loss of data. It is a good idea to back up data before doing an update.
+* Updating can cause potential issues such as:
+  * Insufficient Hardware: Hardware may not be sufficient to run the newly updated software
+  * Setup errors and freezes: could be caused by insufficient disk space, RAM, or drivers
+  * Driver Issues: divers may not be up to date to work with the updated software
+  * Application Incompatibilities: Older applications may not work with updated OS
+  * Data Loss: Backing up data can prevent the loss of data. It is a good idea to back up data before doing an update.
 
 ## **Compatibility Concerns:**
 * **Software Compatibility:** refers to whether a particular application must be used with a specific CPU architecture. Compatibility can also be the ability of software to run on one or more operating systems or version of operating systems
