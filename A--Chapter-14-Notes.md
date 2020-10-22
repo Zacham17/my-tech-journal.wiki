@@ -19,11 +19,11 @@ These are notes that I took on the assigned sections of Chapter 14 in the A+ Tex
 * **End of Life:** Software can reach ‘end of life’, which can mean the end of support from the vendor or the end of the software’s usefulness.
 * There can be issues when using a software that has reached its end of life
 * Some of the issues include:
-* **Security Threats:** The OS can become more vulnerable to security threats
-* **Software Incompatibility:** New applications may not be compatible with older operating systems
-* Compliance Issues
-* Operating Costs: Fixing bugs in older software costs a lot
-* Performance and Reliability can decrease
+  * **Security Threats:** The OS can become more vulnerable to security threats
+  * **Software Incompatibility:** New applications may not be compatible with older operating systems
+  * Compliance Issues
+  * Operating Costs: Fixing bugs in older software can cost a lot, so sometimes software is no longer being maintained after it reaches its end of life.
+  * Performance and Reliability can decrease upon software reaching its end of life.
 
 ## **Update Concerns:**
 * Updating can cause potential issues:
