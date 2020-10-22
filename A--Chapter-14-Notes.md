@@ -46,6 +46,7 @@ These are notes that I took on the assigned sections of Chapter 14 in the A+ Tex
 * **Library:** An automatic grouping for saving files
 * **Extension:** Added to a filename and can be two or more letters. Filename and extension are separated by a dot
 * Extensions are correlated with applications that can run files with the extension
+* There are very many different file extensions and each one denotes a different file type.
 
 
 
@@ -54,15 +55,15 @@ These are notes that I took on the assigned sections of Chapter 14 in the A+ Tex
 * **Control Panel:** configures all aspects of Windows; can be accessed from start button menu and in other ways. It contains many settings which can be changed.
 * You can also search for control panel in the Windows search bar.
 * Control Panel Categories Include:
-  * System and Security
-  * Network and Internet
-  * Hardware and Sound
-  * Programs
-  * Mobile PC
-  * User Accounts and Family Safety
-  * Appearance and Personalization
-  * Clock, Language, and Region
-  * Additional Options
+  * System and Security - contains options to manage system and security
+  * Network and Internet - contains internet and network options
+  * Hardware and Sound - Contains options to manage hardware and sound devices
+  * Programs - Provides options to manage Programs on the PC
+  * Mobile PC - Contains options for laptops
+  * User Accounts and Family Safety - Provides options to manage accounts and parental control
+  * Appearance and Personalization - Change the appearance of and personalize your system
+  * Clock, Language, and Region - Settings for date/time and the region and language
+  * Additional Options - Contains special utilities that are specific to the system.
 * Each category has more options contained within them. There are a lot of options and they can all be reached by accessing the control panel.
 
 ## **Windows Registry:**
