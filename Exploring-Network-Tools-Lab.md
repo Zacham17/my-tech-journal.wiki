@@ -1,4 +1,4 @@
-##Part 1: nslookup
+# Part 1: nslookup
 
 1. Click on the magnifying glass in the Windows taskbar and type ‘cmd’. Open the Command Prompt application that pops up.
 2. The command nslookup is used to find the IP address of a host and the hostname for an IP address.
