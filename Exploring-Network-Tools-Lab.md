@@ -23,13 +23,13 @@ Type **ping x.x.x.x** into your command prompt, replacing x.x.x.x with the Champ
 <pre>
 C:\Users\zachary.morris>ping 208.115.107.132
 
-Pinging 208.115.107.132 with 32 bytes of data:
-Reply from 208.115.107.132: bytes=32 time=164ms TTL=49
-Reply from 208.115.107.132: bytes=32 time=156ms TTL=49
-Reply from 208.115.107.132: bytes=32 time=125ms TTL=49
-Reply from 208.115.107.132: bytes=32 time=147ms TTL=49
+Pinging **208.115.107.132 with 32 bytes of data:
+Reply from **208.115.107.132: bytes=32 time=164ms TTL=49
+Reply from **208.115.107.132: bytes=32 time=156ms TTL=49
+Reply from **208.115.107.132: bytes=32 time=125ms TTL=49
+Reply from **208.115.107.132: bytes=32 time=147ms TTL=49
 
-Ping statistics for 208.115.107.132:
+Ping statistics for **208.115.107.132:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
     Minimum = 125ms, Maximum = 164ms, Average = 148ms
