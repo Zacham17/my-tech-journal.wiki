@@ -1,3 +1,5 @@
+These are notes that I took on the assigned sections of Chapter 13 in the A+ Textbook for week 9. This chapter contained information about networking.
+
 # Networking Overview:
 - A network is two or more devices that have the capability to communicate with one another and share resources
 - Types of Networks Include:
