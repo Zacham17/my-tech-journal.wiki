@@ -188,7 +188,7 @@ Change the Profile to Quick Scan.
 
 # Regular Scan
 Click the Scan menu and open a new Window. Set your target to the same range used above and set the Profile to Regular Scan.
-**SUBMISSION: What is the nmap command displayed in the Command window? **
+**SUBMISSION: What is the nmap command displayed in the Command window?**
 <pre>nmap 184.171.149.1-254</pre>
 
 **SUBMISSION: Click Scan and wait for your scan to complete. Provide a synopsis of your results including:**
@@ -201,7 +201,7 @@ Click the Scan menu and open a new Window. Set your target to the same range use
 **3) how long the scan took**
 <pre>84.31 seconds</pre>
 
-**4) The synopsis for this section must compare the results with the results from above and emphasize any differences. (What differences are there between this scan and the “Quick Scan.”) **
+**4) The synopsis for this section must compare the results with the results from above and emphasize any differences. (What differences are there between this scan and the “Quick Scan.”)**
 
 <pre>A regular scan takes longer than a quick scan, but a regular scan scans 1000 ports for each host, while a quick scan scans only 100 ports</pre>
 
@@ -224,7 +224,7 @@ The Intensive Scan Profile and Quick Scan Plus profile each do both Service and 
   
 
 
-**Quick Scan Plus **
+**Quick Scan Plus**
 
 | Command  |
 | ----------- |
