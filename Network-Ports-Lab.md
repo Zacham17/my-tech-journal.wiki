@@ -127,6 +127,7 @@ Nmap allows the usage of a range of IP address, where a range is specified with 
 192.168.1.33 - 192.168.1.62
 </pre>
 
+
 **SUBMISSION: If you were told the "SCOPE" of your scan is all hosts within the subnet: 192.168.4.0/255.255.255.0, what is the "Host Address Range" you are allowed to scan? Use http://www.subnet-calculator.com/ and enter the IP address and the "255.255.255.0" as the "Subnet Mask." List the range of IP addresses you can scan.**
 
 <pre>192.168.4.1 - 192.168.4.254</pre>
@@ -141,6 +142,7 @@ Start Zenmap and set the Target to the range of your network and set the “Prof
 
 **SUBMISSION: What is the nmap command displayed in the Command window?**
 <pre>nmap -sn 184.171.149.1-254</pre>
+
 
 **SUBMISSION: Look at the Nmap Options Summary Page. What does the option –sn specify?**
 <pre> -sn: Ping Scan - disable port scan</pre>
@@ -209,49 +211,36 @@ Click the Scan menu and open a new Window. Set your target to the same range use
 The Intensive Scan Profile and Quick Scan Plus profile each do both Service and OS detection although in different ways. 
 **SUBMISSION: Choose each of these profiles and record the nmap commands. Use the Options Summary Page to compare the options used by each.**
 **Intense Scan**
-Command
-nmap -T4 -A -v 184.171.149.1-254
--A option
--A: Enable OS detection, version detection, script scanning, and traceroute
 
 
--v option
--v: Increase verbosity level (use -vv or more for greater effect)
+| Command  |
+| ----------- |
+| nmap -T4 -A -v 184.171.149.1-254 |
+
+| -A option | -v option |
+| ----------- | ----------- |
+| Enable OS detection, version detection, script scanning, and traceroute  | Increase verbosity level (use -vv or more for greater effect)       |
+
+  
 
 
-Quick Scan Plus 
-Command
-nmap -sV -T4 -O -F --version-light 184.171.149.1-254
--sV option
--sV: Probe open ports to determine service/version info
--O option
--O: Enable OS detection
---version-light
---version-light: Limit to most likely probes (intensity 2)
+**Quick Scan Plus **
+
+| Command  |
+| ----------- |
+| nmap -sV -T4 -O -F --version-light 184.171.149.1-254 |
+
+| -sV option | -O option |--version-light |
+| ----------- | ----------- | ----------- |
+| Probe open ports to determine service/version info  | Enable OS detection  | Limit to most likely probes (intensity 2)     | 
 
 Click the Scan menu and open a new Window. Set your target to the same range used above and set the Profile to Quick Scan Plus 
 
 
 Click Scan and wait for your scan to complete.
-Which host on your network has the most network ports open?  (You may see more on your own hosts because you are scanning from it so exclude your system).
-None them have any open, the one with the most is my system.
-Why did we start this assignment with a ping scan first?
-Ping Scan shows the least amount of information
-SUBMISSION SUMMARY:
-Filled-in table from Exercise 1
-Scope questions from Exercise 1
-Ping Scan questions
-Ping Scan synopsis
-Quick Scan questions
-Quick Scan synopsis
-Regular Scan question
-Regular Scan synopsis
-Intense Scan Table
-Quick Scan Plus Table
-Submission questions from Service and OS Detection section
-Response to the two questions: 
-Which host on your network has the most network ports open?  (You may see more on your own hosts because you are scanning from it so exclude your system).
-Why did we start this assignment with a ping scan first?
+**Which host on your network has the most network ports open?  (You may see more on your own hosts because you are scanning from it so exclude your system).**
+<pre>None them have any open, the one with the most is my system.</pre>
 
-
+**Why did we start this assignment with a ping scan first?**
+<pre>Ping Scan shows the least amount of information</pre>
 
