@@ -242,6 +242,7 @@ Click the Scan menu and open a new Window. Set your target to the same range use
 
 
 Click Scan and wait for your scan to complete.
+
 **Which host on your network has the most network ports open?  (You may see more on your own hosts because you are scanning from it so exclude your system).**
 <pre>None them have any open, the one with the most is my system.</pre>
 
