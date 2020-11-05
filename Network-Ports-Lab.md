@@ -47,7 +47,7 @@ Nmap allows the usage of a range of IP address, where a range is specified with 
 <pre>192.168.4.1 - 192.168.4.254</pre>
 
 
-## Using ZenMap
+## Exercise 2: Using ZenMap
 
 Start Zenmap and set the Target to the range of your network and set the “Profile” to Ping Scan.  In the first submission, type in your IP and subnet mask into the website:  http://www.subnet-calculator.com/ to complete the rest of the lab.
 
@@ -73,7 +73,7 @@ Start Zenmap and set the Target to the range of your network and set the “Prof
 	<pre>2.69 Seconds</pre>
 
 
-## Quick Scan
+## Exercise 3: Quick Scan
 
 Change the Profile to Quick Scan.
 
@@ -100,7 +100,7 @@ Change the Profile to Quick Scan.
 
 <pre>The quick scan shows what ports are open , closed, or filtered for each host. It also says how many ports it isn’t showing and what their status is for each host that is up . The Ping scan doesn’t provide this much detail. It only shows whether the  host is up or down. Both quick scan and ping scan show the MAC address.</pre>
 
-# Regular Scan
+# Exercise 4: Regular Scan
 Click the Scan menu and open a new Window. Set your target to the same range used above and set the Profile to Regular Scan.
 **SUBMISSION: What is the nmap command displayed in the Command window?**
 <pre>nmap 184.171.149.1-254</pre>
@@ -121,7 +121,7 @@ Click the Scan menu and open a new Window. Set your target to the same range use
 <pre>A regular scan takes longer than a quick scan, but a regular scan scans 1000 ports for each host, while a quick scan scans only 100 ports</pre>
 
 
-## Service and OS Detection
+## Exercise 5: Service and OS Detection
 
 The Intensive Scan Profile and Quick Scan Plus profile each do both Service and OS detection although in different ways. 
 **SUBMISSION: Choose each of these profiles and record the nmap commands. Use the Options Summary Page to compare the options used by each.**
