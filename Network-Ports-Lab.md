@@ -212,7 +212,8 @@ Click the Scan menu and open a new Window. Set your target to the same range use
 
 The Intensive Scan Profile and Quick Scan Plus profile each do both Service and OS detection although in different ways. 
 **SUBMISSION: Choose each of these profiles and record the nmap commands. Use the Options Summary Page to compare the options used by each.**
-**Intense Scan**
+
+### **Intense Scan**
 
 
 | Command  |
@@ -226,7 +227,8 @@ The Intensive Scan Profile and Quick Scan Plus profile each do both Service and 
   
 
 
-**Quick Scan Plus**
+
+### **Quick Scan Plus**
 
 | Command  |
 | ----------- |
