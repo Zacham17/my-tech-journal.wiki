@@ -1,3 +1,4 @@
+
 ## Exercise 1: Network Information
 
 
@@ -192,6 +193,7 @@ Click the Scan menu and open a new Window. Set your target to the same range use
 <pre>nmap 184.171.149.1-254</pre>
 
 **SUBMISSION: Click Scan and wait for your scan to complete. Provide a synopsis of your results including:**
+
 **1) the number of hosts scanned**
 <pre>254</pre>
 
