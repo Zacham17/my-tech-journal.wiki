@@ -100,7 +100,7 @@ Change the Profile to Quick Scan.
 
 <pre>The quick scan shows what ports are open , closed, or filtered for each host. It also says how many ports it isn’t showing and what their status is for each host that is up . The Ping scan doesn’t provide this much detail. It only shows whether the  host is up or down. Both quick scan and ping scan show the MAC address.</pre>
 
-# Exercise 4: Regular Scan
+## Exercise 4: Regular Scan
 Click the Scan menu and open a new Window. Set your target to the same range used above and set the Profile to Regular Scan.
 **SUBMISSION: What is the nmap command displayed in the Command window?**
 <pre>nmap 184.171.149.1-254</pre>
