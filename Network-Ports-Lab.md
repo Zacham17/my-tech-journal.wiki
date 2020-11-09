@@ -160,5 +160,5 @@ Click Scan and wait for your scan to complete.
 <pre>None them, other than my own system, have any ports open, the one with the most ports open is my system.</pre>
 
 **Why did we start this assignment with a ping scan first?**
-<pre>Ping Scan shows the least amount of information</pre>
+<pre>Ping Scan shows the least amount of information. We started with what yielded the least information, and kept moving up in the amount of information that was provided by the command.</pre>
 
