@@ -144,3 +144,16 @@ Advanced Encryption Standard (AES) to improve security.
     - USB attaches to AP that provides configuration info
     - A button is pushed or clicked
     - RFID 
+
+
+# Guided Reading Questions:
+
+**1. Why would you boot into Safe Mode to run an antivirus scan?**
+You would run the antivirus scan in safe mode to see if the virus resides in the base files of the system, since  safe mode boots into a basic state.
+
+**2. Based on what you’ve learned about processes and how programs are managed in memory, is it a good idea or bad idea to restart a computer after a suspected infection?**
+It is a bad idea to restart a computer after a suspected infection, as this could remove any evidence of an infection, if it was stored in volatile memory. Restarting could also be what makes the virus begin working, which would not be good.
+
+
+**3. What is the native antivirus tool for Windows?  How does it compare to other antivirus products?**
+Windows Defender is the native antivirus tool for Windows. Compared to other antivirus products, it is reliable in defending a Windows system, but it it doesn't get at detailed and dive as deep as some of the premium antivirus software available.
