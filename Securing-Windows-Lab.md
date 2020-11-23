@@ -8,20 +8,10 @@ In this lab, you will walk through some simple ways to secure a Windows 10 insta
 
 These are the accounts at your disposal:
 - Ookie (Administrator)
-- Username: Ookie
-- Password: P4triots
 - Pokie (Administrator)
-- Username: Pokie
-- Password: Chocolate
 - Rocky (Standard Account)
-- Username: Rocky
-- Password: Peppermint
 - Rookie (Standard Account)
-- Username: Rookie
-- Password: Lollipop
 - Kooky (Bad Actor)
-- Username: Kooky
-- Password: Cookie
 
 Ookie and Pokie are the only administrators.  Rocky and Rookie are legit users.
 
