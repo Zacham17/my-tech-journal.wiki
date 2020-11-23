@@ -93,7 +93,7 @@ How do you know to look for it?  Keep in mind the usernames you see with shares.
 ![image](https://user-images.githubusercontent.com/70924115/99914177-a00a2480-2cc9-11eb-878f-a9b2c4be7353.png)
 
 What does the screenshot output show?
-<pre>The screenshot output shows all the shared files, but this time the C:\users\Ookie is no longer there.</pre>
+<pre>The screenshot output shows all the shared directories and files, but this time the C:\users\Ookie is no longer there.</pre>
 
 Do you know how to Set a password required to access the file share?
 1. Open File Explorer and locate the file share.
@@ -153,23 +153,24 @@ Do you know how to harden an Apache Web Server in case you need one?
 
 Do you know how to Disable Directory browsing?   Directory browsing could inadvertently expose sensitive documents or documents you don’t want the entire Internet to have access to.
 	
-Navigate to the web server’s root directory (C:\Apache24\htdocs), and create a directory “test” in this folder. (Right-Click => New => Folder and name it:  test
-Open a web browser and browse to http://localhost/test/. You should see a screen similar to the screenshot below. (NOTE: localhost is a name for your local computer.  It is has a default address of 127.0.0.1 which every computer has, though that IP is only accessible on your physical machine, meaning another person on the LAN cannot access it directly.
+- Navigate to the web server’s root directory (C:\Apache24\htdocs), and create a directory “test” in this folder. (Right-Click => New => Folder and name it:  test
+- Open a web browser and browse to http://localhost/test/. You should see a screen similar to the screenshot below. (NOTE: localhost is a name for your local computer.  It is has a default address of 127.0.0.1 which every computer has, though that IP is only accessible on your physical machine, meaning another person on the LAN cannot access it directly.
 
 
 **SUBMIT:** Take a screenshot of http://localhost/test/, and submit it as part of your lab. 
 ![image](https://user-images.githubusercontent.com/70924115/99914932-a77ffc80-2cce-11eb-82e3-8fb3fb160b0b.png)
 
 
-To disable directory browsing, return to the Apache directory (C:\Apache24).
-Open the httpd.txt file in the conf directory
-Search for <Directory “${SRVROOT}/htdocs”>
+To disable directory browsing:
+- Return to the Apache directory (C:\Apache24).
+- Open the httpd.txt file in the conf directory
+- Search for <Directory “${SRVROOT}/htdocs”>
 
-Change Options Indexes FollowSymLinks to Options None FollowSymLinks
+- Change Options Indexes FollowSymLinks to Options None FollowSymLinks
 
-Save and close the file
-Restart Apache from services
-Browse to http://localhost/test/
+- Save and close the file
+- Restart Apache from services
+- Browse to http://localhost/test/
 
 
 **SUBMIT:** Take a screenshot of what you see at http://localhost/test/ now, and submit it as part of your lab. 
@@ -178,36 +179,36 @@ Browse to http://localhost/test/
 ### Step 7: FTP Server
 Background Knowledge: FTP stands for File Transfer Protocol, an FTP server is a computer that sends files over the network. But this is a browsing machine only! We’re going to have to turn off this server.
 How to find an ftp server?
-Using the command mentioned earlier
 
-Search through the showed list and find the FileZilla Service. 
+Using the command mentioned earlier, search through the showed list and find the FileZilla Service. 
 
 This will show you where on the computer you can find the main .exe that is running the server. 
-How to Stop/Uninstall FileZilla
-Go to the location that you discovered earlier
 
-As you see above. If you double click on the Server, it will offer to stop the server, and at the bottom, you see the option to uninstall the service
+How to Stop/Uninstall FileZilla:
+- Go to the location that you discovered earlier
+
+- As you see above. If you double click on the Server, it will offer to stop the server, and at the bottom, you see the option to uninstall the service
 
 **SUBMIT:** Once you’ve uninstalled FileZilla, re-run the command from Step 1a. Take a screenshot of the results, and submit that as part of your lab. 
 ![image](https://user-images.githubusercontent.com/70924115/99914943-b36bbe80-2cce-11eb-8b8b-370525bda3a5.png)
 
 What does the screenshot output show?
-	The screenshot shows the output of the command, which shows file paths, but the FireZilla server is no longer there.
+<pre>The screenshot shows the output of the command, which shows file paths, but the FireZilla server is no longer on the list. This is because it was uninstalled.</pre>
 
 ### Step 8: Viewing Event Logs
 
 Background Knowledge: Event logs are basic logs that are analyzed and monitored for higher level “network intelligence.” They are used to monitor the ins-and-outs of a network. They allow the admin to see all that is happening, whether it be abnormal, malicious, or normal activity.
 How to view Event Logs?
-Open up Powershell ISE in administrator mode (Right click on powershell)
+- Open up Powershell ISE in administrator mode (Right click on powershell)
 
-Type Get-EventLog -List 
+- Type Get-EventLog -List 
 
-This will show all the different Event Logs that you can view.
+  - This will show all the different Event Logs that you can view.
 
 
-Type “Get-EventLog -LogName Security -Newest 30”, and run this command.
--LogName: Is the Log Category that we are viewing 
--Newest: Shows how many of the most recent logs you want to see
+- Type “Get-EventLog -LogName Security -Newest 30”, and run this command.
+  - -LogName: Is the Log Category that we are viewing 
+  - -Newest: Shows how many of the most recent logs you want to see
 
 **SUBMIT:** Take a screenshot of the results of this command, and submit it as part of your lab. 
 ![image](https://user-images.githubusercontent.com/70924115/99914949-ba92cc80-2cce-11eb-8f66-46db25567012.png)
@@ -219,13 +220,13 @@ A good practice is to rename the administrator and guest account.  Be sure it is
 Some exploits will take advantage of the fact that the Administrator accounts are left to their defaults on systems so this can help slow down an attack or prevent it from escalating privileges.
 
 How can you change an account’s name?
-Go to https://www.top-password.com/blog/rename-windows-local-administrator-or-guest-account/ , and use Method 1 to change the name of the administrator account.
+- Go to https://www.top-password.com/blog/rename-windows-local-administrator-or-guest-account/ , and use Method 1 to change the name of the administrator account.
 
 **SUBMIT:** Take a screenshot showing the results of the wmic command you ran, and submit this as part of your lab. 
 ![image](https://user-images.githubusercontent.com/70924115/99914967-d5654100-2cce-11eb-8587-4bbbe8d6b47b.png)
 
 What does the screenshot output show?
-The output shows that the command successfully changed the name of the Administrator
+<pre>The output shows that the command successfully changed the name of the Administrator to what I chose, which was "TheChosenOne"</pre>
 
 
 ### Step 10: Install Ninite and download Chrome and AVG. 
@@ -238,16 +239,12 @@ The user will also need PWGen and VLC which should be installed to a folder to a
 
 ### Step 11:  Ensure Ookie and Pokie are the only administrators:
 
-https://winaero.com/blog/add-remove-user-group-windows-10/
+Use the website, https://winaero.com/blog/add-remove-user-group-windows-10/
 
 **SUBMIT:**
 
 **What steps did you take to modify users in the Administrator group?**
-I entered Local Users and Groups and modified the Administrators group to remove the “champlain” user. The Administrator user, which I had renamed “TheChosenOne” was unable to be removed, which I assume is because it is the built-in administrator.
-
-
-
-
+<pre>I entered Local Users and Groups and modified the Administrators group to remove the “champlain” user. The Administrator user, which I had renamed “TheChosenOne” was unable to be removed, which I assume is because it is the built-in administrator.</pre>
 
 
 
@@ -258,7 +255,5 @@ Provide a screenshot showing the results of the command: net localgroup Administ
 
 
 
-
-
 What does the screenshot output show?
-The output shows what users are currently a part of the Administrators group.
+<pre>The output shows which users users are currently a part of the Administrators group.</pre>
