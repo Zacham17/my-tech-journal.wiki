@@ -22,7 +22,7 @@ Commands that I used in this lab were, ipconfig, ping, tracert, and nslookup.
 
 **ping:** Type “ping” followed by a space and then the address you want to ping. Ex. ping 8.8.8.8
 
-**tracert:** Type “tracert” followed by a space and then the address you want to find how many hops it takes to get to. Ex. tracert 8.8.8.8
+**tracert:** Type “tracert” followed by a space and then the address you want to find how many hops it takes to get to. Ex. tracert 8.8.8.8 or tracert www.google.com
 
 **nslookup:** Type “nslookup” followed by a space and then the address you want to find the DNS information of. Ex. ping www.google.com
 
