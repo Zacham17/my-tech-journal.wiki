@@ -1,6 +1,6 @@
 # Lab Summary
 
-- In this lab, I used command-line tools to test network connectivity on my Champlain laptop as well as collect some information about the network I am - connected to and the laptop I am using. 
+In this lab, I used command-line tools to test network connectivity on my Champlain laptop as well as collect some information about the network I am - connected to and the laptop I am using. 
 
 
 - Commands that I used in this lab and found useful were, ipconfig, ping, tracert, and nslookup.
