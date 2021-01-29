@@ -29,4 +29,4 @@ I didn't run into any difficulty during this lab, as it was very basic and I hav
 
 
 ### **Document how you open a command prompt on Windows.**
-You can open a command prompt on windows by typing "cmd" into the search bar or just searching for it using the search bar.
+You can open a command prompt in multiple ways on windows, but I usually do it by typing "cmd" into the search bar or just searching for it using the search bar.
