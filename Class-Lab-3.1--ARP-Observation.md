@@ -1,6 +1,6 @@
 # Summary
 
-In this Lab, I used Wireshark to capture ARP requests and replies. This lab helped me 
+In this Lab, I used Wireshark to capture ARP requests and replies. This lab helped me understand more about arp requests and how they are performed and carried out. 
 
 ***
 
