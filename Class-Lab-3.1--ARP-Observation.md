@@ -1,19 +1,24 @@
 # Summary
 
-In this Lab, I used Wireshark to capture ARP requests and replies.
+In this Lab, I used Wireshark to capture ARP requests and replies. This lab helped me 
 
 ***
 
 
 ## Useful Commands/Instructions
-- The ping command was useful in this lab for capturing ICMP requests and replies in Wireshark.
-- Wireshark was a useful tool in this lab as it captures packets coming into and out of the NIC.
+- The ping command was useful in this lab for triggering an ARP request
+- The arp command was also useful. 
+  - arp -a: Shows the arp cache
+  - arp -d: dumps the arp cache.
+- Wireshark was a useful tool in this lab as it captured the ARP request and reply in the lab.
 
 ## Problems I Ran Into
-- Since I am on the Champlain Wi-Fi network, the ping command to the default gateway was unable to successfully execute, resulting in a request timed out, so only request packets were recorded in Wireshark for that ping. There wasn't anything that could be done to fix this, so all that needed to be recorded for that portion of the lab was the information for the requests.
+- I didn't run into any problems or issues during this lab.
 
 
 
 ## Useful Information/Lab Specifics
-- Wireshark is network analyzer that can be used to monitor your network traffic on the device you are using. It also tells you information about the packets that it captures. To use it with ping, you start capturing, then execute the ping command, then stop capturing. 
-- The way that I think ping work is, when you ping a device, your device sends four packets to the destination IP address, that destination replies to each packet it receives by sending a packet back to the sender.
+- To open an admin command prompt, you can search cmd in the search bar and then right click on the command prompt and select "Run as Administrator"
+- You can dump your arp cache by typing "arp -d" or "netsh interface ip delete arpcache" into the command prompt.
+- Wireshark is an overall useful tool for capturing packets that travel to and from your device. In this lab, I learned more about how much information Wireshark tells you from the packets is captures. I also found out how to change the colors of different protocols, to make it easier to find what you are looking for
+- To change colors in Wireshark, go to view>colorizing rules and then customize the colors to your needs.
