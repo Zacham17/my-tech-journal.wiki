@@ -4,7 +4,7 @@ In this Lab, I configured a small network in packet tracer, setting up 3 worksta
 
 ***
 
-### Useful Commands/Deliverable 6
+## Useful Commands/Deliverable 6
 [[CISCO CLI/Console Commands]]
 
 ## Useful Commands/Instructions
