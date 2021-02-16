@@ -1,6 +1,6 @@
 # Summary
 
-In this Lab, I configured a small network in packet tracer, setting up 3 workstations and a multi-layer switch, and then using simulation mode to see the pinging process between two workstations over the switch.
+In this Lab, I configured a small network in packet tracer, setting up 4 workstations and a switch, and then using simulation mode to see the process of an arp request.
 
 ***
 
@@ -8,14 +8,12 @@ In this Lab, I configured a small network in packet tracer, setting up 3 worksta
 [[CISCO CLI/Console Commands]]
 
 ## Useful Commands/Instructions
-- The ping command was useful in this lab for testing connectivity between two PCs.
-- Cisco Packet Tracer was a useful tool in this lab as it was used in simulating a network and showing the process of the ping.
-- If you are not using the auto-select connection type, you are able to pick what port to connect to on the device you have selected.
+- The ping command was useful in this lab for testing connectivity between two PCs, as well as for triggering an ARP request.
+- Cisco Packet Tracer was a useful tool in this lab as it was used in simulating a network and showing the process of an ARP request.
+- You can get admin on the switch CLI in Packet Tracer by typing '''enable''' or '''en''' for short
 
 ## Problems I Ran Into
 - I didn't run into any problems or issues during this lab.
 
 
-
-## Tech Journal Questions
 
