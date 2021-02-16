@@ -26,9 +26,12 @@ You set the gateway address on a workstation in packet tracer by clicking on the
 To set the IP and subnet mask on different interfaces of a multilayer switch, you click on the switch and navigate to the config tab. You can then select one of the FastEthernet interfaces to change the IP and subnet mask of. Keep in mind, that in order for the options to change the IP and subnet mask to appear, the port must be connected to a device.
 
 
+
 **How do you enter simulation mode in Packet Tracer?**
 
 You can enter simulation mode by clicking on the simulation button at the bottom right of the packet tracer window.
+
+
 
 
 **How do you set which types of packets you want to see in Simulation Mode?**
