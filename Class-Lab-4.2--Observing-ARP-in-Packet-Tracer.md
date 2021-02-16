@@ -4,7 +4,8 @@ In this Lab, I configured a small network in packet tracer, setting up 3 worksta
 
 ***
 
-### [[CISCO CLI/Console Commands]]
+### Useful Commands/Deliverable 6
+[[CISCO CLI/Console Commands]]
 
 ## Useful Commands/Instructions
 - The ping command was useful in this lab for testing connectivity between two PCs.
