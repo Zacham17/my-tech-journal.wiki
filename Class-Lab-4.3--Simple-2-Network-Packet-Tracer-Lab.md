@@ -11,7 +11,7 @@ In this Lab, I configured two small connected networks in packet tracer, using a
 - If you are not using the auto-select connection type, you are able to pick what port to connect to on the device you have selected.
 
 ## Problems I Ran Into
-- When trying to ping the server, the request kept timing out, but I quickly realized that the ports on the router were not turned on. I turned the ports on, and the ping was working perfectly.
+- When trying to ping the server at first, the request kept timing out, but I quickly realized that the ports on the router were not turned on. I turned the ports on, and the ping was working perfectly.
 
 
 
