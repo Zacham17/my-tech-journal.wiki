@@ -6,6 +6,7 @@ In this Lab, I used Wireshark to capture ARP requests and replies. This lab help
 
 
 ## Useful Commands/Instructions
+- The ipconfig command is useful for finding out information such as IP and MAC address
 - The ping command was useful in this lab for triggering an ARP request
 - The arp command was also useful. 
   - arp -a: Shows the arp cache
