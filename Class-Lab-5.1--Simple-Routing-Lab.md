@@ -17,11 +17,18 @@ In this Lab, I configured a small network consisting of 3 PCs connected to a rou
 
 ## Tech Journal Questions: Deliverable 6
 **How did you connect to the edge router?**
+
 I had to add an ethernet interface to the router, and then I used crossover cable to connect the PCs to the router. I then set the default gateway on each PC to its corresponding port on the router.
  
+***
+
 **How did you configure the interfaces on your edge router?**
+
 I entered the config tab, and for each FA interface that I have a PC connected to, I changed the IP address.
 
+***
+
 **How do you use a sniffer in Packet Tracer?**
+
 You use a packet sniffer in Packet Tracer by placing it between two devices that you want to collect traffic from, and then you connect each device that you put the sniffer between to the sniffer. 
 
