@@ -15,7 +15,7 @@ In this Lab, I configured a small network consisting of 3 PCs connected to a rou
 - It took me a little bit to remember that I could add interfaces to the router so I had trouble figuring out how to connect 3 devices to a router with only 2 Fast Ethernet ports, but I eventually remembered that I was able to just add another one.
 
 
-## Tech Journal Questions: Deliverable 4
+## Tech Journal Questions: Deliverable 6
 **How did you connect to the edge router?**
 I had to add an ethernet interface to the router, and then I used crossover cable to connect the PCs to the router. I then set the default gateway on each PC to its corresponding port on the router.
  
