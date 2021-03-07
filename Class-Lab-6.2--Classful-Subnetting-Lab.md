@@ -1,6 +1,6 @@
 # Summary
 
-In this Lab, I configured a small recreation of the Champlain network and its subnetworks using classful subnetting. This lab helped me learn more about setting up networks using classful subnetting and I learned more about using 
+In this Lab, I configured a small recreation of the Champlain network and its subnetworks using classful subnetting. This lab helped me learn more about setting up networks using classful subnetting and I learned more about using packet tracer
 ***
 
 
