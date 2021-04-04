@@ -16,3 +16,16 @@ This page contains commands I used in CISCO packet tracer, and some information 
 
 
 **```arp -a```**: This command can be used to show the arp cache of a device. I used this command on workstations in Lab 4.2.
+
+
+**```configure terminal```**: This command is used to enter the configuration of the router.
+
+
+**```router rip```**: This command is used to enter RIP configuration of the router.
+
+
+**```version 2```**: This command can be used after the ```router rip``` command to specify the use of RIP version 2.
+
+**```network```**: This command is used to specify the network for RIP to point to. The use is ```network x.x.x.x```
+
+**```show ip route```**: This command shows a table of networks that the router is connected to.
