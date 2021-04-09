@@ -1,13 +1,12 @@
 # Summary
-In this lab, I configured RIPv2 in packet tracer across 3 interconnected routers. 
+In this lab, I configured four different VLANs in packet tracer, simulating four floors and four departments, with one computer for each department on each floor. I used port based VLANs.
 
 # New things I learned
-- In this lab, I learned about how to configure RIP using the command line of a router.
-  - Commands I used are here: [[CISCO CLI Console Commands]]
-- RIPv2 is a way to allow routers to connect to other networks without having to use static routing. 
-- RIPv2 also uses a metric to determine the optimal path for data to travel in order to reach its destination.
+- In this lab, I learned about how to configure port based VLANS using switches.
+  - You can set up VLANs in the configuration of a switch, as manually assign ports to a VLAN
+  - You can also set up Trunk ports for the VLAN that connect to all the VLANs
+- Setting up VLANs is a good way to split up a network into different part. It can also control what has access to what.
 
 # Problems/Issues
-- For this lab, I didn’t run into any problems. It was a straightforward lab, and I had no issues. There was no troubleshooting necessary
-
+- For this lab, I didn’t run into any problems. The only troubleshooting that I did was that I used DHCP for the computers to save time while I was taking the quiz.
 
