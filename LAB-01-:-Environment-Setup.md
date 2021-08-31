@@ -1,1 +1,1 @@
-LOREM IPSUM DOLAR SOLET
+In this environment setup lab, I configured a firewall virtual machine and a workstation virtual machine along with network adapters to use with them.
