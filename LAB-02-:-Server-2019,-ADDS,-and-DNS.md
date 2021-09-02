@@ -1,4 +1,4 @@
-## Summary
+## Brief Summary
 * In this lab, I used a virtual machine with Windows Server 2019 to install and configure DNS and Active Directory services to use with the firewall and workstation virtual machines.
 ## Notes
 * Lorem Ipsum
