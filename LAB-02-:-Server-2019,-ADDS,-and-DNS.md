@@ -4,7 +4,7 @@
 * Commands Used:
   * ```whoami```: Displays the current user 
   * ```hostname```: Displays the hostname of of the machine you are on
-  * ```ping```: Sends packets to a destination to test the connection
+  * ```ping```: Sends packets to a destination address to test the connection
   * ```nslookup```: Is used to query the DNS service. It can be used to obtain the domain name attached to an IP address.
 ## New Terms/Steps
 * I have worked with Windows Server 2019, DNS, and Active Directory before, so not much was new to me regarding those.
