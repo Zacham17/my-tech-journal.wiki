@@ -3,9 +3,9 @@
 ## Notes
 * I configured Active Directory Domain Services(ADDS) and DNS
 * I set the domain up as a forest.
-* I used Active Directory Users and Groups to configure an administrative user in the domain and a basic user in the domain.
-* I connected the Workstation VM to the domain and logged in as the users that I created on the domain successfully.
-* I was able to ping the domain and use nslookup to resolve hostnames.
+* I used Active Directory Users and Computers to configure an administrative user in the domain and a basic user in the domain.
+* I connected the Workstation VM to the domain and logged in as the users that I created on the domain successfully. I also made sure to configure the workstation's network settings to use the DNS IP I set when setting up DNS on the server VM.
+* I was able to ```ping``` the domain and the firewall form the workstation and I used ```nslookup``` to resolve hostnames.
 * Commands Used:
   * ```whoami```: Displays the current user 
   * ```hostname```: Displays the hostname of of the machine you are on
