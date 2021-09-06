@@ -1,1 +1,3 @@
-Hello
+# LABS
+* ### [[LAB 01 : Environment Setup]]
+* ### [[LAB 02 : Server 2019, ADDS, and DNS]]
