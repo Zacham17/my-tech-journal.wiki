@@ -2,3 +2,4 @@
 * ### [[LAB 01 : Environment Setup]]
 * ### [[LAB 02 : Server 2019, ADDS, and DNS]]
 * ### [[Introduction to Linux Lab]]
+* ### [[Set Up DHCP Lab]]
