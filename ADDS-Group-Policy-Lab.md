@@ -13,6 +13,7 @@
 I actually did similar labs to this one in high school, so I already knew a decent amount of what I  did in this lab with Active Directory and GPOs. 
 * Something new that I did learn was how to update the group policy on the workstation using the ```gpupdate /force``` command. 
 * Something else new to me in this lab was using the ```gpresult /scope computer /r``` command to display the applied group policy objects. 
+* A question I have about the lab is: "If a group policy setting doesn’t exist, is there a way to create a new customized setting to do what you want?"
 
 
 
