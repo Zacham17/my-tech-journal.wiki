@@ -6,3 +6,4 @@
 * ### [[ADDS Group Policy Lab]]
 * ### [[Week 4 Network Rebuild Preparation]]
 * ### [[A Deeper Look at DNS Lab]]
+* ### [[Server Core, Second AD, and RSAT Lab]]
