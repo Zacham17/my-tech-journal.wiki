@@ -33,5 +33,6 @@ login_process_size = 64
 * IMAP is Internet message access protocol. It lets you log into different email clients or webmail interfaces and view the same emails. It also stores email on the server instead of having to download them onto your computer. It uses port 143.
 * POP3 stands for Post Office Protocol. It allows you to download emails from your inbox  onto your computer and then the emails are removed from the mail server. It uses port 110.
 * The command ```ps -ef``` is used to list all the running processes on the system.
+* An MX(Mail Exchange) Record is necessary for the delivery of email to an address.
 
 
