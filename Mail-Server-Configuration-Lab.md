@@ -35,4 +35,8 @@ login_process_size = 64
 * The command ```ps -ef``` is used to list all the running processes on the system.
 * An MX(Mail Exchange) Record is necessary for the delivery of email to an address.
 
+## Questions
+The following are questions that I had during the lab:
+* What is the benefit to using both POP3 and IMAP services on the mail server instead of just one, and is it necessary?
+* Qill emails just appear in the \\Maildr directory or will emails be received somewhere else?
 
