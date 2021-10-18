@@ -1,7 +1,4 @@
 ## Brief Summary
 
-## Notes
-
-## New Terms/Steps
-
-## Deliverable 3: The Code
+## How To Create a Scheduled Task
+Here are steps for how to schedule a task in windows using the task scheduler program.
