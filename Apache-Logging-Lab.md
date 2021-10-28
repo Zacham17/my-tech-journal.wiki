@@ -1,4 +1,14 @@
+## Brief Summary
+In this lab, I viewed the access logs file for the Apache web server and interpreted what I saw.
 
+## Useful Notes/Tips
+* The apache access log file location is /var/log/httpd/access_log
+* This files contains logs for each time a request is made to the web server
+
+
+## Tables
+Below are two tables explaining the information fields shown in the access log file. There is one table showing a successful URL request and one table showing an unsuccessful URL request.
+NOTE: There were some fields in my log file that we filled with "-". This means that the requested piece of information was not available.
 
 ### Successful URL
 | Field Value | Field Name|
