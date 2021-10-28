@@ -13,3 +13,4 @@
 * ### [[DHCP Is Down Lab]]
 * ### [[Apache Web Server Lab]]
 * ### [[Linux Domain Join Lab]]
+* ### [[Apache Logging Lab]]
