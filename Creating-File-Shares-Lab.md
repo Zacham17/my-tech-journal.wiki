@@ -26,6 +26,10 @@ In this lab, I set up a file server and created shared drives among users in the
 * After configuring this GPO, each user had their own home drive that they could access use.
 * Note: If changes didn't take place immediately after I created a GPO, I ran the command ```gpudate /force``` 
 
+### Resources I Used:
+* I mainly used one resource in this lab, and it was [this website](https://www.terminalworks.com/blog/post/2017/12/28/windows-file-server-2016-map-network-drive-for-users-and-group-drive-using-gpo1)
+* I also worked a good amount with classmates on this lab. There was a lot of collaboration on finding good resources to use.
+
 
 
 
