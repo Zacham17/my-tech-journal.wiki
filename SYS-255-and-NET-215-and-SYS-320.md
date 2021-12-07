@@ -16,3 +16,4 @@
 * ### [[Apache Logging Lab]]
 * ### [[Creating File Shares Lab]]
 * ### [[Stunnel Lab]]
+* ### [[Ansible Lab]]
