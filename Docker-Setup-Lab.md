@@ -80,5 +80,60 @@ Output
   - The -P option publishes all exposed ports to the host interfaces.
 
 ## Docker Networking
+- Use the command ```docker ps``` to see container information
+- You should see a port number in the output. Remember this port.
+- You can access your container in a browser, by typing the ip address of the host system followed by the port number from the previous step to view the docker container program. Ex: http://1.2.3.4:4321
+
+## Stopping the Docker Testapp:
+- In the output for the ```docker ps``` command, you should see a name. 
+- To stop the Docker Testapp, use the command ```docker stop NAME``` and replace NAME with the name in the output from ```docker ps```
+
+## Dockerized Wordpress:
+- Create an empty project directory. I did this using the command ```mkdir my_wordpress```. Furture commands on this page will reflect how I named the directory.
+- Change into your project directory using ```cd my_wordpress```
+- Create a docker-compose.yml file that starts your WordPress blog and a separate MySQL instance with volume mounts for data persistence. This can be done simply by using ```vi docker-compose.yml```
+- Configure the file as follows:
+```
+version: "3.9"
+    
+services:
+  db:
+    image: mysql:5.7
+    volumes:
+      - db_data:/var/lib/mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: somewordpress
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+    
+  wordpress:
+    depends_on:
+      - db
+    image: wordpress:latest
+    volumes:
+      - wordpress_data:/var/www/html
+    ports:
+      - "8000:80"
+    restart: always
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+volumes:
+  db_data: {}
+  wordpress_data: {}
+```
+- Note: WordPress Multisite works only on ports 80 and 443.
+- To begin building the project, run ```docker-compose up -d``` from your project directory to run docker-compose up in detached mode, pulls the needed Docker images, and starts the WordPress and database containers.
+- Now you may access the WordPress multisite from a browser. Do this by typing 
+ the hostname of the host system followed by the port number used by WordPress multisite, which should be 8000. Ex. http://localhost:8000
+- Follow the on-screen directions and fill out the appropriate information to install WordPress.
+
+# WordPress Multisite Shutdown and cleanup
+- The command ```docker-compose down``` removes the containers and default network, but preserves your WordPress database.
+- The command ```docker-compose down --volumes``` removes the containers, default network, and the WordPress database.
 
 
