@@ -1,4 +1,5 @@
 # Summary
+In this Lab, I installed SNMP services on servers across my virtual network.
 
 ## Configuring SNMP on PfSense:
 * On a browser, navigate to the PfSense firewall configuration page.
