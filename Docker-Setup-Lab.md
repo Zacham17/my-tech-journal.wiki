@@ -68,4 +68,17 @@ Output
 - You can run the docker Hello-world application using the command ```docker run hello-world```
 
 ## Install Docker-Compose
+- Download the 1.27.4 release and save the executable file at /usr/local/bin/docker-compose using the command, ```sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose``
+- Set permissions on the file so that it is executable using the command ```sudo chmod +x /usr/local/bin/docker-compose```
+- Run ```docker-compose --version``` to verify the installation was successful
+
+## Practice using Docker
+- Use the following command to pull down and Arch Linux Based docker image, invoke it in a  container, and run /bin/echo "HELLO SYS265 SNOWY DAYS": ```docker run --rm archlinux:latest /bin/echo "HELLO SYS265 SNOWY DAYS"```
+- You can see the downloaded docker images using the command ```docker images```
+- Pull down the image, application and dependencies associated with a simple python web application using the command, ```docker run -d -P training/webapp python app.py```
+  - The -d stands for detached and it starts the container in detached mode, which means that the container started in detached mode will exit when the root process used to run the container exits.
+  - The -P option publishes all exposed ports to the host interfaces.
+
+## Docker Networking
+
 
