@@ -43,6 +43,11 @@ The following steps will describe how to write a bash shell script that creates 
 - Create a .sh file. I used vi to do this. My file is called secure-ssh.sh. I used the command ```vi secure-ssh.sh```
 - You then need to write in commands to automate the process of creating a user, but also make sure that when a user already exists, it can't be created again. This can be done using conditional statements and a parameter for the user
 - You can see my code [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/linux/centos7/secure-ssh.sh)
+  - This script creates ask for a username and creates a user and home directory using that user name.
+
+## Logging in with your created users
+- On a seperate system from the one with the .sh script, use the following command to log in without a password, ```ssh USER@HOST```, and replace USER with a user that was created by your script and HOST with the hostname or IP address of the system that the .sh script is on
+  - Ex: ```ssh testuser1@docker01-morris``` | my user is testuser1 and my host is docker01-morris
 
 
 
