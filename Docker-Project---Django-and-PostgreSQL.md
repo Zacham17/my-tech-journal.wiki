@@ -97,9 +97,28 @@ from django.shortcuts import render
 def hello_world(request):
     return render(request, 'hello_world.html', {})
 ```
-[HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/hello_world/views.py) is a link to the views.ps file
+[HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/hello_world/views.py) is a link to the views.py file
 
 6. Create a templates directory within the hello_world directory
+7. In the templates directory, create a file called hello_world.html and edit it to contain HTML code for a webpage. An example HTML file can be found [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/hello_world/templates/hello_world.html)
+
+8. Navigate back to the Django project directory within the root project directory. It should be Django_PostgreSQL/Django_PostgreSQL/
+9. Edit the urls.py file to include URL configuration for the hello_world app. The file should look like this:
+```
+from django.contrib import admin
+from django.urls import path, include
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('', include('hello_world.urls')),
+]
+```
+[HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/Django_PostgreSQL/urls.py) is a link to the urls.py file
+10. Navigate back to the root project directory
+11. Start the docker containers: ```docker-compose start```
+12. On the remote system browse to the IP address of the host system, using the port that Django is listening on. You should now see your newly created web page instead of the default Django page.
+
+If you've made it here, then CONGRATULATIONS!!!! You have successfully completed the project!!
 
 
 
