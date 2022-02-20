@@ -60,12 +60,15 @@ ALLOWED_HOSTS = ['10.0.5.12']
 Note: An alternative command to use here is ```docker-compose start```. Using start lets you freely use the host system while the container is running. To stop the running docker containers, use the command ```docker-compose stop```
 
 3. While the docker containers for Django and Postgres are running, go to a web browser on a remote system and enter the ip address of the host system which the docker containers are on, along with the port the Django container is listening on to see the default Django web page. You can double check the port using the command ```docker ps```
+
 Ex: https://10.0.5.12:8000
 
 4. Finally, back on the host system, add an admin user for Django using the command ```docker exec -it CONTAINER_ID python manage.py createsuperuser```, while the docker containers are running, and replace CONTAINER_ID with the container ID that is displayed by ```docker ps```. You will be prompted to enter credentials. 
 
 5. Go back to the browser on the remote system and add /admin to the end of the URL.
+
 Ex. https://10.0.5.12:8000/admin
+
 You should now be on the admin login.
 
 6. Login using the credentials you entered in step 4 of this section. You should see a users and groups manager if done successfully.
