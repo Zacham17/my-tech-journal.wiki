@@ -81,7 +81,8 @@ CONGRATULATIONS! You have successfully containerized Django and PostgreSQL
 2. From the project root directory, run the command ```python manage.py startapp hello_world``` to create a Django app called hello_world
 This creates a directory called "hello_world", which contains several files
 3. Edit the settings.py file once and navigate to the INSTALLED_APPS list. Add 'hello_world' to the list. It should look similar to this:
-```INSTALLED_APPS = [
+```
+INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
