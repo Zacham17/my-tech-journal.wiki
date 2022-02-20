@@ -45,24 +45,65 @@ DATABASES = {
 ```
 The full settings.py file is located [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/Django_PostgreSQL/settings.py)
 
-5. Run the
-6. Check for file changes using the command ```docker-compose run web python manage.py makemigrations```. You should see "no changes detected" as an output.
-7. Type the command ```docker-compose run web python manage.py makemigrations``` to apply changes.
+5. Check for file changes using the command ```docker-compose run web python manage.py makemigrations```. You should see "no changes detected" as an output.
+6. Type the command ```docker-compose run web python manage.py makemigrations``` to apply changes.
 
-8. Navigate to the settings.py file once more and find the "ALLOWED_HOSTS" variable. Inside the brackets, enter the IP address of the host system. It should look similar to the example below
+7. Navigate to the settings.py file once more and find the "ALLOWED_HOSTS" variable. Inside the brackets, enter the IP address of the host system. It should look similar to the example below
 ```
 ALLOWED_HOSTS = ['10.0.5.12']
 ```
 
 ### Running the Docker Project
-13. From the root project directory run the command, ```docker-compose up``` to start the docker image. To stop the running container, input CTRL-C
+1. Navigate back to the root directory: ```cd ..```
+2. From the root project directory run the command, ```docker-compose up``` to start the docker image. To stop the running container, input CTRL-C
 
 Note: An alternative command to use here is ```docker-compose start```. Using start lets you freely use the host system while the container is running. To stop the running docker containers, use the command ```docker-compose stop```
 
-14. While the docker containers for Django and Postgres are running, go to a web browser and enter the ip address of the host system which the docker containers are on, along with the port the Django container is listening on to see the default Django web page.
+3. While the docker containers for Django and Postgres are running, go to a web browser on a remote system and enter the ip address of the host system which the docker containers are on, along with the port the Django container is listening on to see the default Django web page. You can double check the port using the command ```docker ps``
 Ex: https://10.0.5.12:8000
 
-15. 
+4. Finally, back on the host system, add an admin user for Django using the command ```docker exec -it CONTAINER_ID python manage.py createsuperuser```, while the docker containers are running, and replace CONTAINER_ID with the container ID that is displayed by ```docker ps```. You will be prompted to enter credentials. 
+
+5. Go back to the browser on the remote system and add /admin to the end of the URL.
+Ex. https://10.0.5.12:8000/admin
+You should now be on the admin login.
+
+6. Login using the credentials you entered in step 4 of this section. You should see a users and groups manager if done successfully.
+
+CONGRATULATIONS! You have successfully containerized Django and PostgreSQL
+
+
+### Adding a Webpage for Django
+1. Make sure your docker containers are not running: ```docker-compose stop```
+2. From the project root directory, run the command ```python manage.py startapp hello_world``` to create a Django app called hello_world
+This creates a directory called "hello_world", which contains several files
+3. Edit the settings.py file once and navigate to the INSTALLED_APPS list. Add 'hello_world' to the list. It should look similar to this:
+```INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'hello_world',
+]
+```
+4. Navigate to the hello_world directory
+5. Edit the veiws.py file so the file looks like this:
+```
+from django.shortcuts import render
+
+# Create your views here.
+def hello_world(request):
+    return render(request, 'hello_world.html', {})
+```
+[HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/hello_world/views.py) is a link to the views.ps file
+
+6. Create a templates directory within the hello_world directory
+
+
+
+
 
 
 
