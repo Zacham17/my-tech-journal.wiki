@@ -14,13 +14,16 @@ PostgreSQL is a database. It is a back-end database and in this lab, it is used 
 
 ## Project Steps
 ### Creating the Project Directory and Beginning Files
-- Create a directory for the project: ```mkdir ./Django-PostgreSQL/```
-- Enter the newly created project directory: ```cd Django-PostgreSQL```
-- Create and edit a file called _Dockerfile_: ```vi Dockerfile```
-  - Use the configuration provided [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/Dockerfile) for Dockerfile
-- Create and edit a file called _requrements.txt_: ```vi requirements.txt```
-  - Use the configuration provided [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/requirements.txt) for requirements.txt
-- Create and edit a file called _docker-compose.yml_: ```vi docker.compose-yml```
-  - Use the configuration provided [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/docker-compose.yml) for docker-compose.yml
+1. Create a directory for the project: 
+> ```mkdir ./Django-PostgreSQL/```
+2. Enter the newly created project directory:
+>  ```cd Django-PostgreSQL```
+3. Create and edit a file called _Dockerfile_: 
+> ```vi Dockerfile```
+>>  Use the configuration provided [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/Dockerfile) for Dockerfile
+4. Create and edit a file called _requrements.txt_: ```vi requirements.txt```
+>> Use the configuration provided [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/requirements.txt) for requirements.txt
+5. Create and edit a file called _docker-compose.yml_: ```vi docker.compose-yml```
+>> Use the configuration provided [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/docker-compose.yml) for docker-compose.yml
 
 
