@@ -118,6 +118,7 @@ urlpatterns = [
 ]
 ```
 [HERE](https://github.com/Zacham17/SYS265-SP2022/blob/main/docker_project/Django_PostgreSQL/Django_PostgreSQL/urls.py) is a link to the urls.py file
+
 10. Navigate back to the root project directory
 11. Start the docker containers: ```docker-compose start```
 12. On the remote system browse to the IP address of the host system, using the port that Django is listening on. You should now see your newly created web page instead of the default Django page.
