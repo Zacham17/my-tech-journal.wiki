@@ -7,16 +7,17 @@ To configure a static network configuration on Ubuntu using netplan, follow thes
 - Then add the following lines by replacing the interface name, IP address, gateway, and DNS information that fit your networking needs.
 ```
 network:
-version: 2
-renderer: NetworkManager
-ethernets:
- ens33:
-  dhcp4: False
-  addresses:
-  - 10.0.5.12/24
-  gateway4: 10.0.5.2
-  nameservers:
-   addresses: [10.0.5.5]
+  version: 2
+  ethernets:
+   ens33:
+     dhcp4: False
+     addresses:
+     - 10.0.5.12/24
+     gateway4: 10.0.5.2
+     nameservers:
+       search: [morris.local]
+       addresses: 
+       - 10.0.5.5
 ```
 - Once done, save and close the file.
 - To test the new configuration use the command, ```sudo netplan try```
