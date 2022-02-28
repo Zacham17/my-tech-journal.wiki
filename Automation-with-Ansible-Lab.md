@@ -62,7 +62,7 @@ In this lab, I used ansible to practice using playbooks to deploy software on wi
 - You will see a dashboard for system information
 
 ## Ansible Galaxy
-** ADD MORE WHEN COMPLETE **
+**ADD MORE WHEN COMPLETE**
 
 ## Preparing Windows for SSH
 - In a powershell administrative window, type the following commands:
