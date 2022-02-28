@@ -62,7 +62,7 @@ In this lab, I used ansible to practice using playbooks to deploy software on wi
 - You will see a dashboard for system information
 
 ## Ansible Galaxy
-** ADD MORE **
+** ADD MORE WHEN COMPLETE**
 
 ## Preparing Windows for SSH
 - In a powershell administrative window, type the following commands:
@@ -72,6 +72,35 @@ In this lab, I used ansible to practice using playbooks to deploy software on wi
   - ```Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true```
   - ```New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force```
 - Those commands add SSH capabilities to Windows and make Powershell the default shell for SSH
+
+## SSH into a Windows system
+- From controller01 VM, SSH into your mgmt01 VM using the command, ```ssh USERNAME@DOMAIN_NAME@HOST_NAME```
+- Add a group to your inventory.txt file called "windows" and add mgmt01 VM to it. Also add a group called "windows:vars" and add "ansible_shell_type=powershell" to that group
+- Test this configuration using the command ```ansible windows -i inventory.txt -m win_ping -u USERNAME@DOMAIN --ask-pass``` to ping the windows group
+- Add wks01 VM to the windows group
+- On wks01, make sure OpenSSH is installed and configured
+- SSH into wks01 VM from controller VM. Then close the SSH session
+- Run the command, ```ansible windows -i inventory.txt -m win_ping -u USERNAME@DOMAIN --ask-pass``` to ping the windows group again.
+
+## Deploying Software Using win_chocolatey
+- In the roles directory, create a playbook file called "windows_software.yml" and in it, type the following:
+```
+---
+- name: install windows applications
+  hosts: windows
+  tasks:
+    - name: Install Firefox and 7zip
+      win_chocolatey:
+        name:
+        - firefox
+        - 7zip
+        - notepadplusplus
+        state: present
+```
+- This specifies to install Firefox, 7Zip, and Notepad ++
+- Run the playbook using ```ansible-playbook -i inventory.txt roles/windows_software.yml -u USERNAmER@DOMAIN --ask-pass```
+- You can check if this was successful by SSHing into mgmt01 VM and typing the command ```C:\ProgramData\chocolatey\bin\choco.exe list --local-only```, to show what has been installed using chocolatey.
+
 
 
 
