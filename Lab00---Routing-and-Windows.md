@@ -17,7 +17,7 @@
 * Here you can configure various options. I changed the computer name, and network adapter configuration.
 ### Installing ADDS on Windows Server Core
 * Begin by entering powershell which can be done by typing ```powershell```
-* Install ADDS using the command ```Install-WondowsFeature AD-Domain-Services -IncludeManagementTools```
+* Install ADDS using the command ```Install-WindowsFeature AD-Domain-Services -IncludeManagementTools```
 * Use the following command to install the Forest : ```Install-ADDSForest -DomainName [DOMAINNAME]```
 * You will then be asked to enter a password for the Administrator
 ### Joining a workstation to the Domain
