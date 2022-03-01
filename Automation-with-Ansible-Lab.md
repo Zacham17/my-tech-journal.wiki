@@ -61,8 +61,23 @@ In this lab, I used ansible to practice using playbooks to deploy software on wi
 - You should se a webmin login page. Log in using the root credentials on the ansible2 VM
 - You will see a dashboard for system information
 
-## Ansible Galaxy
-**ADD MORE WHEN COMPLETE**
+## Ansible Galaxy(Install cockpit with Ansible)
+- Cockpit is a system monitoring software with a web interface
+- On the controller VM, in the ansible directory, run the command, ```ansible-galaxy install linux-system-roles.cockpit -p roles/```
+- Add the VMs you want to have cockpit installed on to the cockpit group
+- In the roles directory, create a file called cockpit.yml
+- Edit the file to be the following:
+```
+---
+- hosts: cockpit
+  become: yes
+  roles:
+    - linux-system-roles.cockpit
+```
+- Run the command,  ```ansible-playbook -i inventory.txt roles/webmin.yml``` to run the playbook.
+- On a browser, navigate to the ip address of the system that cockpit was deployed on followed by port 9090. Ex: http://10.0.5.92:9090
+- You should now see the home page for cockpit.
+
 
 ## Preparing Windows for SSH
 - In a powershell administrative window, type the following commands:
