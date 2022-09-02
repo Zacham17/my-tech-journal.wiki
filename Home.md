@@ -1,6 +1,7 @@
 # Zach Morris' Tech Journal
-## Courses
+## Course Pages
 * ### [[SYS-140-01]]
 * ### [[NET-150]]
 * ### [[SYS-255 and NET-215 and SYS-320]]
 * ### [[SYS-265]]
+* ### [[SEC-335]]
