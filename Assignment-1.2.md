@@ -8,4 +8,5 @@
 * On your base machine, log into a gmail account on google chrome that you want to use to remotely access your Kali VM
 * On the Kali VM, log into the same gmail account on google chrome 
 * On both the base system and the Kali VM, in google chrome, install the Chrome Remote Desktop extension.
-* On the Kali VM, set up remote access 
+* On the Kali VM, set up remote access by going to ```https://remotedesktop.google.com/access``` and turning on remote access for the Kali box.
+* Set an appropriate name for the device.
