@@ -4,4 +4,4 @@
 * [[Assignment 1.2]]
 
 ## Tools/Notes
-* Chrome Remote Access Setup
+* [[Chrome Remote Access Setup]]
