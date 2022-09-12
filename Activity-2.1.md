@@ -19,7 +19,13 @@
 - The code that I wrote can be found [here](https://github.com/Zacham17/SEC335_EthicalHacking/blob/main/week02/nmap_all.sh)
 - The purpose of the scan is to find available hosts using an nmap scan. The available hosts are then output to the sweep3.txt file
 
+
+## Lab Reflection
+- I am not very familiar with bash scripting, so I did have some difficulty determining how to isolate the reachable IP addresses and outputting them into a file at first, but after some research, I was able to do it using a combination of conditional statements, ```2>/dev/null``` and ```[ $? -eq 0]````
+
 ## References used
 - I used the following references to assist me in writing my scripts for the lab
   - https://stackoverflow.com/questions/7101995/what-does-if-eq-0-mean-for-shell-scripts#:~:text=%24%3F%20is%20the%20exit%20status,and%201%20if%20not%20found.
+
+
   - https://linuxhint.com/two-dev-null-command-purpose/#:~:text=After%20executing%20the%20ping%20command,of%20the%20command%20is%20discarded.
