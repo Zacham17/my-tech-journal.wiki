@@ -20,5 +20,6 @@
 - The purpose of the scan is to find available hosts using an nmap scan. The available hosts are then output to the sweep3.txt file
 
 ## References used
-- https://stackoverflow.com/questions/7101995/what-does-if-eq-0-mean-for-shell-scripts#:~:text=%24%3F%20is%20the%20exit%20status,and%201%20if%20not%20found.
-- https://linuxhint.com/two-dev-null-command-purpose/#:~:text=After%20executing%20the%20ping%20command,of%20the%20command%20is%20discarded.
+- I used the following references to assist me in writing my scripts for the lab
+  - https://stackoverflow.com/questions/7101995/what-does-if-eq-0-mean-for-shell-scripts#:~:text=%24%3F%20is%20the%20exit%20status,and%201%20if%20not%20found.
+  - https://linuxhint.com/two-dev-null-command-purpose/#:~:text=After%20executing%20the%20ping%20command,of%20the%20command%20is%20discarded.
