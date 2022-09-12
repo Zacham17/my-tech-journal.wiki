@@ -1,4 +1,4 @@
-# Lab 2.2
+# Lab 2.2 Port Scanning 2
 ## Testing Windows 10 VM and Kali VM Connectivity with Ping and Nmap
 ### Ping
 - Using the ping command, I was able to ping my Kali VM from my windows 10 workstation, but was unable to successfully ping my Windows 10 VM from my Kali VM. This is because, by default, windows doesn't allow incoming ICMP connections/requests
