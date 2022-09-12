@@ -20,5 +20,7 @@
 - I ran the command once without using sudo and once with using sudo. Using a wireshark capture, I found that the difference between the two is that the sudo nmap includes ICMP ping packets, and the non-sudo nmap doesn’t have ICMP ping packets.
 - I also used ```nmap -Pn 10.0.5.31 -p 443``` to skip the host discovery process and run a handshake on port 443 of the host.
 
-
+## References
+- https://tldp.org/LDP/abs/html/devref1.html
+- I also collaborated with some classmates to work through this lab
 
