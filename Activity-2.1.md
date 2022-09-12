@@ -21,7 +21,7 @@
 
 
 ## Lab Reflection
-- I am not very familiar with bash scripting, so I did have some difficulty determining how to isolate the reachable IP addresses and outputting them into a file at first, but after some research, I was able to do it using a combination of conditional statements, ```2>/dev/null``` and ```[ $? -eq 0]````
+- I am not very familiar with bash scripting, so I did have some difficulty determining how to isolate the reachable IP addresses and outputting them into a file at first, but after some research, I was able to do it using a combination of conditional statements, ```2>/dev/null``` and ```[ $? -eq 0]```
 
 ## References used
 - I used the following references to assist me in writing my scripts for the lab
