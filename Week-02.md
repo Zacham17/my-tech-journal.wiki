@@ -6,4 +6,4 @@
 * [[Lab 2.2]]
 
 ## Tools/Notes
-* [[Installing Remmina on Kali]]
+* [[Nmap Notes]]
