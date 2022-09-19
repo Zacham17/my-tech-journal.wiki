@@ -5,7 +5,7 @@
 - The PowerShell script that I wrote can be found [here](https://github.com/Zacham17/SEC335_EthicalHacking/blob/main/week03/dns-resolver.ps1)
 
 ## DNS Resolution Notes
-* [[DNS Resolution Notes]]
+* [[DNS Resolution and Enumeration Notes]]
 
 
 ## Resources
