@@ -28,6 +28,9 @@
 * [[DNS Resolution and Enumeration Notes]]
 * [[Nmap Notes]]
 
+## Reflection
+In this lab I learned a lot about the various ways to gather information related to DNS. I also have improved my skills in scripting. I am learning more about ways to parse information using scripts, with the help of online resources.
+
 ## Resources
 * https://www.putorius.net/grep-an-ip-address-from-a-file.html#:~:text=In%20Linux%20you%20can%20use,as%20a%20extended%20regular%20expression
 * https://www.geeksforgeeks.org/cut-command-linux-examples/
