@@ -25,6 +25,7 @@
 * I then used the series of commands ```cat zt.txt | grep -E '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' | awk {'print $1","$5'} | grep -v ";"``` to parse the zt.txt file to only show the hostname and associated IP address
 
 ## Notes
+* [[DNS Resolution and Enumeration Notes]]
 * [[Nmap Notes]]
 
 ## Resources
