@@ -14,6 +14,9 @@
 ## Force Nslookup to use TCP
 - Nslookup can be forced to use TCP using the flag ```-vc```
 - I ran the command ```nslookup -vc 10.0.4.21 10.0.5.22```, and used Wireshark to confirm that TCP packets were used
-- 
+
+## Viewing TCP Stream in Wireshark
+- I ran the commands, ```dig @8.8.8.8 +short NS zonetransfer.me```, ```dig axfr @nsztm1.gigi.ninja zonetransfer.me```, and ```dig axfr @nsztm2.gigi.ninja zonetransfer.me```, while running a wireshark capture on port 53.
+- I then followed the TCP stream in Wireshark and viewed the contents
 
 
