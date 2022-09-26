@@ -17,7 +17,9 @@
 Using information gathered about the target host's operating system and web service, I searched online for exploits and vulnerabilities that could be used. I found that there are various exploits on Apache version 2.2.15, some of which involve remote command execution or authentication bypass. One exploit is called Shellshock, and it is a remote code execution exploit.
 
 My sources are below:
+
 [Source 1](https://httpd.apache.org/security/vulnerabilities_22.html)
+
 [Source 2](https://www.exploit-db.com/exploits/34900)
 
 
