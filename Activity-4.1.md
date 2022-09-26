@@ -14,6 +14,12 @@
 - I then used the command ```nmaptocsv -i top1000.txt -d ","``` to output the contents of top1000.txt in a csv format, which I was able to copy into a spreadsheet
 
 ## Vulnerability Detection
+Using information gathered about the target host's operating system and web service, I searched online for exploits and vulnerabilities that could be used. I found that there are various exploits on Apache version 2.2.15, some of which involve remote command execution or authentication bypass. One exploit is called Shellshock, and it is a remote code execution exploit.
+
+My sources are below:
+[Source 1](https://httpd.apache.org/security/vulnerabilities_22.html)
+[Source 2](https://www.exploit-db.com/exploits/34900)
+
 
 ## Remote Code Execution
 - One command that I used to remotely execute commands is nmap. I used this command: ```sudo nmap -sV -p 80 --script http-shellshock --script-args uri=/cgi-bin/status,cmd="echo ; echo ; /bin/uname -s -r -v" 10.0.5.23```
