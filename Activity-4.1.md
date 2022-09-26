@@ -1,4 +1,5 @@
 # Activity 4.1: Exploiting Cupcake
+This page will cover activity 4.1 and also act as notes for subjects such as using nmaptocsv, remote code execution, and running privilege escalation exploits.
 ## Active Recon
 - I ran an nmap scan on the target, cupcake.shire.org, at 10.0.5.23 for ports 1-6000 to find running services. 
   - The command I used is ```sudo nmap -A -sV -O -p 1-6000 10.0.5.23```
@@ -65,7 +66,7 @@ PubkeyAcceptedAlgorithms +ssh-rsa
 ## Reflection:
 This activity was a good introduction to taking advantage of exploits on certain systems and how to find the exploits in the first place. I learned about using nmaptocsv to create spreadsheets with important scan information. I also learned about using commands such as nmap and curl to perform remote code execution. It  is also useful to know about the rockyou.txt.gz file, and how to parse it for passwords to turn into a list. Something else new to me in this activity was the use of hydra to brute force password cracking as well as using searchsploit to find exploits for specific kernel versions for a system. Lastly, I enjoyed getting experience with implementing an exploit on a system to escalate privileges on that system. It really solidifies the fact that security measures need to be taken to prevent such exploits. I didn’t have much trouble in this activity, but I feel like I learned a lot.
 
-## Notes:
+## Notes Added to:
 - [[Nmap Notes]]
 
 
