@@ -8,3 +8,4 @@
 * [[cewl Notes]]
 * [[rsmangler Notes]]
 * [[Hydra Notes]]
+* [[Simple Hashing]]
