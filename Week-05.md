@@ -1,8 +1,10 @@
+# SEC335 WEEK 04
+
+## Assignments and Labs
+* [[Lab 5.1]]
 
 
-
-
-## Notes
+## Tools/Notes
 * [[cewl Notes]]
 * [[rsmangler Notes]]
 * [[Hydra Notes]]
