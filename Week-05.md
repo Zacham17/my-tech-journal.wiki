@@ -2,7 +2,7 @@
 
 ## Assignments and Labs
 * [[Lab 5.1]]
-
+* [[Assignment 5.1]]
 
 ## Tools/Notes
 * [[cewl Notes]]
