@@ -5,4 +5,4 @@
 - Example of how to hash a string using md5 in linux: ```echo -n "cooltexthere" | md5sum```
 ### sha256
 - A sha256 hash is 256 bits long
-- Example of how to hash a string using md5 in linux: ```echo -n "cooltexthere" | sha256sum```
+- Example of how to hash a string using sha256 in linux: ```echo -n "cooltexthere" | sha256sum```
