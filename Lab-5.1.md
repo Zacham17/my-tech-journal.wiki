@@ -1,8 +1,8 @@
 # Lab 5.1: Password Guessing
 
 ## Making Wordlists
-- I used the '''cewl''' command to create wordlists based on text that is in a webpage.
-- To make a full worldlist of all unique words on the frodo webpage, I used the command ```cewl -d 1 http://10.0.5.21/bios/frodo -w frodo.txt'''
+- I used the ```cewl``` command to create wordlists based on text that is in a webpage.
+- To make a full worldlist of all unique words on the frodo webpage, I used the command ```cewl -d 1 http://10.0.5.21/bios/frodo -w frodo.txt```
   - I used the same command for the pages for samwise, bilbo, and pippin.
 - To create a more concise list that only contains proper nouns and excludes words that wouldn't be a part of the password for the purposes of this lab, I used the ```cewl``` command in combination with a grep that excludes various common words.
   - An example of that command is ```cewl -d 1 --with-numbers http://10.0.5.21/bios/pippin | grep '^[[:upper:]]' | grep -w -i -v -e "The" -e "And" -e "From" -e "because" -e "is" -e "would" -e "their" -e "age" -e "one" -e "most" -e "also" -e "eye" -e "skin" -e "Part" -e "race" -e "blue" -e "grey" -e "white" -e "many" -e "hill" -e "hair" -e "end" -e "brown" -e "height" -e "color" -e "third" -e "Death" -e "tree" -e "unknown" -e "gift" -e "staff" -e "culture" -e "pony" -e "river" -e "bag" -e "Birth" -e "hall" -e "farewell" -e "cotton" -e "spouse" -e "Field" -e "BIOS" -e "sword" -e "Fellowship" -e "farmer" -e "short" -e "Biographies" -e "maggot" -e "Residence" -e "Burden" -e "phial" -e "wizard" -e "children" -e "Date" -e "about" -e "took" -e "Merry" -e "battle" -e "banks" -e "late" -e "siblings" -e "troll" -e "silver" -e "Blond" -e "fourth" -e "great" -e "long" -e "bane" -e "pearl" -e "diamond" -e "bell" -e "heroic" -e "mount" -e "doom" -e "when" -e "Ruby" -e "seeds" -e "three" -e "fair" -e "row" -e "may" -e "Marigold" -e "rose" -e "January" -e "April" -e "Gardner" -e "lands" > pippin_small.txt``` 
