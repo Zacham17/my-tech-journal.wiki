@@ -1,4 +1,4 @@
-# SEC335 WEEK 04
+# SEC335 WEEK 05
 
 ## Assignments and Labs
 * [[Lab 5.1]]
