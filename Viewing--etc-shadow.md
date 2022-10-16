@@ -4,6 +4,7 @@
   - username:$algorithm_id$hash_salt$hashed_password:Last_Password_Change:min_btwn_passchanges:max_btwn_passchanges:days_b4_warn:days_b4_account_disabled_after_passexpires:days_to_account_expire```
     - A ```$``` is used to separate each field
   - An example shadow entry with that format is ```galadriel:$6$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/:19143:0:99999:7:::```
+  - In this entry:
     - ```galadriel```: is the user
     - ```6```: is the hashing algorithm id
     - ```poPWvLT/CfA/sxS/```: is the salt
