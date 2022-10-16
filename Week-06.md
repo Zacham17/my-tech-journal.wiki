@@ -5,3 +5,6 @@
 
 
 ## Tools/Notes
+- [[Viewing /etc/shadow]]
+- [[John The Ripper]]
+- [[Hashcat]]
