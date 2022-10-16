@@ -57,3 +57,6 @@ etc....
 - [[John The Ripper]]
 - [[Hashcat]]
 
+## Reflection
+In this lab I learned new things about password cracking and passwords in general. I learned more about the /etc/shadow file and the format that it uses, as well as how easy it is to crack passwords that aren’t very secure or are available in wordlists. I didn’t encounter many challenges in this lab, but I did notice that it can take quite a while to crack passwords using brute force methods to unhash them. Using password generators can be a good way to generate passwords that aren’t in wordlists. I realized from this lab that passwords can be easy to crack when they use predictable formats, and password generators aim to generate passwords that are not predictable(or at least very hard to guess), and password managers are helpful in providing a safe place to keep generated passwords.
+
