@@ -11,7 +11,7 @@
 - The next field is the hash salt, and after that is the hashed password.
   - Note: Fields in the /etc/shadow file are seperated by a ```$```
 - The user I analyzed also have an additional field that specifies how many rounds were used when hashing.
-- More on viewing the shadow file can be found [here]()
+- More on viewing the shadow file can be found [here](https://github.com/Zacham17/my-tech-journal/wiki/Viewing--etc-shadow)
 
 ## Using Unshadow Command
 - The unshadow utility can be used to create a file usable by John the Ripper to crack the unshadowed hashes.
