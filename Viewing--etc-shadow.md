@@ -1,0 +1,1 @@
+# Viewing and Reading /etc/shadow Entries
