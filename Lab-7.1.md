@@ -33,6 +33,13 @@
 - I was able to crack the password for the Pippin user and log into the FTP server on the browser using the credentials I found.
 - I was also able to login as root via ssh on the host using the password I cracked
 
+## Reflection
+Pippin’s administrators made crucial mistakes, which I was able to exploit in this lab. For one, anonymous FTP users were able to see and access too much on the system, and they could even upload files and executable scripts, which I was able to exploit to remotely execute commands through URLs in the browser. By doing this, I was able to view the /etc/passwd file. I was also able to find database root user credentials as an anonymous user using ftp, which led to me eventually gaining root access to the database which ended up with me reaching root access on the system after cracking a password in the database. The system administrators for the pippin host should have put more restrictions in place for anonymous users and they should have been using better passwords, since I was able to crack the one they set.
+
+For this lab, I used the hint videos mostly to check my work and see if there was anything that I missed. I also used the video to progress when it came to navigation of the database. I mostly wanted to make sure that I was viewing the correct tables in the database. I did have some difficulty in this lab when it came to cracking the hashed password for the Pippin(admin) user. I knew to edit the original hash, which I did, but I accidentally left in the “:64:” in the hash so the hashcat command didn’t accept it as an input. After having a classmate proofread the hash, they noticed my mistake and pointed it out to me. I was then able to fully finish the lab.
+
+
+
 ## Notes/Related Assignments
 - [[Hashcat]]
 - [[Assignment 7.1]]
