@@ -33,5 +33,5 @@
 - I was able to crack the password for the Pippin user and log into the FTP server on the browser using the credentials I found.
 
 ## Notes/Related Assignments
-- [[Hashcat Notes]]
+- [[Hashcat]]
 - [[Assignment 7.1]]
