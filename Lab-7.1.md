@@ -13,7 +13,7 @@
 ## Remote Code Execution
 - I created a simple text file called zmor.txt to upload as a test for file uploading to the FTP server
 - I logged in anonymously to the FTP server, navigated to the "upload" directory using ```cd upload```, and used the command ```put zmor.txt``` to add the file to the FTP server
-- Then, in a browser, I navigated to '''http://10.0.5.25/upload/zmor.txt''', to verify that the file was uploaded. This was confirmed when I saw the contents of the file in the browser.
+- Then, in a browser, I navigated to ```http://10.0.5.25/upload/zmor.txt```, to verify that the file was uploaded. This was confirmed when I saw the contents of the file in the browser.
 - Back in the terminal, I copied the /usr/share/webshells/php/simple-backdoor.php into a file that I called zmor.php
   - More on the simple-backdoor.php file and webshells can be found in [[Assignment 7.1]]
 - I then used the same strategy that I used for zmor.txt to upload zmor.php into the uploads directory on the FTP server.
