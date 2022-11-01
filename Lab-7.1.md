@@ -31,6 +31,7 @@
 - Before attempting to crack the hashed password for Pippin, I had to edit the hash. I removed everything before the "sha512" in the hash and I removed the ":64:", which left me with a hash that I could use with hashcat to crack the password, which I saved in a file called new_hash.txt.
 - Using a wordlist, called passlist.txt, that I created from all the words beginning with a lowercase "p" in rockyou.txt, I used the command ```sudo hashcat -m12100 new_hash.txt -w4 -a0 passlist.txt``` to crack the password.
 - I was able to crack the password for the Pippin user and log into the FTP server on the browser using the credentials I found.
+- I was also able to login as root via ssh on the host using the password I cracked
 
 ## Notes/Related Assignments
 - [[Hashcat]]
