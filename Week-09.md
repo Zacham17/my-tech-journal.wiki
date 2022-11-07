@@ -2,4 +2,4 @@
 
 ## Assignments and Labs
 - [[Lab 8.1]]
-- [[Lab 7.1]]
+- [[Lab 8.2]]
