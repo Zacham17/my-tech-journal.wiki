@@ -73,6 +73,7 @@ save
 ```
   - Note: Each new line is the next command
 - The above commands assign IP addresses and descriptions to eth0 and eth1 network adapters. It also specifies the "next-hop" which is essentially the gateway to be used. The ssh listen-address is also specified. The DNS server is specified too.
+- I exited configuration mode and then made sure I had internet access by pinging google.com
 
 
 
