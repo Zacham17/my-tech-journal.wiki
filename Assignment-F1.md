@@ -125,6 +125,39 @@ save
 
 # Milestone 4: VPN Connectivity to the Target Network
 ## Configuring Wireguard On Kali
-- On kali, I configured wireguard
+- On my kali-lab VM, I configured wireguard
 - I used the command ```sudo apt install wireguard```
-- I then
+- I then ran ```cd /etc/wireguard``` followed by ```umask 077```
+- I then ran the command ```wg genkey | tee privatekey | wg pubkey > publickey```
+- Now I switched to vyos and ran the following commands in order:
+```
+generate pki wiregaurd key-pair
+configure
+set interfaces wireguard wg0 private-key VYOSPRIVATEKEYHERE
+set interfaces wireguard wg0 address '10.0.99.1/24'
+set interfaces wireguard wg0 peer namegoeshere allowed-ips '10.0.99.100/32'
+set interfaces wireguard wg0 peer namegoeshere public-key keygoeshere
+set interfaces wireguard wg0 port '51820'
+commit
+save
+exit
+show interfaces wireguard wg0 public-key
+```
+- These commands configure a wireguard peer on vyos and shows the public key for the vyos server
+- Back on kali-lab VM, I created a file called wg0.conf in the /etc/wireguard directory, which contained the following:
+```
+[Interface]
+PrivateKey = CLIENTPRIVATEKEYHERE
+Address = 10.0.99.100/24
+[Peer]
+PublicKey = VYOSPUBLICKEYHERE
+EndPoint = 192.168.229.10:51820
+AllowedIPs = 10.0.99.1/32, 10.0.5.0/24
+```
+- The file specifies the configuration for the wg0 interface
+- I then ran the command ```sudo wg-quick up wg0``` to enable to wg0 interface
+- I am now able to ssh into cupcake as root.
+  - Note: I had to add ```HostKeyAlgorithms +ssh-rsa,ssh-dss``` to the /etc/ssh/ssh_config file on kali before being able to ssh into cupcake
+
+# Reflection
+This lab was good practice for setting up a home pentesting environment. I learned a lot about specific setup configurations in this lab. I also hadn't used vyos before, so I learned about using that operating system. I had to get used to the difference in commands and functionality. I'd set up home networks before so some of the network configuration on the VMs was familiar, but it was new to me to set up DHCP using vyos command and creating a wireguard configuration. I encountered some challenges in this lab. One challenge was that I had to adapt some commands from the lab guide as they no longer worked and had more updated counterparts that I had to use. I also had to fix an ssh issue in milestone four by updating the ssh_config file. This lab was overall pretty straightforward and I successfully completed all of the milestones with general ease.
