@@ -77,6 +77,54 @@ save
 
 
 
-## Milestone 3: The CentOS Target
+# Milestone 3: The CentOS Target
+## CentOS Installation and Setup
+- I set up a Centos Base VM in VMWare using a custom configuration install with the following specifications:
+ - VMWare Name: centos6.5-base
+  - RAM: 1GB
+  - Disk Size: 20GB
+  - Network Adapter 1: VMNet5
+- I used an ISO image file for the centOS installation
+- I booted the centos6.5-base VM, skipped the initial tests, and carried on to installation
+- I set a root password, and selected "Use all space" for the installation type
+- I selected to install as a web server and customized the server by adding development tools and server platform development.
+- After the install completed, I reboot the VM 
 
-## Milestone 4: VPN Connectivity to the Target Network
+## CentOS6.5-Base Configuration
+- I logged in as root and created a "deployer" user with a password and added the user to the Wheel group
+- I then changed /etc/sudoers to allow the wheel group to use sudo
+- Next, I removed some lines from the /etc/sysconfig/network-scripts/ifcfg-eth0 file. The lines I removed are the line with the HWADDR variable and the line with the UUID varible.
+- I also changed ONBOOT from "no" to "yes"
+- I then deleted the file /etc/udev/rules.d/70-persistent-net.rules
+
+## Installing VMWare Tools
+- From the VMWare Menu, I selected to install VMWare tools
+- In the Centos VM, I entered the command ```mount /dev/cdrom /mnt```
+- I then use copied the tar file to /tmp
+- I used ```tar xf TARFILEGOESHERE``` to untar the VMWare Tools tar file
+- I then ran the vmware-install.pl script that is in the vmware-tools-distrib folder, and accepted the defaults
+- I then shutdown the system, and removed the CD Rom. I then made a snapshot called "Base" and made a linked clone of the snapshot called "cupcake"
+
+## Configuring DHCP for use by cupcake
+- I logged into cupcake as deployer and was able to use sudo to gain root priviledges as deoployer
+- On the vyos-lab VM I typed ```configure``` to enter configurtion mode, and then entered the following commands:
+```
+set service dhcp-server global-parameters 'local-address 10.0.5.2;'
+set service dhcp-server shared-network-name DHCPPOOL authoritative
+set service dhcp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 default-router '10.0.5.2'
+set service dhcp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 domain-name 'range.local'
+set service dhcp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 lease '86400'
+set service dhcp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 range POOL1 start '10.0.5.50'
+set service dhcp-server shared-network-name DHCPPOOL subnet 10.0.5.0/24 range POOL1 stop '10.0.5.100'
+commit
+save
+```
+- These commands configure DHCP
+- Reboot cupcake
+- cupcake now has an IP address and is connected to the network. I am able to ping cupcake from vyos-lab
+
+# Milestone 4: VPN Connectivity to the Target Network
+## Configuring Wireguard On Kali
+- On kali, I configured wireguard
+- I used the command ```sudo apt install wireguard```
+- I then
