@@ -30,7 +30,7 @@ This lab involves the creation of a pentesting environment. This lab was complet
 
 ## Vyos Installation and Setup:
 - I set up a vyos Base VM in VMWare using a custom configuration install with the following specifications(NOTE: Vyos is Debian Based):
- - VMWare Name: vyos-base
+  - VMWare Name: vyos-base
   - RAM: 1GB
   - Disk Size: 8GB
   - Network Adapter 1: NAT(VMNet8)
@@ -80,7 +80,7 @@ save
 # Milestone 3: The CentOS Target
 ## CentOS Installation and Setup
 - I set up a Centos Base VM in VMWare using a custom configuration install with the following specifications:
- - VMWare Name: centos6.5-base
+  - VMWare Name: centos6.5-base
   - RAM: 1GB
   - Disk Size: 20GB
   - Network Adapter 1: VMNet5
