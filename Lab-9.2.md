@@ -48,10 +48,10 @@ In this lab, I was able to leverage a vulnerability found on the gloin host and 
   - This means that the database administrator and the administrator of the gloin host share the same password.
 - From there, I used the cat command to get the contents of the root-flag.txt file and the user-flag.txt file, which is located in C:\Users\gloin\
 
-Root Flag:
+### Root Flag:
 ![image](https://user-images.githubusercontent.com/70924115/201702215-c9610502-bc72-42df-828f-ca21dad9c568.png)
 
-User Flag:
+### User Flag:
 ![image](https://user-images.githubusercontent.com/70924115/201702173-ec68404c-2383-42d5-ad19-72ce2880353d.png)
 
 ## How Vulnerabilities Can Be Mitigated
