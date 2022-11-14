@@ -28,11 +28,11 @@ In this lab, I was able to leverage a vulnerability found on the gloin host and 
 ### Directory Browsing
 - After collaborating with some classmates, I decided to run the ```dirb``` command which is a web content scanner that will reveal any directories that I can browse to from the browser. I ran the command ```dirb https://10.0.5.31/entrance_exam -r /usr/share/wordlists/dirb/common.txt```
 - The command revealed the following accessible directories:
-  - https://10.0.5.31/entrance_exam/admin
-  - https://10.0.5.31/entrance_exam/css
-  - https://10.0.5.31/entrance_exam/db
-  - https://10.0.5.31/entrance_exam/images
-  - https://10.0.5.31/entrance_exam/js
+  - ```https://10.0.5.31/entrance_exam/admin```
+  - ```https://10.0.5.31/entrance_exam/css```
+  - ```https://10.0.5.31/entrance_exam/db```
+  - ```https://10.0.5.31/entrance_exam/images```
+  - ```https://10.0.5.31/entrance_exam/js```
 - The two most important directories are ```https://10.0.5.31/entrance_exam/admin``` and ```https://10.0.5.31/entrance_exam/db```
 - When I browsed to the "admin" directory, I was brought to a log in page asking for a user and password. By entering ```1' OR 1=1 --+``` into both fields, I was able to successfully gain access to the administrator account for the web server/database. From here, I was able to manage users, and change admin credentials, but I didn't utilize any of these to gain access to the base gloin host. 
 - Instead I browsed to ```https://10.0.5.31/entrance_exam/db``` and found a file called ```exam_db.db```, which I downloaded and viewed using DB browser.
@@ -47,6 +47,7 @@ In this lab, I was able to leverage a vulnerability found on the gloin host and 
 - From my kali VM, I ran the command, ```ssh administrator@10.0.5.31``` and entered the password I just decrypted, and was successfully able to log in at an administrative level.
   - This means that the database administrator and the administrator of the gloin host share the same password.
 - From there, I used the cat command to get the contents of the root-flag.txt file and the user-flag.txt file, which is located in C:\Users\gloin\
+
 Root Flag:
 ![image](https://user-images.githubusercontent.com/70924115/201702215-c9610502-bc72-42df-828f-ca21dad9c568.png)
 
