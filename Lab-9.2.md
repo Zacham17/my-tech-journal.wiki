@@ -49,7 +49,13 @@ In this lab, I was able to leverage a vulnerability found on the gloin host and 
 - From there, I used the cat command to get the contents of the root-flag.txt file and the user-flag.txt file, which is located in C:\Users\gloin\
 
 ## How Vulnerabilities Can Be Mitigated
-- 
+- There is a lot that can be done to increase the security of the gloin host.
+- One thing that can be done is to implement systems to prevent vulnerabilities such as SQL injections. 
+- Something else to increase security is to prevent directory traversal from the web browser to directories that not everyone is supposed to have access to, such as the DB directory.
+- A third suggestion that I would make is to increase password security by using more secure and unpredictable password, using better hashing algorithms(use a hash salt), and don't repeat passwords across users like was done between the Administrator user for gloin and the administrator user of the database.
+
+## Reflection
+Exploiting the gloin target did prove to be quite simple, but there was one part of the process that I had trouble with. After proving an SQL injection vulnerability and logging into the John Smith user, I had trouble figuring out what to do next. After some research and collaboration with classmates, I ended up using the ```dirb``` command targeted at gloin and from there, I was able to smoothly continue and complete the lab and gain administrative access to gloin.
 
 
 
