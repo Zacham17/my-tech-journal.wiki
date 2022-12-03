@@ -16,7 +16,7 @@
   - ```LPORT``` : Specifies the listening port on the local hosts
   - ```USER``` : Specifies the a username to use for the attack
   - ```PASSWORD``` : Specifies the a password to use for the attack
-- Options are set using the ```set`` command. Ex: ```set RHOST 10.0.5.28```
+- Options are set using the ```set``` command. Ex: ```set RHOST 10.0.5.28```
 - To execute an exploit, use the command ```exploit```
 - Note: Running metasploit sessions can be seen using the ```sessions -i``` command
 
