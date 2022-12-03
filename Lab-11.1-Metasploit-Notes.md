@@ -27,4 +27,4 @@
 - Available payloads can be shown using the ```show payloads command```
 
 ## Reflection
-I thought this activity was a good introduction to metaspoit. I think metasploit is very easy to use, and I found that I didn’t need much instruction on how to use it. I also found that metaspoit exploits can also be found online for downloading and usage, which I utilized to the nancurnir exploit. I like how metsasploit is like a “fill in the blank” exploit, meaning you just give it parameters that will be used for the exploit.
+I thought this activity was a good introduction to metasploit. I think metasploit is very easy to use, and I found that I didn’t need much instruction on how to use it. I also found that metasploit exploits can also be found online for downloading and usage, which I utilized to the nancurnir exploit. I like how metasploit is like a “fill in the blank” exploit, meaning you just give it parameters that will be used for the exploit.
