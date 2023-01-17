@@ -97,6 +97,6 @@
 - I confirmed that the message worked by tailing the /var/log/messages file on log01
 
 ## Notes
-
+- [[VYOS Notes]]
 
 
