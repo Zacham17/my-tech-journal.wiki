@@ -76,6 +76,6 @@ authpriv.* @172.16.50.5
 - NOTE: A useful command to see log files in a user-friendly format is the ```tree``` command
 
 # Reflection
-
+This lab didn't prove to be very difficult. Some things I found notable was making sure to ensure that I used the correct subnet mask in my configurations. I also found chrome remote desktop and SSH very convenient in this lab. I haven't worked much with logs yet, so this lab was a good introduction to logging for me.
 
 
