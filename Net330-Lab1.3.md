@@ -7,3 +7,18 @@ The hardware I used in this lab in Packet Tracer is:
 - 1841 Router (1x)
 - Laptop (1x)
 - Server (1x)
+
+# Physical Setup
+- I placed all the hardware and connected the devices with straight through cables. On the switches an router, I connected the cables to the FastEthernet0/1 and FastEthernet0/2 ports.
+- My physical setup looks like the following:
+![image](https://user-images.githubusercontent.com/70924115/215870620-ebb413a5-6a55-477c-a43e-8116a93884a6.png)
+
+# Device Configuration
+- I configured the IP addresses according to the following Subnets:
+  - Foster: 192.168.3.0/24 
+  - Skiff: 192.168.1.0/24
+- I set the router address for foster to be 192.168.3.1 and for skiff: 192.168.1.1
+- I configured the Laptop and Server to have .10 addresses for their respective network.
+
+# Traffic Analysis
+- In simulation mode, I browsed to the server address from the web address from the laptop.
