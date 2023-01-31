@@ -21,4 +21,15 @@ The hardware I used in this lab in Packet Tracer is:
 - I configured the Laptop and Server to have .10 addresses for their respective network.
 
 # Traffic Analysis
-- In simulation mode, I browsed to the server address from the web address from the laptop.
+- In simulation mode, I browsed to the server address from the web browser of the laptop. 
+- In the Capture/Forward window, I filtered for HTTP and TCP packets. This is what was shown after the connection was established. 
+![image](https://user-images.githubusercontent.com/70924115/215907986-d7a2c1f8-943e-46e3-b8ef-156919229bde.png)
+
+
+# Saving Router Configuration
+1. Go back to Real-Time mode (clock)
+2. From Router: Config Tab: Save NVRAM
+3. Power Off Router- use power button on physical tab
+4. Power back on
+5. Use Fast Forward button to get links back
+6. Check router config to make sure Interface IP's are still there
