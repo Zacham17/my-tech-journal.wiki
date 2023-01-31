@@ -1,5 +1,5 @@
 # Packet Tracer
-- In this lab, I used Cisco Packet Tracer version 8.1.1 to create a simple network, that I built in class.
+- In this lab, I used Cisco Packet Tracer version 8.1.1 to create a simple network, that I built in class, based on lab 1.1.
 
 # Hardware
 The hardware I used in this lab in Packet Tracer is:
