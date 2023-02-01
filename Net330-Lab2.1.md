@@ -47,4 +47,25 @@ switchport access vlan x (where x is the vlan number))
 - I then configured the FastEthernet 0/1 port as a trunk port on each edge switch in the configuration tab for each switch. I set each trunk port for the 100, 110, 130, and 140 VLANs
 
 ### Enabling Routing
-- On the core switches, I 
+- On the East Core Switch, I configured routing according to the table, using the following commands:
+```
+(config)ip routing 
+(config)interface vlan 100 
+(config-if)ip address 10.26.11.1 255.255.255.0
+(config)interface vlan 110 
+(config-if)ip address 10.26.8.1 255.255.254.0
+(config)interface vlan 130 
+(config-if)ip address 10.26.12.1 255.255.255.192
+(config)interface vlan 140 
+(config-if)ip address 10.26.11.65 255.255.255.192
+```
+The above commands set the routing address for each vlan
+
+
+### Cisco Console Prefix Tips
+- The prefix before typing a command specifies the mode you are in.
+  - Ex: (config-if) means you are editing an interface2
+
+## Trunking Between East and West
+-  I configured the Gigabit Ethernet 0/1 port for each core switch as a trunk port and configured them for the 100, 110, 130, and 140 VLANs and connected the core switches with a crossover cable.
+- After completing all these steps, I was able to ping across all devices across all VLANs.
