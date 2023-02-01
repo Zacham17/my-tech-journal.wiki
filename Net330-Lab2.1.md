@@ -40,7 +40,8 @@ Solid Line is Straight Through and Dotted Line is Crossover
 interface range FastEthernet 0/x-y (where x-y is the port range)
 switchport access vlan x (where x is the vlan number))
 ```
-- For host machines, such as FacStaff PCs, Student Laptops, and Lab PCs, I used the first usable host addresses in the corresponding network and VLAN.
+- The above commands are useful for assigning VLANs to ranges of ports.
+- For host machines, such as FacStaff PCs, Student Laptops, and Lab PCs, I used the first usable host addresses in their corresponding network.
 
 ### Trunk Ports
 - I then configured the FastEthernet 0/1 and 0/2 ports as trunk ports on the core switches in the configuration tab for each switch. I set each trunk port for the 100, 110, 130, and 140 VLANs.
