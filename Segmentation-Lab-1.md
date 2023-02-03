@@ -23,6 +23,10 @@ save
 ```
 
 # Configure mgmt02
+- Before booting, I set Network Adapter 1 for SEC350-01-MGMT
 - On wks01, I created a new local administrator user in lusrmgr.msc
 - In Network Connections, I change the network configuration of the LAN Network Adapter to be the following:
-
+  - IP Address:  172.16.200.11
+  - Netmask:  255.255.255.240 (yes this is a /28)
+  - Gateway:  172.16.200.2
+  - DNS:  172.16.200.2
