@@ -65,3 +65,21 @@ commit
 save
 ```
 
+# Wazuh Setup
+- Before booting, I set Network Adapter 1 for SEC350-01-MGMT
+- I set the network configuration on the wazuh host using netplan. I edited the /etc/netplan/00-installer-config.yaml file to contain the following:
+![image](https://user-images.githubusercontent.com/70924115/216783307-952d3ece-dafa-4952-a5e4-6a4318efb615.png)
+- I saved the file and ran ```sudo netplan apply```
+
+# Remove rsyslog from web01 and fw1
+- On web01, I removed the /etc/rsyslog.d/sec350.conf
+- On fw1 I used the command, ```del system syslog host 172.16.50.5 facility authpriv level 'info'``` to remove the syslog host 172.16.50.5 configuration.
+
+# Showing Commands
+- The command, ```show configuration commands``` can be used to show commands used for configuration.
+- I used the following commands to print my configuration commands used on fw01 and fw-mgmt: ```show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"```
+- My fw01 configuration can be found [here](https://github.com/Zacham17/my-tech-journal/blob/master/SEC350/fw01/fw01_config_week3.txt)
+- fw-mgmt configuration can be found [here](https://github.com/Zacham17/my-tech-journal/blob/master/SEC350/fw-mgmt/fw-mgmt_config_week3.txt)
+
+
+
