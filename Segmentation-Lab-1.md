@@ -68,6 +68,7 @@ save
 # Wazuh Setup
 - Before booting, I set Network Adapter 1 for SEC350-01-MGMT
 - I set the network configuration on the wazuh host using netplan. I edited the /etc/netplan/00-installer-config.yaml file to contain the following:
+
 ![image](https://user-images.githubusercontent.com/70924115/216783307-952d3ece-dafa-4952-a5e4-6a4318efb615.png)
 - I saved the file and ran ```sudo netplan apply```
 
