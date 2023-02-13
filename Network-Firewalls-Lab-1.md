@@ -238,3 +238,6 @@ save
 The firewall configuration commands that I used up through this Lab can be found below.
 - [fw-mgmt Week 4 Config](https://github.com/Zacham17/my-tech-journal/blob/master/SEC350/fw-mgmt/fw-mgmt_config_week4.txt)
 - [fw-01 Week 4 Config](https://github.com/Zacham17/my-tech-journal/blob/master/SEC350/fw01/fw01_config_week4.txt)
+
+# Reflection
+I didn't run into many issues in this lab. I learned a lot about firewalls on VYOS. This lab helped me become familiarized with commands used for firewall configuration and rules. I also learned more about the interworking of the firewall and how connections work with the firewall. Connections that are let through the firewall also need to be let out, which is where "state established enable" comes into play. This lab was also a good reminder to use the commit and save commands to save the configurations that I set.
