@@ -27,6 +27,7 @@
   - Added 2 Servers to the Data-Center-Core-Switch, using generic servers. One for a DHCP Server and one for a DNS server.
   - Added a Hospital Border/Distribution Router, using a 3560 Multilayer Switch
 - My Packet Tracer file after doing this looked like the following:
+
 ![image](https://user-images.githubusercontent.com/70924115/220216285-72f83354-a335-4056-8da4-a940797a0a43.png)
 
 # Network Configuration in Packet Tracer
@@ -75,6 +76,7 @@ Switch(config-if-range)#switchport access vlan 120
 ## DHCP Configuration
 - On the DHCP server, I set the IP address to 10.26.7.5, within the default networking subnet.
 - I enabled DHCP in the services tab and set DHCP address pools based on the VLANs and their requirements. The settings I used for the DHCP address pools are shown below:
+
 ![image](https://user-images.githubusercontent.com/70924115/220250267-d9526885-4328-4ebf-9fa8-6d8eca4cb010.png)
 - I then connected the DHCP server directly to the Data-Center-Core switch.
 
@@ -123,4 +125,5 @@ Switch(config-if-range)#switchport access vlan 130
 
 ### Final File Layout
 Below is the final layout of my Packet Tracer File:
+
 ![image](https://user-images.githubusercontent.com/70924115/220252789-c8c12998-0a39-4998-ae2c-c39d105ee1d4.png)
