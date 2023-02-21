@@ -103,6 +103,7 @@ Switch(config-if)#ip helper-address 10.26.7.5
 ## Configure DNS
 - On the DNS server, I set the IP address to 10.26.7.6, within the default networking subnet.
 - I enabled DNS in the services tab and created A Records for the DNS Server and the DHCP server. The A Records that I created are shown below:
+
 ![image](https://user-images.githubusercontent.com/70924115/220251710-a1eed80c-fef0-478f-8c4a-788364addc60.png)
 - I also updated the DHCP Server to provide the DNS server address to clients in the address pools configuration page.
 
