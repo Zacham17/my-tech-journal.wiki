@@ -67,4 +67,60 @@ Switch(config)#interface range FastEthernet0/12-17
 Switch(config-if-range)#switchport mode access
 Switch(config-if-range)#switchport access vlan 120
 ```
-- I then configured a truk 
+- I then configured trunk ports on the edge switches to connect to the core switch.
+
+## Data-Center-Core Switch
+- The Data-Center-Core switch only uses VLAN1, as it is intended for management use. I connected the switch to the router(no trunk ports necessary)
+
+## DHCP Configuration
+- On the DHCP server, I set the IP address to 10.26.7.5, within the default networking subnet.
+- I enabled DHCP in the services tab and set DHCP address pools based on the VLANs and their requirements. The settings I used for the DHCP address pools are shown below:
+![image](https://user-images.githubusercontent.com/70924115/220250267-d9526885-4328-4ebf-9fa8-6d8eca4cb010.png)
+- I then connected the DHCP server directly to the Data-Center-Core switch.
+
+### Relay Agent on Data-Center-Core Switch
+- I used the following commands to set the Data-Center-Core switch as a relay agent for the DHCP server:
+```
+Switch(config)#interface vlan 100
+Switch(config-if)#ip helper-address 10.26.7.5
+Switch(config)#interface vlan 110
+Switch(config-if)#ip helper-address 10.26.7.5
+Switch(config-if)#exit
+Switch(config)#interface vlan 120
+Switch(config-if)#ip helper-address 10.26.7.5
+Switch(config-if)#exit
+Switch(config)#interface vlan 130
+Switch(config-if)#ip helper-address 10.26.7.5
+```
+- I tested DHCP by adding a PC with DHCP enabled. It was able to get an appropriate IP address from the address pool.
+
+## Configure Clients
+-  To each the North-Wing Edge Switch and the South-Wing Edge switch, I connected a Clinic PC, Visitor PC, and an Office PC. I connected each PC to their corresponding VLAN ports on the switches.
+- I enabled DHCP on all of the clients
+
+## Configure DNS
+- On the DNS server, I set the IP address to 10.26.7.6, within the default networking subnet.
+- I enabled DNS in the services tab and created A Records for the DNS Server and the DHCP server. The A Records that I created are shown below:
+![image](https://user-images.githubusercontent.com/70924115/220251710-a1eed80c-fef0-478f-8c4a-788364addc60.png)
+- I also updated the DHCP Server to provide the DNS server address to clients in the address pools configuration page.
+
+
+# Extras/Bonus
+## Counseling Center Edge Switch
+- I set the FastEthernet0/1 port as a trunk port.
+- I set 10 ports to be on the Counseling vlan (VLAN 130) using the following commands:
+```
+Switch(config)#interface range FastEthernet0/2-11
+Switch(config-if-range)#switchport mode access
+Switch(config-if-range)#switchport access vlan 130
+```
+- I then added two Counseling PCs to the file and connected them to the Counseling Center Edge Switch and enabled DHCP IP configuration on them.
+
+## Adding a Web Server
+- I added another generic Server as a web server.
+- In the services tab, I enabled HTTP and HTTPS, to configure web server capabilities.
+- I was then able to browse to the Web Server in a browser from the client devices.
+
+### Final File Layout
+Below is the final layout of my Packet Tracer File:
+![image](https://user-images.githubusercontent.com/70924115/220252789-c8c12998-0a39-4998-ae2c-c39d105ee1d4.png)
