@@ -15,11 +15,11 @@ R1(config-if)#exit
 
 2. Run the following commands to set an outside interface:
 ```
-R1(config)#interface fastEthernet 0/1
+R1(config)#interface serial 0/0/0
 R1(config-if)#ip nat outside
 R1(config-if)#exit
 ```
-- The commands above are used to set outside facing NAT interface. In the example above the fastEthernet 0/1 interface is being set as the outside interface.
+- The commands above are used to set outside facing NAT interface. In the example above the serial 0/0/0 interface is being set as the outside interface.
 
 ## Configrure Static NAT
 
