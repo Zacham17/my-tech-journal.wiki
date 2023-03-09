@@ -48,4 +48,6 @@ Zachary-Border-Router1(config)#router ospf 1
 Zachary-Border-Router1(config-router)#network 10.26.1.0 0.0.0.7 area 0
 ```
 
+After configuration of OSPF on each router, I was able to successfully ping between devices connected to the east and west routers. I was also able to use the ```sh ip route``` command to show the networks in the routing table.
+
 
