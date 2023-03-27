@@ -10,7 +10,7 @@ save
 - For the DMZ-to-WAN firewall, I created a rule that allowed connections to the WAN from web01 in order for it to download updates and software. I used the following commands to do so:
 ```
 set firewall name DMZ-to-WAN rule 999 action accept
-set firewall name DMZ-to-WAN rule 999 action description "Updates to web01"
+set firewall name DMZ-to-WAN rule 999 description "Updates to web01"
 set firewall name DMZ-to-WAN rule 999 source address 172.16.50.3
 commit
 save
