@@ -139,10 +139,12 @@ PersistentKeepalive = 21
 # Connect the Client to the Server
 - To connect the client to the VPN Server, the VPN Server must be running. To do this, to command, ```sudo systemctl start wg-quick@wg0.service```, can be used.
 - After making sure that the Wireguard server is successfully running, On traveler, I opened Wireguard on the client and clicked “Activate” to connect traveler to the VPN. I know this is successful when I see that the client is both sending and receiving data to/from the VPN server. I can also see the wg0 interface active on both the client and server. The screenshot below shows this:
+
 ![image](https://user-images.githubusercontent.com/70924115/229309767-e8fec7d7-f071-4f15-9d17-1b14a20c2f54.png)
 
 # RDP from Traveler to MGMT02
 Now that I am connected to the VPN, I am able to connect to mgmt02 via RDP, using the IP address of mgmt02.. The screenshot below shows the initiated login screen for Tanisha through RDP.
+
 ![image](https://user-images.githubusercontent.com/70924115/229309834-26df10da-3bd2-4b84-8b27-80483c9d63ae.png)
 
 # Other Notes:
