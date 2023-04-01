@@ -149,6 +149,7 @@ Now that I am connected to the VPN, I am able to connect to mgmt02 via RDP, usin
 - Remember to restart the wireguard service whenever the configuration is changed
 - For security purposes, I added a Tanisha user to traveler and mgmt02.
 - The client can easily disconnect from the VPN by clicking "deactivate".
+- Make sure remote connections to mgmt02 are allowed.
 
 ## References Used:
 - https://serverfault.com/questions/1075973/wireguard-how-to-only-tunnel-some-of-the-traffic
