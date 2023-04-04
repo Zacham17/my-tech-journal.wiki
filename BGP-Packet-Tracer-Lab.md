@@ -36,29 +36,37 @@ I configured each router in this lab to use BGP. I used the following guidelines
 
 ## VERMONT ISP
 - I configured BGP on the Vermont ISP router, in accordance with the packet tracer file, using the following commands:
+```
 (config)#router bgp 1010
 (router-config)#neighbor 192.168.1.2 remote-as 2054
 (router-config)#neighbor 192.168.2.2 remote-as 3033
 (router-config)#network 192.168.1.0 mask 255.255.255.252
 (router-config)#network 192.168.2.0 mask 255.255.255.252
+```
 
 ## PACIFIC ISP
-- I configured BGP on the Pacific ISP router, in accordance with the packet tracer file, using the following commands:
+- I configured BGP on the Pacific ISP router, in accordance with the packet tracer file, using the following commands:`
+```
 (config)#router bgp 2054
 (router-config)#neighbor 192.168.1.1 remote-as 1010
 (router-config)#neighbor 192.168.3.2 remote-as 34908
 (router-config)#neighbor 192.168.4.2 remote-as 5132
 (router-config)#network 192.168.3.0 mask 255.255.255.252
 (router-config)#network 192.168.4.0 mask 255.255.255.252
+```
 
 ## PARTNER COMPANY
 - I configured BGP on the Partner Company router, in accordance with the packet tracer file, using the following commands:
+```
 (config)#router bgp 34908
 (router-config)#neighbor 192.168.3.1 remote-as 2054
 (router-config)#network 10.15.6.0 mask 255.255.255.0
+```
 
 ## CUSTOMER COMPANY
 - I configured BGP on the Customer Company router, in accordance with the packet tracer file, using the following commands:
+```
 (config)#router bgp 5132
 (router-config)#neighbor 192.168.4.1 remote-as 2054
 (router-config)#network 10.200.24.0 mask 255.255.255.0
+```
