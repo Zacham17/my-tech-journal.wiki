@@ -34,7 +34,7 @@ I configured each router in this lab to use BGP. I used the following guidelines
 
 
 
-## VERMONT ISP
+## VERMONT ISP ROUTER
 - I configured BGP on the Vermont ISP router, in accordance with the packet tracer file, using the following commands:
 ```
 (config)#router bgp 1010
@@ -44,8 +44,8 @@ I configured each router in this lab to use BGP. I used the following guidelines
 (router-config)#network 192.168.2.0 mask 255.255.255.252
 ```
 
-## PACIFIC ISP
-- I configured BGP on the Pacific ISP router, in accordance with the packet tracer file, using the following commands:`
+## PACIFIC ISP ROUTER
+- I configured BGP on the Pacific ISP router, in accordance with the packet tracer file, using the following commands:
 ```
 (config)#router bgp 2054
 (router-config)#neighbor 192.168.1.1 remote-as 1010
@@ -55,7 +55,7 @@ I configured each router in this lab to use BGP. I used the following guidelines
 (router-config)#network 192.168.4.0 mask 255.255.255.252
 ```
 
-## PARTNER COMPANY
+## PARTNER COMPANY ROUTER
 - I configured BGP on the Partner Company router, in accordance with the packet tracer file, using the following commands:
 ```
 (config)#router bgp 34908
@@ -63,7 +63,7 @@ I configured each router in this lab to use BGP. I used the following guidelines
 (router-config)#network 10.15.6.0 mask 255.255.255.0
 ```
 
-## CUSTOMER COMPANY
+## CUSTOMER COMPANY ROUTER
 - I configured BGP on the Customer Company router, in accordance with the packet tracer file, using the following commands:
 ```
 (config)#router bgp 5132
