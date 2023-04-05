@@ -13,7 +13,7 @@ commit
   - Also make sure to allow for the DNS installation
 - In Tools > Active Directory Users and Computers, I added a basic domain user called zachary-user, and an administrative domain user, called zachary-adm
 - In Tools > DNS, I configured a reverse lookup zone using the 172.16.200.x network address. In the reverse lookup zone I generated the pointer record for the associated A record for MGMT02.
-- REMEMBER: to delete the firewall rule that allows connections to the internet from MGMT02 after you download ADDS.
+- REMEMBER: to delete the firewall rule that allows connections to the internet from MGMT02 after you download ADDS. Use, ```del firewall name MGMT-to-LAN rule 999```
 
 # Allow ADDS Connections
 - In order for systems to communicate with MGMT02 for ADDS communication, there are certain ports that traffic needs to be allowed through the LAN-to-MGMT and MGMT-to-LAN firewalls. The ports required are 53,88,135,389,445,636,3268,3269, and 1024-65535
@@ -62,7 +62,8 @@ commit
 ```
 Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.10-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.10.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.10.msi /q WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows' 
 ```
-- REMEMBER: to delete the firewall rule that allows connections to the internet from MGMT02 after downloading the Wazuh agent.
+- REMEMBER: to delete the firewall rule that allows connections to the internet from MGMT02 after downloading the Wazuh agent. Use, ```del firewall name MGMT-to-LAN rule 999```
+
 - I then started the wazuh agent on mgmt02, using the command ```NET START WazuhSvc```
 - mgmt02 then appeared as an agent in the Wazuh Manager
 
