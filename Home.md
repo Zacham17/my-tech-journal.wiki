@@ -5,5 +5,6 @@
 * ### [[SYS-255 and NET-215 and SYS-320]]
 * ### [[SYS-265]]
 * ### [[SEC-335]]
+* ### [SEC-350 - Ethical Hacking](SEC-350)
 * ### [[SEC-350]]
 * ### [[NET-330]]
