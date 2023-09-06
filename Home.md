@@ -7,3 +7,4 @@
 * ### [[SEC-335]]
 * ### [SEC-350 - Enterprise and Network Security Controls](SEC-350)
 * ### [[NET-330]]
+* ### [[SEC-480 - Ethical Hacking]]
