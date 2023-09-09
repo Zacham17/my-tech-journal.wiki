@@ -57,7 +57,7 @@ I took the following steps to set up an environment to test remote file inclusio
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/29fdbbfe-1d08-4c31-8c9e-f9c213a4dbb4)
 
 - The code shown above executes the netstat command
-- Using the url, ``````127.0.0.1:9000/index.php?page=http://127.0.0.1:8000/rfi.php```, I was able to call the file, which ran the command on the target web server. The result is shown below:
+- Using the url, ```127.0.0.1:9000/index.php?page=http://127.0.0.1:8000/rfi.php```, I was able to call the file, which ran the command on the target web server. The result is shown below:
 
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/6d3512c5-bf74-4126-aa36-bc0231563b8d)
 
