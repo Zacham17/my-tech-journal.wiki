@@ -158,7 +158,7 @@ The links below lead to files containing the configuration commands for vyos1 an
 
 NOTE: The following command can be used to show the configuration commands that have been used on a vyos machine:
 ```
-show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"```
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
 ```
 
 
