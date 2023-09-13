@@ -15,7 +15,7 @@ In this project, I completed the following objectives:
 
 The next portion of this page will cover each system and the setup and configuration involved for this project.
 
-## vyos1
+# vyos1
 
 ### Network Information:
 - Eth0(WAN) IP : 10.0.17.24
@@ -84,7 +84,7 @@ This is where the virtual IP addresses are set. The priority specifies which dev
 At this point, I ran the following command to have the system listen on the virtual IP address as a DNS server:
 ```set service dns forwarding listen-address '10.0.5.1'```
 
-## vyos2
+# vyos2
 Network Information:
 - Eth0(WAN) IP : 10.0.17.84
 - Eth1(LAN) IP : 10.0.5.3
@@ -162,7 +162,7 @@ show configuration commands | grep -v "syslog global\|ntp\|login\|console\|confi
 ```
 
 
-## xubuntu-wan
+# xubuntu-wan
 
 ### Network Information:
 - IP : 10.0.17.54
@@ -171,7 +171,7 @@ show configuration commands | grep -v "syslog global\|ntp\|login\|console\|confi
 
 The network information was configured using the GUI in Linux.
 
-## xubuntu-lan
+# xubuntu-lan
 
 ### Network Information:
 - IP : 10.0.5.6
@@ -180,7 +180,7 @@ The network information was configured using the GUI in Linux.
 
 The network information was configured using the GUI in Linux. As seen, the default gateway was set to the virtual IP address created with VRRP.
 
-## web01
+# web01
 
 ### Network Information:
 - IP : 10.0.5.100
