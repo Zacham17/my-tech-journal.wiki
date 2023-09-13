@@ -219,7 +219,7 @@ Now when connecting to web01 over an ssh connection on the user's account that g
 
 
 
-
-
-
 ## Requirement Testing
+To test that I met the objectives of this project, I performed the following actions:
+
+1. From xubuntu-wan, I used 
