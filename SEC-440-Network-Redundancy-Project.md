@@ -219,7 +219,23 @@ Now when connecting to web01 over an ssh connection on the user's account that g
 
 
 
-## Requirement Testing
+# Requirement Testing
 To test that I met the objectives of this project, I performed the following actions:
 
-1. From xubuntu-wan, I used 
+### Testing HTTP from WAN to web01
+From xubuntu-wan, I used the curl command to check http connectivity.
+- Running ```curl http://10.0.17.24``` should be successful in reaching web01 as vyos01 is the primary router
+- Running ```curl http://10.0.17.84``` should be fail in reaching web01 as vyos02 is the backup and isn't used while vyos01 is active.
+- Running ```curl http://10.0.17.114``` should be successful in reaching web01 as that is the virtual IP being used by both vyos1 and vyos2.
+
+### Demonstrate virtual IP address usage
+From xubuntu-wan, I run the command ```arp -a``` to show that the WAN interface on vyos1 is using its own IP address and the virtual IP.
+
+### Testing Multi-Factor SSH from WAN to web01
+From xubuntu-wan, I used the SSH command, ```ssh zachary@10.0.17.114```. The address in the command is the VRRP address. Executing this command established a connection to web01, and required the entry of a password and verification code to log in.
+
+### Determining Active Firewall From LAN
+Using the command, ```tracepath 10.0.17.2```, will reveal the active firewall. The ```arp -a``` command can also be used to show that the LAN interfaces on vyos1 and 2 are using its own IP address and the virtual IP is sharing a MAC with the active router.
+
+### Confirming VRRP Redundancy
+I disconnected vyos1 from all connected networks, and ran all of the above tests again. The tracepath command run from the lan-xubuntu system, now shows vyos2 as the active router.
