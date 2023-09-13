@@ -20,9 +20,9 @@ The next portion of this page will cover each system and the setup and configura
 ### Network Information:
 - Eth0(WAN) IP : 10.0.17.24
 - Eth1(LAN) IP : 10.0.5.2
-- Virtual IP(LAN): 10.0.5.1
-- Virtual IP(WAN): 10.0.17.114
-- Default Gateway: 10.0.17.2
+- Virtual IP(LAN) : 10.0.5.1
+- Virtual IP(WAN) : 10.0.17.114
+- Default Gateway : 10.0.17.2
 - Name Server: 10.0.17.2
 
 ### Network Configuration Commands:
@@ -36,15 +36,53 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set service dns forwarding allow-from '10.0.5.0/24'
 set service dns forwarding listen-address '10.0.5.2'
 set service dns forwarding system
-set service ssh listen-address '0.0.0.0'
-set system host-name 'vyos01-zachary'
 set system name-server '10.0.17.2'
 
 ```
 
+### Port Forwarding
+
+The commands below are used to port forward from the LAN to the WAN. This allows internet connection from the LAN network.
+```
+set nat source rule 10 description 'NAT from LAN to WAN'
+set nat source rule 10 outbound-interface 'eth0'
+set nat source rule 10 source address '10.0.5.0/24'
+set nat source rule 10 translation address 'masquerade'
+```
+
+The commands below are used to port forward services from the WAN to web01 on the LAN. The services being forwarded are HTTP and SSH.
+```
+set nat destination rule 10 description 'HTTP->web01'
+set nat destination rule 10 destination port '80'
+set nat destination rule 10 inbound-interface 'eth0'
+set nat destination rule 10 protocol 'tcp'
+set nat destination rule 10 translation address '10.0.5.100'
+set nat destination rule 10 translation port '80'
+set nat destination rule 20 description 'SSH to web01'
+set nat destination rule 20 destination port '22'
+set nat destination rule 20 inbound-interface 'eth0'
+set nat destination rule 20 protocol 'tcp'
+set nat destination rule 20 translation address '10.0.5.100'
+set nat destination rule 20 translation port '22'
+```
 
 ### Virtual Router Redundancy Protocol(VRRP)
+VRRP is used to create redundancy between vyos1 and vyos2. It allows for multiple devices to share a virtual IP address. This creates an environment where if one device goes down, the other device will still supply services to connected devices. The commands below were used to configure VRRP:
+```
+set high-availability vrrp group langroup address 10.0.5.1/24
+set high-availability vrrp group langroup interface 'eth1'
+set high-availability vrrp group langroup priority '200'
+set high-availability vrrp group langroup vrid '10'
+set high-availability vrrp group wangroup14 address 10.0.17.114/24
+set high-availability vrrp group wangroup14 interface 'eth0'
+set high-availability vrrp group wangroup14 priority '200'
+set high-availability vrrp group wangroup14 vrid '164'
+```
 
+This is where the virtual IP addresses are set. The priority specifies which devices are prioritized when being connected to by other devices. The higher the number, the higher the priority.
+
+At this point, I ran the following command to have the system listen on the virtual IP address as a DNS server:
+```set service dns forwarding listen-address '10.0.5.1'```
 
 ## vyos2
 Network Information:
@@ -55,35 +93,133 @@ Network Information:
 - Default Gateway: 10.0.17.2
 - Name Server: 10.0.17.2
 
+### Network Configuration Commands:
+The following commands were used for vyos1's network configuration(Virtual IPs are from VRRP Setup):
+```
+set interfaces ethernet eth0 address '10.0.17.84/24'
+set interfaces ethernet eth0 description 'WAN'
+set interfaces ethernet eth1 address '10.0.5.3/24'
+set interfaces ethernet eth1 description 'LAN'
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set service dns forwarding allow-from '10.0.5.0/24'
+set service dns forwarding listen-address '10.0.5.3'
+set service dns forwarding system
+set system name-server '10.0.17.2'
+```
+
+### Port Forwarding
+
+The commands below are used to port forward from the LAN to the WAN. This allows internet connection from the LAN network.
+```
+set nat source rule 10 description 'NAT from LAN to WAN'
+set nat source rule 10 outbound-interface 'eth0'
+set nat source rule 10 source address '10.0.5.0/24'
+set nat source rule 10 translation address 'masquerade'
+```
+
+The commands below are used to port forward services from the WAN to web01 on the LAN. The services being forwarded are HTTP and SSH.
+```
+set nat destination rule 10 description 'HTTP->Web01'
+set nat destination rule 10 destination port '80'
+set nat destination rule 10 inbound-interface 'eth0'
+set nat destination rule 10 protocol 'tcp'
+set nat destination rule 10 translation address '10.0.5.100'
+set nat destination rule 10 translation port '80'
+set nat destination rule 20 description 'SSH to web01'
+set nat destination rule 20 destination port '22'
+set nat destination rule 20 inbound-interface 'eth0'
+set nat destination rule 20 protocol 'tcp'
+set nat destination rule 20 translation address '10.0.5.100'
+set nat destination rule 20 translation port '22'
+```
+
+### Virtual Router Redundancy Protocol(VRRP)
+VRRP is used to create redundancy between vyos1 and vyos2. It allows for multiple devices to share a virtual IP address. This creates an environment where if one device goes down, the other device will still supply services to connected devices. The commands below were used to configure VRRP:
+```
+set high-availability vrrp group langroup address 10.0.5.1/24
+set high-availability vrrp group langroup interface 'eth1'
+set high-availability vrrp group langroup priority '100'
+set high-availability vrrp group langroup vrid '10'
+set high-availability vrrp group wangroup14 address 10.0.17.114/24
+set high-availability vrrp group wangroup14 interface 'eth0'
+set high-availability vrrp group wangroup14 priority '100'
+set high-availability vrrp group wangroup14 vrid '164'
+```
+
+This is where the virtual IP addresses are set. The priority specifies which devices are prioritized when being connected to by other devices. The higher the number, the higher the priority. Vyos2 is the backup, as it has lower priority than vyos 1.
+
+At this point, I ran the following command to have the system listen on the virtual IP address as a DNS server:
+```set service dns forwarding listen-address '10.0.5.1'```
 
 ## All Vyos configuration commands:
 The links below lead to files containing the configuration commands for vyos1 and vyos2
 - [Vyos1 Config](https://github.com/Zacham17/my-tech-journal/blob/master/SEC440/vyos01_week3_config.txt)
 - [Vyos2 Config](https://github.com/Zacham17/my-tech-journal/blob/master/SEC440/vyos02_week3_config.txt)
 
+NOTE: The following command can be used to show the configuration commands that have been used on a vyos machine:
+```
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"```
+```
+
+
 ## xubuntu-wan
 
-Network Information:
+### Network Information:
 - IP : 10.0.17.54
 - Default Gateway: 10.0.17.2
 - Name Server: 10.0.17.2
 
+The network information was configured using the GUI in Linux.
+
 ## xubuntu-lan
 
-Network Information:
+### Network Information:
 - IP : 10.0.5.6
 - Default Gateway: 10.0.5.1
 - Name Server: 10.0.5.1
 
+The network information was configured using the GUI in Linux. As seen, the default gateway was set to the virtual IP address created with VRRP.
+
 ## web01
 
-Network Information:
+### Network Information:
 - IP : 10.0.5.100
 - Default Gateway: 10.0.5.1
 - Name Server: 10.0.5.1
 
+The network information was configured using the nmtui tool. As seen, the default gateway was set to the virtual IP address created with VRRP.
 
-Command Used to show configuration commands on vyos:
-```show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"```
+### Two-Factor Authentication With SSH
+I configured TFA SSH on web01 using google authenticator. I took the following steps.
+
+1. Run the Commands below from web01:
+```
+sudo yum update
+sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+sudo yum install google-authenticator
+```
+
+2. Run the command ```google-authenticator```, to initialize google authentication. Respond to the prompts as follows:
+- Make tokens “time-based”: yes
+  - When the QR code appears, scan it in the google authenticator app to generate a code.
+- Update the .google_authenticator file: yes
+- Disallow multiple uses: yes
+- Increase the original generation time limit: no
+- Enable rate-limiting: yes
+
+
+3. To make SSH use the installed Google Authenticator PAM module, add the following line to the /etc/pam.d/sshd file:
+```auth required pam_google_authenticator.so```
+
+4. Modify the /etc/ssh/sshd_config file by changing "ChallengeResponseAuthentication" from no to yes.
+
+5. Restart the ssh service using ```sudo systemctl restart sshd.service```
+
+Now when connecting to web01 over an ssh connection on the user's account that generated the authentication code, there will be a prompt after the password to enter a verification code.
+
+
+
+
+
 
 ## Requirement Testing
