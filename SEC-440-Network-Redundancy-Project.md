@@ -189,6 +189,22 @@ The network information was configured using the GUI in Linux. As seen, the defa
 
 The network information was configured using the nmtui tool. As seen, the default gateway was set to the virtual IP address created with VRRP.
 
+### HTTPD Setup
+I installed apache web server onto web01.
+
+I ran the commands below:
+```
+sudo yum update httpd
+sudo yum install httpd
+
+sudo firewall-cmd --permanent --add-service=http
+sudo firewall-cmd --permanent --add-service=https
+sudo firewall-cmd --reload
+```
+
+In the /var/www/html/ directory, I added an index.html file with arbitrary code to identify web01.
+I then started the httpd service by running the command ```sudo systemctl start httpd```
+
 ### Two-Factor Authentication With SSH
 I configured TFA SSH on web01 using google authenticator. I took the following steps.
 
