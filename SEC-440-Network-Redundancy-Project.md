@@ -239,3 +239,12 @@ Using the command, ```tracepath 10.0.17.2```, will reveal the active firewall. T
 
 ### Confirming VRRP Redundancy
 I disconnected vyos1 from all connected networks, and ran all of the above tests again. The tracepath command run from the lan-xubuntu system, now shows vyos2 as the active router.
+
+
+# Reflection
+I found this lab fairly simple, since it mostly refers back to a previous course I took. New thing that I learned how to do include configuring VRRP and Two Factor Authentication over SSH. Setting up VRRP was interesting to do and I think it will become useful in the future. I think redundancy is important in systems just in case something breaks. Something I had to remember for this lab is that when navigating to web01 from the WAN, the address to contact is the WAN address for the router(whether that be vyos1, vyos2, or the vrrp ip).
+
+### References:
+The following links lead to references used to complete this project:
+- [Vyos](https://docs.vyos.io/en/equuleus/configuration/highavailability/index.html#:~:text=VRRP%20)
+- [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7)
