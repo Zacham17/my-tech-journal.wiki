@@ -201,7 +201,7 @@ Keepalived is used to establish redundancy between ha01 and ha02 load balancers 
 1. Run the command ```sudo apt install keepalived``` to install the service
 2. Run the command ```sudo sed -i 's/#net.ipv4.ip_forward=1/net.ipv4.ip_forward=1/' /etc/sysctl.conf``` to allow for ip address forwarding
 3. As the root user, run the command echo "net.ipv4.ip_nonlocal_bind = 1" >> /etc/sysctl.conf``` to allow the interface to be bound to keepalived.
-4. Create and edit the /etc/keepalived/keepalived.conf file. The configuration used can be found [here]. This configuration sets the virtual IP address to 10.0.6.10, identifies peer devices, and sets the priority of the system. ha01 is the master system.
+4. Create and edit the /etc/keepalived/keepalived.conf file. The configuration used can be found [here](https://github.com/Zacham17/my-tech-journal/blob/master/SEC440/ha01_keepalived_config_week4.txt). This configuration sets the virtual IP address to 10.0.6.10, identifies peer devices, and sets the priority of the system. ha01 is the master system.
 5. Run the command ```sudo systemctl start keepalived``` to start the service, and ```sudo systemctl enable keepalived``` to start the service on boot.
 
 The HAProxy service can also be started/restarted now using the command ```sudo systemctl start haproxy``` or ```sudo systemctl restart haproxy```. 
@@ -247,7 +247,7 @@ Keepalived is used to establish redundancy between ha01 and ha02 load balancers 
 1. Run the command ```sudo apt install keepalived``` to install the service
 2. Run the command ```sudo sed -i 's/#net.ipv4.ip_forward=1/net.ipv4.ip_forward=1/' /etc/sysctl.conf``` to allow for ip address forwarding
 3. As the root user, run the command echo "net.ipv4.ip_nonlocal_bind = 1" >> /etc/sysctl.conf``` to allow the interface to be bound to keepalived.
-4. Create and edit the /etc/keepalived/keepalived.conf file. The configuration used can be found [here]. This configuration sets the virtual IP address to 10.0.6.10, identifies peer devices, and sets the priority of the system. ha02 is the backup system.
+4. Create and edit the /etc/keepalived/keepalived.conf file. The configuration used can be found [here](https://github.com/Zacham17/my-tech-journal/blob/master/SEC440/ha02_keepalived_config_week4.txt). This configuration sets the virtual IP address to 10.0.6.10, identifies peer devices, and sets the priority of the system. ha02 is the backup system.
 5. Run the command ```sudo systemctl start keepalived``` to start the service, and ```sudo systemctl enable keepalived``` to start the service on boot.
 
 The HAProxy service can also be started/restarted now using the command ```sudo systemctl start haproxy``` or ```sudo systemctl restart haproxy```. 
