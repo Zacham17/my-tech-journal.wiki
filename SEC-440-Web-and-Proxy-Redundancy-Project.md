@@ -127,8 +127,8 @@ This is where the virtual IP addresses are set. The priority specifies which dev
 
 ## All Vyos configuration commands:
 The links below lead to files containing the configuration commands for vyos1 and vyos2
-- [Vyos1 Config](https://github.com/Zacham17/my-tech-journal/blob/master/SEC440/vyos01_week4_config.txt)
-- [Vyos2 Config](https://github.com/Zacham17/my-tech-journal/blob/master/SEC440/vyos02_week4_config.txt)
+- [Vyos1 Week 4 Config](https://github.com/Zacham17/my-tech-journal/blob/master/SEC440/vyos01_week4_config.txt)
+- [Vyos2 Week 4 Config](https://github.com/Zacham17/my-tech-journal/blob/master/SEC440/vyos02_week4_config.txt)
 
 NOTE: The following command can be used to show the configuration commands that have been used on a vyos machine:
 ```
