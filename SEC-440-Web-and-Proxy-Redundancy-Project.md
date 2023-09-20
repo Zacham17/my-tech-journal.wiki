@@ -259,7 +259,7 @@ To test that I met the objectives of this project, I performed the following act
 
 | Step # | Description | Command/Action |
 | ------ | ----------- | ---- |
-| 1 | On xubuntu-wan, curl the vyos virtual WAAN IP address. This should show the contents of the web page on the active web server. This will show that load balancing is active and redundancy is active. | ```curl http://10.0.17.114``` |
+| 1 | On xubuntu-wan, curl the vyos virtual WAN IP address. This should show the contents of the web page on the active web server. This will show that load balancing is active and redundancy is active. | ```curl http://10.0.17.114``` |
 | 2 | Bring down the active vyos router. | Disconnect vyos1 in vcenter.  <br>```show vrrp``` on WAN <br>```arp -a``` on WAN |
 | 3 | Repeat step 1. This will show that the backup router is now being used, showing that there is redundancy. | ```curl http://10.0.17.114``` |
 | 4 | Bring down a web server. | Disconnect a webserver from the network in vcenter.|
