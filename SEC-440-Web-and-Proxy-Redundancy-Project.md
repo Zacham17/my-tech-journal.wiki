@@ -257,29 +257,22 @@ Redundancy between the load balancers is now establish and both HA01 and HA02 wi
 # Requirement Testing
 To test that I met the objectives of this project, I performed the following actions:
 
-### Testing HTTP from WAN to web01
-From xubuntu-wan, I used the curl command to check http connectivity.
-- Running ```curl http://10.0.17.24``` should be successful in reaching web01 as vyos01 is the primary router
-- Running ```curl http://10.0.17.84``` should be fail in reaching web01 as vyos02 is the backup and isn't used while vyos01 is active.
-- Running ```curl http://10.0.17.114``` should be successful in reaching web01 as that is the virtual IP being used by both vyos1 and vyos2.
-
-### Demonstrate virtual IP address usage
-From xubuntu-wan, I run the command ```arp -a``` to show that the WAN interface on vyos1 is using its own IP address and the virtual IP.
-
-### Testing Multi-Factor SSH from WAN to web01
-From xubuntu-wan, I used the SSH command, ```ssh zachary@10.0.17.114```. The address in the command is the VRRP address. Executing this command established a connection to web01, and required the entry of a password and verification code to log in.
-
-### Determining Active Firewall From LAN
-Using the command, ```tracepath 10.0.17.2```, will reveal the active firewall. The ```arp -a``` command can also be used to show that the LAN interfaces on vyos1 and 2 are using its own IP address and the virtual IP is sharing a MAC with the active router.
-
-### Confirming VRRP Redundancy
-I disconnected vyos1 from all connected networks, and ran all of the above tests again. The tracepath command run from the lan-xubuntu system, now shows vyos2 as the active router.
+| Step # | Description | Command/Action |
+| ------ | ----------- | ---- |
+| 1 | On xubuntu-wan, curl the vyos virtual WAAN IP address. This should show the contents of the web page on the active web server. This will show that load balancing is active and redundancy is active. | ```curl http://10.0.17.114``` |
+| 2 | Bring down the active vyos router. | Disconnect vyos1 in vcenter.  <br>```show vrrp``` on WAN <br>```arp -a``` on WAN |
+| 3 | Repeat step 1. This will show that the backup router is now being used, showing that there is redundancy. | ```curl http://10.0.17.114``` |
+| 4 | Bring down a web server. | Disconnect a webserver from the network in vcenter.|
+| 5 | Repeat step 1. This will show that the active web server is being used, showing that there is redundancy. | ```curl http://10.0.17.114``` |
+| 6 | Bring down the active proxy server. | Disconnect ha01 in vcenter. <br> ```ip a``` on ha01 and ha02 |
+| 7 | Repeat step 1. This will show that the backup haproxy server is now being used, showing that there is redundancy among the haproxy servers. | ```curl http://10.0.17.114``` |
 
 
 # Reflection
-I found this lab fairly simple, since it mostly refers back to a previous course I took. New thing that I learned how to do include configuring VRRP and Two Factor Authentication over SSH. Setting up VRRP was interesting to do and I think it will become useful in the future. I think redundancy is important in systems just in case something breaks. Something I had to remember for this lab is that when navigating to web01 from the WAN, the address to contact is the WAN address for the router(whether that be vyos1, vyos2, or the vrrp ip).
+I found this lab fairly simple, as it built off of the previous project and involved a lot of the same techniques. Some new topics I learned implementing are load balancing with HAProxy and redundant routing using keepalived. Learning about these two services and how to implement them may prove useful.
 
 ### References:
 The following links lead to references used to complete this project:
-- [Vyos](https://docs.vyos.io/en/equuleus/configuration/highavailability/index.html#:~:text=VRRP%20)
-- [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7)
+- [ServerLab - Netplan](https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-configure-networking-in-ubuntu-20-04-with-netplan/)
+- [Kifarunix - HAProxy on Ubuntu](https://kifarunix.com/install-and-setup-haproxy-on-ubuntu-20-04/)
+- [Kifarunix - Keepalived on Ubuntu with HAProxy](https://kifarunix.com/configure-highly-available-haproxy-with-keepalived-on-ubuntu/?expand_article=1)
