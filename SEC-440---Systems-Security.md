@@ -2,3 +2,5 @@
 - [Project 1 - Network Redundancy](https://github.com/Zacham17/my-tech-journal/wiki/SEC-440-Network-Redundancy-Project)
 
 - [Project 2 - Web and Proxy Redundancy](https://github.com/Zacham17/my-tech-journal/wiki/SEC-440-Web-and-Proxy-Redundancy-Project)
+
+- [[Project 3 - Application Redundancy]]
