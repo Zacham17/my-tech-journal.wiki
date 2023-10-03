@@ -1,73 +1,77 @@
 In this project, I completed the following objectives:
 - Configured and Networked the following systems:
-  - ha01(Load Balancing system)
-  - ha02(Load Balancing System)
-  - web02
-- Configured redundant Load Balancing and Web Servers
-- Configured port forwarding for the following:
-  - HTTP(port 80) from the WAN to port 8080 on the load balancers on the OPT network
-  - NAT from the OPT network to the WAN network
-- Set redundant default gateway on OPT systems
+  - db01(MariaDB Database)
+  - db02(MariaDB Database)
+  - db03(MariaDB Database)
+- Configured MariaDB on db01, db02, and db03
+- Configured the database servers as a galera cluster
 
 The next portion of this page will cover each system and the setup and configuration involved for this project.
 
-# vyos1 Updated Configuration
-This sections will outline additional changes made to the vyos1 system since Project 1.
+# db01 Configuration
+This sections will outline the setup configuration for db01.
 
 ### Network Information:
-- Eth0(WAN) IP : 10.0.17.24
-- Eth1(LAN) IP : 10.0.5.2
-- Eth2(OPT) IP : 10.0.6.2
-- Virtual IP(LAN) : 10.0.5.1
-- Virtual IP(WAN) : 10.0.17.114
-- Virtual IP(OPT) : 10.0.6.1
-- Default Gateway : 10.0.17.2
-- Name Server: 10.0.17.2
+- IP : 10.0.5.201/24
+- Default Gateway : 10.0.5.1
+- Name Server: 10.0.5.1
 
-### Network Configuration Commands:
-The following commands were used for vyos1's network configuration for the newly added OPT network:
-```
-set interfaces ethernet eth2 address '10.0.6.2/24'
-set interfaces ethernet eth2 description 'OPT'
-set service dns forwarding allow-from '10.0.6.0/24'
-set service dns forwarding listen-address '10.0.6.1'
-set service dns forwarding listen-address '10.0.6.2'
-```
+### Network Configuration with Netplan:
+Netplan can be used to configure the network on db01. The file ```/etc/netplan/00-installer-config.yaml``` contains the network configuration. The configuration used for db01 is shown below:<br>
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/e68fe1cb-9152-447f-b786-a77dfa630027)
 
-### Port Forwarding
+The commands ```sudo netplan try``` and ```sudo netplan apply``` can be used to apply the configuration.
 
-The commands below are used to port forward from the LAN to the WAN. This allows internet connection from the LAN network.
-```
-set nat source rule 20 description 'NAT from OPT to WAN'
-set nat source rule 20 outbound-interface 'eth0'
-set nat source rule 20 source address '10.0.6.0/24'
-set nat source rule 20 translation address 'masquerade'
-```
 
-In this project, HTTP traffic will now be forwarded to the Load Balancers and then the web servers rather than directly to the web servers.
+# db02 Configuration
+This sections will outline the setup configuration for db02.
 
-The nat rule that forwards http traffic directly to port 80 on web01 can be removed. This is done using the command, ```del nat destination rule 10```
+### Network Information:
+- IP : 10.0.5.202/24
+- Default Gateway : 10.0.5.1
+- Name Server: 10.0.5.1
 
-The commands below are used to port forward connection on port 80 from the WAN to the load balancers on the OPT network.
-```
-set nat destination rule 30 description 'HTTP->Load Balancers'
-set nat destination rule 30 destination port '80'
-set nat destination rule 30 inbound-interface 'eth0'
-set nat destination rule 30 protocol 'tcp'
-set nat destination rule 30 translation address '10.0.6.10'
-set nat destination rule 30 translation port '8080'
-```
+### Network Configuration with Netplan:
+Netplan can be used to configure the network on db01. The file ```/etc/netplan/00-installer-config.yaml``` contains the network configuration. The configuration used for db02 is shown below:<br>
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/5d0c81c7-6620-4274-86ed-9ae2d73e4682)
 
-### Virtual Router Redundancy Protocol(VRRP)
-VRRP is used to create redundancy between vyos1 and vyos2. It allows for multiple devices to share a virtual IP address. This creates an environment where if one device goes down, the other device will still supply services to connected devices. The commands below were used to configure VRRP for the OPT network:
-```
-set high-availability vrrp group optgroup address 10.0.6.1/24
-set high-availability vrrp group optgroup interface 'eth2'
-set high-availability vrrp group optgroup priority '200'
-set high-availability vrrp group optgroup vrid '20'
-```
 
-This is where the virtual IP addresses are set. The priority specifies which devices are prioritized when being connected to by other devices. The higher the number, the higher the priority. Vyos1 is the master in this scenario.
+The commands ```sudo netplan try``` and ```sudo netplan apply``` can be used to apply the configuration.
+
+
+# db03 Configuration
+This sections will outline the setup configuration for db03.
+
+### Network Information:
+- IP : 10.0.5.203/24
+- Default Gateway : 10.0.5.1
+- Name Server: 10.0.5.1
+
+### Network Configuration with Netplan:
+Netplan can be used to configure the network on db03. The file ```/etc/netplan/00-installer-config.yaml``` contains the network configuration. The configuration used for db03 is shown below:<br>
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/e59ed15e-ee8b-4d37-92c0-b4f3b1cc8d9b0)
+
+
+The commands ```sudo netplan try``` and ```sudo netplan apply``` can be used to apply the configuration.
+
+# MariaDB and Galera Cluster Configuration:
+The following section will describe how to install and configure mariaDB and galera on each database system. Note that the primary node must be fully configured first. In this scenario, db01 is the primary node.
+
+## db01 Configuration
+- Before installing mariadb or galera, run the command ```sudo apt update``` to make sure packages are up to date.
+- To install MariaDB, use the command ```sudo apt install mariadb-server```
+- Install galera using ```sudo apt install galera-4```
+<br>
+Now galera needs to be configured to be used with the database servers. There are two files that need to be edited. The first file is ```/etc/mysql/mariadb.conf.d/60-galera.conf```
+<br>
+The portion of the 60-galera.conf file for db01 that needs to be changed can be seen below:
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/03ef53a9-c89c-4429-92d5-950a28d485a4)
+
+
+
+
+
+
 
 # vyos2 Updated Configuration
 Network Information:
