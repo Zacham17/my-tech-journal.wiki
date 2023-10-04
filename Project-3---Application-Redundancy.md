@@ -99,11 +99,11 @@ After executing the command, I was able to login to the database as the root use
 
 ## HAProxy Configuration:
 The HAProxy servers can be used for load balancing over the database servers. The /etc/haproxy/haproxy.cfg file needs to be updated.
-The additions on HA01 are below:
+The additions on HA01 are below:<br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/9e9df578-a6b2-43c5-9fa5-88817ffde851)
 
 
-The additions on HA02 are below:
+The additions on HA02 are below:<br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/767f1c5a-95fb-4343-bc60-4cc16d0e08fc)
 
 
