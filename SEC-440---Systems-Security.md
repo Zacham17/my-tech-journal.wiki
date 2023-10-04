@@ -6,4 +6,4 @@
 - [[Project 3 - Application Redundancy]]
 
 ## Assignments
-- [[Assignment 5.1]]
+- [Assignment 5.1](https://github.com/Zacham17/my-tech-journal/wiki/Assignment-5.1-Availability-and-Redundancy-Security-Reflection)
