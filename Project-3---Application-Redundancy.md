@@ -61,13 +61,11 @@ The following section will describe how to install and configure mariaDB and gal
 - Before installing mariadb or galera, run the command ```sudo apt update``` to make sure packages are up to date.
 - To install MariaDB, use the command ```sudo apt install mariadb-server```
 - Install galera using ```sudo apt install galera-4```
-<br>
 Now galera needs to be configured to be used with the database servers. There are two files that need to be edited. The first file is ```/etc/mysql/mariadb.conf.d/60-galera.conf```
-<br>
-The portion of the 60-galera.conf file for db01 that needs to be changed can be seen below:
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/03ef53a9-c89c-4429-92d5-950a28d485a4)
+The portion of the 60-galera.conf file for db01 that needs to be changed can be seen below:<br>
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/81e07553-9e2b-42cd-80f5-65111e707199)
 
-Additionally, the file ```/etc/mysql/mariadb.conf.d/50-server.cnf ``` needs to be edited for the bind address to be 0.0.0.0. The screenshot below shows this.
+Additionally, the file ```/etc/mysql/mariadb.conf.d/50-server.cnf ``` needs to be edited for the bind address to be 0.0.0.0. The screenshot below shows this:<br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/9e724c70-fab2-42c6-aa29-1717bd894271)
 
 Once the configurations have been set on db01, stop the mariadb service using ```sudo systemctl stop mariadb```
