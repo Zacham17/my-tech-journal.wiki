@@ -91,8 +91,9 @@ From the AWS Server, SSH to the ubuntu-LAN system using ```ssh USER@10.0.101.2``
 - Start the apache service using ```systemctl start apache```
 
 ## Test 2: Connect to AWS Server Web Server from Ubuntu-LAN
-To test connectivity to the web server on the AWS server, the command ```curl http://10.0.101.1:8080``` can be used.
+To test connectivity to the web server on the AWS server, the command ```curl http://10.0.101.1:8080``` can be used.<br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/82608233-ced6-40ef-b2ac-add4365975db)
+<br>
 The command should show the contents of the index.html page. Additionally, it should be reachable by a browser.<br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/eb9e1f19-d12e-451e-976a-67d433e73551)
 <br>
