@@ -68,9 +68,9 @@ PersistentKeepAlive = 25
 These configurations set the configuration for the wg0 interface, as well as for the peer. The peer configuration specifies systems that are allowed to connect using the wg0 interface.
 
 ## AWS Inbound Rules
-In the AWS Ec2 dashboard -> Security Groups, rules were added to the launch-wizard-1 security group to allow inbound connections to UDP port 51900 for wireguard connections, as well as All ICMP requests.
+In the AWS Ec2 dashboard -> Security Groups, rules were added to the launch-wizard-1 security group to allow inbound connections to UDP port 51900 for wireguard connections, as well as All ICMP requests.</br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/48bb6fe1-131b-4a69-a62a-41fc8c22b083)
-
+</br>
 ## Starting and Stopping Wireguard
 - To start wireguard, on each system use the command ```wg-quick up wg0```
 - To show wireguard status, on each system use the command ```wg show```
@@ -79,8 +79,9 @@ In the AWS Ec2 dashboard -> Security Groups, rules were added to the launch-wiza
 If any changes must be made to wg0.conf files, stop the wireguard service first.
 
 ## Test 1: SSH from AWS Server to Ubuntu-LAN
-From the AWS Server, SSH to the ubuntu-LAN system using ```ssh USER@10.0.101.2```. This command uses the wireguard IP address.
+From the AWS Server, SSH to the ubuntu-LAN system using ```ssh USER@10.0.101.2```. This command uses the wireguard IP address.</br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/5d6298f7-04af-4657-a242-f4981960b105)
+</br>
 
 # Configure Apache on AWS-Ubuntu
 - Install apache2 on the AWS server using ```sudo apt install apache2```
@@ -91,8 +92,9 @@ From the AWS Server, SSH to the ubuntu-LAN system using ```ssh USER@10.0.101.2``
 ## Test 2: Connect to AWS Server Web Server from Ubuntu-LAN
 To test connectivity to the web server on the AWS server, the command ```curl http://10.0.101.1:8080``` can be used.
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/82608233-ced6-40ef-b2ac-add4365975db)
-The command should show the contents of the index.html page. Additionally, it should be reachable by a browser.
+The command should show the contents of the index.html page. Additionally, it should be reachable by a browser.</br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/eb9e1f19-d12e-451e-976a-67d433e73551)
+</br>
 
 ## Forwarding via Ubuntu-LAN
 Using wireguard, connections can be forwarded through the wireguard interface. To do this, configuration must be added to the wg0.conf file on each system.
@@ -119,8 +121,9 @@ sysctl -p
 ```
 
 ## Test 3: Curling An Internal Web Server from AWS Server
-To test forwarding, a connection can be made to an internal web server from the AWS Server. To do this, the command ```curl 10.0.6.10:8080``` was used.
+To test forwarding, a connection can be made to an internal web server from the AWS Server. To do this, the command ```curl 10.0.6.10:8080``` was used.</br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/846ac201-7c4a-4e04-a739-aeb13ad8b8e2)
+</br>
 
 # Reflection
 In this lab, I learned about using wireguard to connect two systems and also how to configure wireguard to secure the traffic over the network, allowing for connections to be forwarded using wireguard. This lab was fairly simple and built upon skills using wireguard as well as AWS.
