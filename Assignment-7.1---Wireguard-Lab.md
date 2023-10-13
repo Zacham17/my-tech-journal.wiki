@@ -79,7 +79,8 @@ In the AWS Ec2 dashboard -> Security Groups, rules were added to the launch-wiza
 If any changes must be made to wg0.conf files, stop the wireguard service first.
 
 ## Test 1: SSH from AWS Server to Ubuntu-LAN
-From the AWS Server, SSH to the ubuntu-LAN system using ```ssh USER@10.0.101.2```. This command uses the wireguard IP address.</br>
+From the AWS Server, SSH to the ubuntu-LAN system using ```ssh USER@10.0.101.2```. This command uses the wireguard IP address.
+</br>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/5d6298f7-04af-4657-a242-f4981960b105)
 </br>
 
