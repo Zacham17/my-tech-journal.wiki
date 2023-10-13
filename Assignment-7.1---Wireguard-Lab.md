@@ -112,4 +112,17 @@ PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEP
 PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE
 ```
 
+On both systems, turn on forwarding using the following commands:
+```
+sysctl -w net.ipv4.ip_forward=1 
+sysctl -p
+```
+
+## Test 3: Curling An Internal Web Server from AWS Server
+To test forwarding, a connection can be made to an internal web server from the AWS Server. To do this, the command ```curl 10.0.6.10:8080``` was used.
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/846ac201-7c4a-4e04-a739-aeb13ad8b8e2)
+
+# Reflection
+In this lab, I learned about using wireguard to connect two systems and also how to configure wireguard to secure the traffic over the network, allowing for connections to be forwarded using wireguard. This lab was fairly simple and built upon skills using wireguard as well as AWS.
+
 
