@@ -22,7 +22,7 @@ The xubuntu-WAN system will be used to test the "test" OAuth Application. A flas
   - ```pip3 install virtualenvwrapper```
 
 3. Customize the flask app by following these steps:
-  1. test
+  - test
 
 
 # OAuth Prod App
