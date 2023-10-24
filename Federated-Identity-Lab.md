@@ -64,7 +64,7 @@ In AWS, I created and EC2 Ubuntu instance. I also added it to a security group t
 An OAuth app can be created in Github in Settings -> Developer Settings. 
 
 - I created a new OAuth App with the settings shown in the screenshot below:<br>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/f54fb8fc-cd68-464f-9788-c9358d95bed8)
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/07f78e25-1b43-4f70-9e08-33d647a76c83)
 <br>
 The Homepage and Authorization Callback URLs are using the public DNS for the AWS instance. Also make sure to take note of the client ID, as this will be used later.
 - Also, generate a client secret and make sure to take note of it, as it will be used later.
