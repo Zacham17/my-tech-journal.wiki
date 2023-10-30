@@ -83,10 +83,13 @@ On fs01:
 - Open the Windows Admin Center in the browser and connect to the wks1-zachary device.
 - Click "Settings" in the left pane
 - Navigate to "Remote Desktop" and choose the option "Allow Remote Connections to this computer", and check the checkbox:<br>
+
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/8498c7f8-735c-4522-90af-4a251755857d)
+
 <br>
 - Navigate back to the main page for wks1-zachary and in the left pane, select remote desktop
 - When asked for credentials enter domain administrator credentials, and a remote dektop connection should be made. The screenshot below shows this:<br>
+
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/48ff95a0-a7a3-4c9f-930f-4f31a69b5699)
 
 
