@@ -64,4 +64,12 @@ Windows Admin Center can be used for AD/DNS management remotely using the ad01 d
 
 ## Remote Administration and Management Using Powershell
 The following steps were completed from the Windows Admin Center browser interface on WKS1-zachary to get a powershell terminal for AD01.
-1. 
+1. Select AD01 and connect to it in the Windows Admin Center.
+2. In the left pane select Powershell. Enter the domain administrator credentials when prompted. There should now be a Powershell Terminal open for the ad01 system:
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/92c4c070-e819-4422-9b2d-19987405764e)
+
+## Accessing WKS1 using WAC from FS01
+To access WKS1 from Windows Admin Center, some extra steps need to be taken. The following steps need to be taken:
+<br>
+On ad01-zachary:
+- In Group Policy Management, create a group policy that...
