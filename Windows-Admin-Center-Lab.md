@@ -40,9 +40,28 @@ Windows Admin Center is a tool that can be used to remotely manage windows serve
 
 2. Devices can be added by clicking the “ADD” button. Add Wks1 and AD01 using this feature. Both systems can be searched for using active directory.
 
-After adding ad01 and wks1, you should see something that looks similar to the screenshot below
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/a32dab94-20b7-4fc9-85c2-6e99514714da)
+After adding ad01 and wks1, you should see something that looks similar to the screenshot below<br>
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/a32dab94-20b7-4fc9-85c2-6e99514714da)<br>
 
 
 ## Adding Extensions
 The Active Directory and DNS extension will be added to Windows Admin Center. The following steps explain how to do this.
+1. Click the settings icon in the top right of the Windows Admin Center window.
+2. In the pane of the left side of the window, under the Gateway section, select Extensions
+- Here you can see available extensions and installed extensions
+3. Under "Available Extensions", select the Active Directory extension and click install. Wait for the installation to complete and repeat this step for the DNS extension.
+
+## Active Directory and DNS Management
+Windows Admin Center can be used for AD/DNS management remotely using the ad01 device. The following steps explain how.
+1. In the main Windows Admin Center page that shows the connected devices, select ad01-zachary and click Connect
+2. Enter the domain administrator credentials to connect.
+3. To view Active Directory Management, select Active Directory in the Left Pane. 
+4. Clicking "Browse" will show an interface that allows for ADDS management similar to the screenshot below:<br>
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/8a937d12-a2b1-4c47-b74f-d079a5186422)<br>
+5. To view DNS, select DNS in the Left Pane. 
+6. Forward and Reverse Lookup zones can be viewed. Make sure to click the domain in order to see information. The screenshot below shows the forward lookup zone for my domain.<br>
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/d59048f6-f96a-4b77-a8e5-5957d86f8f4c)<br>
+
+## Remote Administration and Management Using Powershell
+The following steps were completed from the Windows Admin Center browser interface on WKS1-zachary to get a powershell terminal for AD01.
+1. 
