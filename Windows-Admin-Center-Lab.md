@@ -71,15 +71,15 @@ The following steps were completed from the Windows Admin Center browser interfa
 ## Accessing WKS1 using WAC from FS01
 To access WKS1 from Windows Admin Center, some extra steps need to be taken. The following steps need to be taken:
 <br>
-On ad01-zachary:
+On ad01-zachary:<br>
 - In Group Policy Management, create a group policy and set the following:
   - Enable "Allow Remote Server Management through WinRM" and set the alowwed IPv6 and IPv4 addresses to "*"(meaning all addresses). This setting can be found under Computer Configuration/Policies/Administrative Templates/Windows Components/Windows Remote Management(WinRM)/WinRMService.
 - Set an inbound firewall rule allowing the port for Windows Remote Management, which is port 5985. There is a preset option to configure this rule when setting it up. This setting can be found under Computer Configuration/Policies/Window Settings/Security Settings/Windows Defender Firewall with Advanced Security.
 <br>
-On wks1-zachary:
+On wks1-zachary:<br>
 - Restart the device or run the command ```gpupdate /force```
 <br>
-On fs01:
+On fs01:<br>
 - Open the Windows Admin Center in the browser and connect to the wks1-zachary device.
 - Click "Settings" in the left pane
 - Navigate to "Remote Desktop" and choose the option "Allow Remote Connections to this computer", and check the checkbox:<br>
