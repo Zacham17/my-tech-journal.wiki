@@ -87,5 +87,6 @@ On fs01:
 <br>
 - Navigate back to the main page for wks1-zachary and in the left pane, select remote desktop
 - When asked for credentials enter domain administrator credentials, and a remote dektop connection should be made. The screenshot below shows this:<br>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/577392b9-455c-4abd-bd24-9cfd4bb41749)
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/48ff95a0-a7a3-4c9f-930f-4f31a69b5699)
+
 
