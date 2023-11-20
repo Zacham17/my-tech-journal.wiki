@@ -10,3 +10,4 @@
 - [[Assignment 7.1 - Wireguard Lab]]
 - [[Federated Identity Lab]]
 - [[Windows Admin Center Lab]]
+- [[Lab 9.1 - Bert]]
