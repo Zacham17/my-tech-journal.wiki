@@ -12,3 +12,6 @@ This lab involves the steps to creating a vulnerable system using the Bert.exe a
 
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/81c005d0-9891-4eda-851a-4c6f25f5a243)
 <br>
+
+# Buffer Overflow of Bert
+### The Initial Fuzzing
