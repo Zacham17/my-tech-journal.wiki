@@ -105,3 +105,17 @@ An example of fuzzer6.py can be found [here](https://github.com/Zacham17/my-tech
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/3133596f-4e18-4f90-bcf8-846549b83f81)
 
 
+## Files Used In This Lab
+- [Fuzzer 1 Python](https://github.com/Zacham17/my-tech-journal/blob/master/sec480/targets/bert/fuzzer1.py)
+- [Fuzzer 2 Python](https://github.com/Zacham17/my-tech-journal/blob/master/sec480/targets/bert/fuzzer2-pattern-create.py)
+- [Badchars Python](https://github.com/Zacham17/my-tech-journal/blob/master/sec480/targets/bert/badchars.py)
+- [Fuzzer 5 Python](https://github.com/Zacham17/my-tech-journal/blob/master/sec480/targets/bert/fuzzer5-jump-esp.py)
+- [Fuzzer 6 Python](https://github.com/Zacham17/my-tech-journal/blob/master/sec480/targets/bert/fuzzer6-reverse-shell.py)
+
+
+### Extra Files(from previous testing)
+- [Fuzzer 3 Python](https://github.com/Zacham17/my-tech-journal/blob/master/sec480/targets/bert/fuzzer3-overwrite-eip.py) : used to further test EIP overwriting.
+- [Fuzzer 4 Python](https://github.com/Zacham17/my-tech-journal/blob/master/sec480/targets/bert/fuzzer4-badchars.py) : used to check for any bad characters.
+
+
+
