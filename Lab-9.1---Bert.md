@@ -64,7 +64,8 @@ Note: The address can be pasted into the follow expression box to show that it i
 - Creating a badchars variable and pasting the badchars.py output as the value.
 - Updating the buffer variable to add the prefix, offset, eip, and badchars variables together.
 <br>
-An example of the fuzzer5.py file can be found [here](https://github.com/Zacham17/my-tech-journal/blob/master/sec480/targets/bert/fuzzer5-jump-esp.py)
+
+An example of the fuzzer5.py file can be found [here](https://github.com/Zacham17/my-tech-journal/blob/master/sec480/targets/bert/fuzzer5-jump-esp.py).
 
 ***
 
