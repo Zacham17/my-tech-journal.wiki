@@ -141,5 +141,24 @@ The following steps outline how to install Tripwire:
         /home/zachary/testFiles        -> $(SEC_CRIT);
 }
 ```
-5. 
-## Using Cronjob to automate rsync and tripwire
+5. Save the twpol.exe file. To apply the changes, run the command: ```sudo twadmin -m P /etc/tripwire/twpol.txt```
+
+6. Initialize tripwire by running ```sudo tripwire --init```
+
+7. Run ```tripwire --check``` to check the directories, and then run a command similar to ``` twprint --print-report --twrfile /var/lib/tripwire/report/db03-zachary* > /home/zachary/tripwireReps/report.txt``` to output the binary report to a text file with something like the following. The twrfile directory will differ. 
+
+8. View the contents of the report.txt file to see any changes that were made.
+
+## Using Cronjob to automate rsync and tripwire 
+Cron can be used to schedule the commands used for directory backup and tripwire checks. This can be done by using the command ```sudo crontab -e -u root``` to open the contab file. Add the following content to the file:
+```
+0 0 * * * rsync -aAXv --delete --backup /home/zachary/testFiles/ /home/zachary/backups/testFiles_$(date +"%Y%m%d_%H%M%S")
+
+0 0 * * * tripwire --check
+
+0 0 * * * twprint --print-report --twrfile /var/lib/tripwire/report/db03-zachary* > /home/zachary/tripwireReps/report.txt
+```
+
+The "0 0 * * *" before each command specifies to run the commands at midnight on every day or every month, of every year. This automation allows for there to be multiple backups present so only a day's worth maximum of data is lost if files are lost or encrypted. The tripwire commands can be set to run more often as well if the user wants the files to be scanned more often than daily.
+
+
