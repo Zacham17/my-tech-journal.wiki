@@ -7,6 +7,8 @@ In this project, I completed the following objectives:
 - Configured the database servers as a galera cluster
 - Created a Simple PHP Web Application that interacts with the databases
 
+The code page for this project can be found [here](https://github.com/Zacham17/my-tech-journal/tree/master/SEC440/project4)
+
 # Ransomware
 ## The Process
 Three python files were used in this project. The ransomware file is called zamsomware.py, the key decryptor is called key_decrypt.py, and the file decryptor is is called. The process of file encryption and decryption is as follows:
