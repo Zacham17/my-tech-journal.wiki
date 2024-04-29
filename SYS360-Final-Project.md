@@ -528,4 +528,5 @@ Nc from Web Server to Database on tcp/3306(should be successful)
 Nc from Jump Box to Database on tcp/3306(Should Fail)
 [ec2-user ~]$ nc -v -z 10.10.15.60 3306
 
-
+# Part 2 - Incorporating CloudWatch and CloudTrail
+Part two of this project involves...
