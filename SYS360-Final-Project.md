@@ -15,7 +15,7 @@ Add the following details:
 - **IPv4 CIDR:** ```10.10.0.0/16```
 
 
-**Step 3:** \
+**Step 3:**\
 Click Create VPC to create the VPC.
 
 
@@ -163,19 +163,22 @@ Go to the EC2 Console
 **Step 2:**\
 In the left pane, click Elastic IP addresses
 
-**Step 1:**\Click Allocate Elastic IP Address
+**Step 3:**\
+Click Allocate Elastic IP Address
+> 💡 Make sure us-east-1 is selected at the border group
 
-Make sure us-east-1 is selected at the border group
+**Step 4:**\
+For the tags, add a tag with the following info:
+- **Key:** Name
+- **Value:** WebElasticIP
 
-For the tags, add a tag
-	Key: Name
-	Value: WebElasticIP
-
+**Step 5:**\
 Click Allocate Elastic IP Address
 
-Add another Elastic IP. Start by clicking Allocate Elastic IP address
+**Step 6:**\
+Add another Elastic IP. Start by clicking "Allocate Elastic IP address".
 
-Make sure us-east-1 is selected at the border group
+**Step 1:**\Make sure us-east-1 is selected at the border group
 
 For the tags, add a tag
 	Key: Name
