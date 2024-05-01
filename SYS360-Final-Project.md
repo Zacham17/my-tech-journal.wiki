@@ -5,125 +5,165 @@ This final project involves building an environment in AWS using EC2 Instances, 
 Part one of this project involves networking configuration and the building of the LAMP stack. This section will involve the steps that I took to implement each aspects of the networking and LAMP Stack.
 
 ## VPC Creation
+**Step 1:**\
 From the VPC console, select create VPC
 
-Name: ZMorrisFinalVPC
-IPv4 CIDR: 10.10.0.0/16
 
+**Step 2:**\
+Add the following details:
+- **Name:** ```ZMorrisFinalVPC```
+- **IPv4 CIDR:** ```10.10.0.0/16```
+
+
+**Step 3:** \
 Click Create VPC to create the VPC.
 
 
 ## Adding Subnets
-In the left pane, select Subnets
+To start adding subnets, in of the VPC console the left pane, select Subnets
 
 ### **For Public Subnet:**
+**Step 1:**\
 Select Create Subnet
 
-For the VPC ID choose ZMorrisFinalVPC
+For the VPC ID choose ```ZMorrisFinalVPC```
 
-Name: FinalSubnetPublic
-Availability Zone: us-east-1a
-IPv4 CIDR block: 10.10.0.0/16
-IPv4 subnet CIDR block: 10.10.10.0/24
+Set the following details for the VPC:
+- **Name:** ```FinalSubnetPublic```
+- **Availability Zone:** ```us-east-1a```
+- **IPv4 CIDR block:** ```10.10.0.0/16```
+- **IPv4 subnet CIDR block:** ```10.10.10.0/24```
 
+**Step 2:**\
 Click Create Subnet to create the subnet
 
 ### **For Private Subnet:**
+**Step 1:**\
 Select Create Subnet
 
-For the VPC ID choose ZMorrisFinalVPC
+**Step 2:**\
+For the VPC ID choose ```ZMorrisFinalVPC```:
 
-Name: FinalSubnetPrivate
-Availability Zone: us-east-1b
-IPv4 CIDR block: 10.10.0.0/16
-IPv4 subnet CIDR block: 10.10.15.0/24
+**Step 3:**\
+Set the following details for the Subnet:
+- **Name:** ```FinalSubnetPrivate```
+- **Availability Zone:** ```us-east-1b```
+- **IPv4 CIDR block:** ```10.10.0.0/16```
+- **IPv4 subnet CIDR block:** ```10.10.15.0/24```
 
+**Step 4:**\
 Click Create Subnet to create the subnet
 
 
-
-
-
 ## Internet Gateways Configuration:
+**Step 1:**\
 In the left pane, click “Internet Gateways”
 
+**Step 2:**\
 Click Create Internet Gateway
 
+**Step 3:**\
+Set the Name Tag: ```ZMorrisFinalIGW```
 
-Name Tag: ZMorrisFinalIGW
-
+**Step 4:**\
 Click “Create Internet Gateway” to create the IGW.
 
 
 ## Attach IGW to VPC:
+**Step 1:**\
 Select the “ZMorrisFinalIGW” Internet Gateway from the list
 
+**Step 2:**\
 Select Actions > Attach to VPC
 
+**Step 3:**\
 Choose the VPC with ZMorrisFinalVPC in the name
 
-Click “Attach Internet Gateway”
+**Step 4:**\Click “Attach Internet Gateway”
 
 
 
 ## Create Route Tables:
 
+**Step 1:**\
 Click Route Tables in the left pane
 
 ### **Public Route Table:**
+**Step 1:**\
 Click Create Route Table
 
-Name Tag: FinalPublicRouteTable.
-VPC: Select ZMorrisFinalVPC from the list.
+**Step 2:**\
+Add Details to the route table:
+- **Name Tag:** ```FinalPublicRouteTable```
+- **VPC:** Select ```ZMorrisFinalVPC``` from the list
 
+**Step 3:**\
 Click Create Route Table
 
 ### **Private Route Table:**
+**Step 1:**\
 Click Create Route Table
 
-- Name Tag: FinalPrivateRouteTable.
-- VPC: Select ZMorrisFinalVPC from the list.
+**Step 2:**\
+Add Details:
+- **Name Tag:** ```FinalPrivateRouteTable```
+- **VPC:** Select ```ZMorrisFinalVPC``` from the list
 
+**Step 3:**\
 Click Create Route Table
 
 
 
 
 ## Subnet Associations:
+The following section explains how to configure subnet associations for both the private and public subnets
 
 ### Public:
+**Step 1:**\
 In the Route tables list, check the box for the PublicRouteTable
 
+**Step 2:**\
 In the bottom pane, select the subnet associations tab, and click Edit Subnet Associations
 
+**Step 3:**\
 Select “FinalSubnetPublic” from the list, and click Save Associations.
 
 ### Private:
+**Step 1:**\
 In the Route tables list, check the box for the PrivateRouteTable
 
+**Step 2:**\
 In the bottom pane, select the subnet associations tab, and click Edit Subnet Associations
 
+**Step 3:**\
 Select “FinalSubnetPrivate” from the list, and click Save Associations.
 
 
 ## Allow Internet traffic to the VPC:
+**Step 1:**\
 Select the Public Route table from the list, go to the routes tab, and select edit routes
 
+**Step 2:**\
 Click Add Route
 
+**Step 3:**\
 Specify the following values:
-- Destination: 0.0.0.0/0
-- Target: Select Internet Gateway from the dropdown menu and choose the ZMorrisFinalIGW option from the list.
-- Click Save Changes
+- **Destination:** ```0.0.0.0/0```
+- **Target:** Select Internet Gateway from the dropdown menu and choose the ```ZMorrisFinalIGW``` option from the list.
+
+**Step 4:**\
+Click Save Changes
 
 
 ## Create Elastic IPs
 
+**Step 1:**\
 Go to the EC2 Console
 
+**Step 2:**\
 In the left pane, click Elastic IP addresses
 
-Click Allocate Elastic IP Address
+**Step 1:**\Click Allocate Elastic IP Address
 
 Make sure us-east-1 is selected at the border group
 
