@@ -27,7 +27,7 @@ Click Create VPC to create the VPC.
 ## Adding Subnets
 To start adding subnets, in of the VPC console the left pane, select Subnets
 
-### **For Public Subnet:**
+### <ins>**For Public Subnet:**</ins>
 **Step 1:**\
 Select Create Subnet
 
@@ -46,7 +46,7 @@ Click Create Subnet to create the subnet
 <br>  
 
 
-### **For Private Subnet:**
+### <ins>**For Private Subnet:**</ins>
 **Step 1:**\
 Select Create Subnet
 <br>  
@@ -123,7 +123,7 @@ Click Route Tables in the left pane
 <br>  
 
 
-### **Public Route Table:**
+### <ins>**Public Route Table:**</ins>
 **Step 1:**\
 Click Create Route Table
 <br>  
@@ -141,7 +141,7 @@ Click Create Route Table
 <br>  
 
 
-### **Private Route Table:**
+### <ins>**Private Route Table:**</ins>
 **Step 1:**\
 Click Create Route Table
 <br>  
@@ -163,7 +163,7 @@ Click Create Route Table
 ## Subnet Associations:
 The following section explains how to configure subnet associations for both the private and public subnets
 
-### Public:
+### <ins>Public:</ins>
 **Step 1:**\
 In the Route tables list, check the box for the PublicRouteTable
 <br>  
@@ -179,7 +179,7 @@ Select “FinalSubnetPublic” from the list, and click Save Associations.
 <br>  
 
 
-### Private:
+### <ins>Private:</ins>
 **Step 1:**\
 In the Route tables list, check the box for the PrivateRouteTable
 <br>  
@@ -334,7 +334,7 @@ Set the following options:
 ## Security Groups:
 In the EC2 or VPC console, select Security groups from the left pane. From here, we will set up a security group for each instance.
 
-### Web Security Group:
+### <ins>Web Security Group:</ins>
 **Step 1:**\
 Click Create security group
 <br>  
@@ -370,7 +370,7 @@ Set Inbound Rules:
 
 
 
-### Jumpbox Security Group:
+### <ins>Jumpbox Security Group:</ins>
 **Step 1:**\
 Click Create security group
 <br>  
@@ -396,7 +396,7 @@ Create Inbound Rules:
 
 
 
-### Database Security Group
+### <ins>Database Security Group</ins>
 **Step 1:**\
 Click Create security group
 <br>  
@@ -442,7 +442,7 @@ In the left pane, click Instances
 The next subsections outline how to create each instance.
 
 
-### Create Web Server Instance
+### <ins>Create Web Server Instance</ins>
 **Step 1:**\
 Click Launch Instance
 <br>  
@@ -480,7 +480,7 @@ Click Launch Instance
 
 
 
-### Create Jump Box Instance
+### <ins>Create Jump Box Instance</ins>
 **Step 1:**\
 Click Launch Instance
 <br>  
@@ -518,7 +518,7 @@ Click Launch Instance
 
 
 
-### Database Instance
+### <ins>Database Instance</ins>
 **Step 1:**\
 Click Launch Instance
 <br>  
@@ -657,7 +657,7 @@ Start and Enable Apache:
 
 
 
-### EC2 Database: Install MariaDB for MySQL
+### <ins>EC2 Database: Install MariaDB for MySQL</ins>
 
 **Step 1:**\
 Update Packages
@@ -761,7 +761,7 @@ MariaDB [(none)]> exit
 ```
 
 
-### EC2 Web: Install Wordpress
+### <ins>EC2 Web: Install Wordpress</ins>
 
 **Step 1:**\
 Install Wordpress:
@@ -906,7 +906,7 @@ You should see a wordpress dashboard when you log in. It should look like the fo
 
 
 
-### For Testing:
+### <ins>For Testing:</ins>
 On the Web Server and the jumpbox, install “nc”
 
 **Test 1:**\
@@ -927,28 +927,28 @@ Nc from Jump Box to Database on tcp/3306(Should Fail)
 
 ## Screenshot Deliverables for Part 1:
 
-### Wordpress Site and Admin Page
+### <ins>Wordpress Site and Admin Page</ins>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/1b76016e-23bb-4e5f-b411-779ac6c72494)
 
-### Successful netcat to Database Server on tcp/3306 from Web Server
+### <ins>Successful netcat to Database Server on tcp/3306 from Web Server</ins>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/ea0a110d-36d1-47ae-af85-f25518325105)
 
-### Unsuccessful netcat to Database server on tcp/3306 from Jumpbox
+### <ins>Unsuccessful netcat to Database server on tcp/3306 from Jumpbox</ins>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/e3f760c7-0afe-40bb-9483-526a88b5c106)
 
-### Successful SSH from Jumpbox to Database
+### <ins>Successful SSH from Jumpbox to Database</ins>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/127750d7-411d-4c98-b85c-ad284cc46219)
 
-### Unsuccessful SSH from Web Server to Database
+### <ins>Unsuccessful SSH from Web Server to Database</ins>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/3afbb696-edd1-4f34-b908-2df5e4a83dcb)
 
-### Web Security Group Information
+### <ins>Web Security Group Information</ins>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/00371d9f-79b4-4d66-b972-d2d2e2a82cc7)
 
-### Database Security Group Information
+### <ins>Database Security Group Information</ins>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/ecb4394a-a409-44fc-8124-a38c6145291f)
 
-### Jumpbox Security Group Information
+### <ins>Jumpbox Security Group Information</ins>
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/9266439c-19f0-4a71-9cc7-c95f3048d07c)
 
 
