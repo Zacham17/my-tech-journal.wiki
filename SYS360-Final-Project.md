@@ -890,8 +890,8 @@ In a browser, navigate to the web server public IP address. You should see a wor
 
 Fill in the Information to finish installation:
 - Site Title: ZMorrisFinalSite
-- Username: zmorriswpadmin
-- Password: F1n4lW0rd_P4$$
+- Username: YOUR_USERNAME
+- Password: YOUR_PASSWORD
 - Your Email: Provide an email address
 - Check “Discourage search engines from indexing this site”
 <br>  
