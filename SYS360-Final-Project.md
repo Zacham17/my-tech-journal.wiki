@@ -364,7 +364,8 @@ Set Inbound Rules:
 <br>  
 
 
-**Step 4:**\Click Create security group
+**Step 4:**\
+Click Create security group
 <br>  
 
 
