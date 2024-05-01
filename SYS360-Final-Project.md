@@ -928,29 +928,43 @@ Nc from Jump Box to Database on tcp/3306(Should Fail)
 ## Screenshot Deliverables for Part 1:
 
 ### <ins>Wordpress Site and Admin Page</ins>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/1b76016e-23bb-4e5f-b411-779ac6c72494)
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/1b76016e-23bb-4e5f-b411-779ac6c72494" width="300">
+
+***
 
 ### <ins>Successful netcat to Database Server on tcp/3306 from Web Server</ins>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/ea0a110d-36d1-47ae-af85-f25518325105)
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/ea0a110d-36d1-47ae-af85-f25518325105" width="300">
+
+***
 
 ### <ins>Unsuccessful netcat to Database server on tcp/3306 from Jumpbox</ins>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/e3f760c7-0afe-40bb-9483-526a88b5c106)
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/e3f760c7-0afe-40bb-9483-526a88b5c106" width="300">
+
+***
 
 ### <ins>Successful SSH from Jumpbox to Database</ins>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/127750d7-411d-4c98-b85c-ad284cc46219)
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/127750d7-411d-4c98-b85c-ad284cc46219" width="300">
+
+***
 
 ### <ins>Unsuccessful SSH from Web Server to Database</ins>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/3afbb696-edd1-4f34-b908-2df5e4a83dcb)
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/3afbb696-edd1-4f34-b908-2df5e4a83dcb" width="300">
+
+***
 
 ### <ins>Web Security Group Information</ins>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/00371d9f-79b4-4d66-b972-d2d2e2a82cc7)
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/00371d9f-79b4-4d66-b972-d2d2e2a82cc7" width="300">
+
+***
 
 ### <ins>Database Security Group Information</ins>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/ecb4394a-a409-44fc-8124-a38c6145291f)
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/ecb4394a-a409-44fc-8124-a38c6145291f" width="300">
+
+***
+
 
 ### <ins>Jumpbox Security Group Information</ins>
-![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/9266439c-19f0-4a71-9cc7-c95f3048d07c)
-
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/9266439c-19f0-4a71-9cc7-c95f3048d07c" width="300">
 
 
 ***
