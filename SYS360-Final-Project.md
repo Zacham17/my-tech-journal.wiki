@@ -976,7 +976,7 @@ Part two of this project involves setting up cloudwatch and cloudtrail to monito
 
 ## Configure Cloudwatch:
 
-### Instance Metrics Configuration:
+### <ins>Instance Metrics Configuration:</ins>
 
 **Step 1:**\
 Go to the EC2 Console
@@ -986,72 +986,129 @@ Go to the EC2 Console
 Navigate to the instances page in the left navigation pane.
 <br>  
 
-**Web and DB Instances:**\
+<ins>**Web and Database Instances:**</ins>\
 For each instance:
 - Check the box for the instance
 - Click Actions > Monitor and Troubleshoot > Manage detailed monitoring
 - Click “Enable” Under detailed monitoring
 <br>  
 
-**Jumpbox Instance:**\
-No actions needed
+<ins>**Jumpbox Instance:**</ins>\
+No actions are needed 
 <br>  
 
-**Cloudwatch Monitors:**\
+### **Cloudwatch Monitors:**
+**Step 1:**\
 Open the cloudwatch console
-- Choose Metrics > All Metrics in the navigation pane.
-- Click the EC2 Namespace in the bottom pane.
-- Choose Per-Instance Metrics in the bottom pane
 <br>  
 
-**CPU Utilization:**\
+**Step 2:**\
+Choose Metrics > All Metrics in the navigation pane.
+<br>  
+
+**Step 3:**\
+Click the EC2 Namespace in the bottom pane.
+<br>  
+
+**Step 4:**\
+Choose Per-Instance Metrics in the bottom pane
+<br>  
+
+**CPU Utilization Metrics:**\
+**Step 1:**\
 In the search field, enter CPUUtilization and press enter
-- Check the boxes for all three instances (Web, Jump, and Database)
-- Above the graph that appears, click the pencil icon to rename the graph, “FinalCPUGraph”, and click apply.
-- Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
-- Set the period for Web and Database to 1 Minute.
-- Click Actions > Attach to Dashboard
-- Click Create New under the dashboard search bar.
-- Set the name to “FinalCloudWatchDashboard” and click Create
-- Click “Add to Dashboard”
-- Click Save in the top right corner to save the dashboard.
+
+**Step 2:**\
+Check the boxes for all three instances (Web, Jump, and Database)
+
+**Step 3:**\
+Above the graph that appears, click the pencil icon to rename the graph, “FinalCPUGraph”, and click apply.
+
+**Step 4:**\
+Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
+
+**Step 5:**\
+Set the period for Web and Database to 1 Minute.
+
+**Step 6:**\
+Click Actions > Attach to Dashboard
+
+**Step 7:**\
+Click Create New under the dashboard search bar.
+
+**Step 8:**\
+Set the name to “FinalCloudWatchDashboard” and click Create
+
+**Step 9:**\
+Click “Add to Dashboard”
+
+**Step 10:**\
+Click Save in the top right corner to save the dashboard.
 <br>  
 
-**NetworkIn:**\
+**NetworkIn Metrics:**\
+**Step 1:**\
 In the search field, enter NetworkIn and press enter
-- Check the boxes for all three instances (Web, Jump, and Database) for NetworkIn 
-- Above the graph that appears, click the pencil icon to rename the graph, “FinalNetworkInGraph”, and click apply.
-- Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
-- Set the period for Web and Database to 1 Minute.
-- Click Actions > Attach to Dashboard
-- Select the “FinalCloudWatchDashboard” dashboard
-- Click “Add to Dashboard”
-- Click Save in the top right corner to save the dashboard.
-<br>  
+**Step 2:**\
+Check the boxes for all three instances (Web, Jump, and Database) for NetworkIn
+**Step 3:**\
+Above the graph that appears, click the pencil icon to rename the graph, “FinalNetworkInGraph”, and click apply.
+**Step 4:**\
+Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
+**Step 5:**\
+Set the period for Web and Database to 1 Minute.
+**Step 6:**\
+Click Actions > Attach to Dashboard
+**Step 7:**\
+Select the “FinalCloudWatchDashboard” dashboard
+**Step 8:**\
+Click “Add to Dashboard”
+**Step 9:**\
+Click Save in the top right corner to save the dashboard.
+<br>
 
-**NetworkOut:**\
+**NetworkOut Metrics:**\
+**Step 1:**\
 In the search field, enter NetworkOut and press enter
-- Check the boxes for all three instances (Web, Jump, and Database) for NetworkOut 
-- Above the graph that appears, click the pencil icon to rename the graph, “FinalNetworkOutGraph”, and click apply.
-- Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
-- Set the period for Web and Database to 1 Minute.
-- Click Actions > Attach to Dashboard
-- Select the “FinalCloudWatchDashboard” dashboard
-- Click “Add to Dashboard”
-- Click Save in the top right corner to save the dashboard.
-<br>  
+**Step 2:**\
+Check the boxes for all three instances (Web, Jump, and Database) for NetworkOut
+**Step 3:**\
+Above the graph that appears, click the pencil icon to rename the graph, “FinalNetworkOutGraph”, and click apply.
+**Step 4:**\
+Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
+**Step 5:**\
+Set the period for Web and Database to 1 Minute.
+**Step 6:**\
+Click Actions > Attach to Dashboard
+**Step 7:**\
+Select the “FinalCloudWatchDashboard” dashboard
+**Step 8:**\
+Click “Add to Dashboard”
+**Step 9:**\
+Click Save in the top right corner to save the dashboard.
+<br>
 
-**CPUCreditUsage:**\
+**CPUCreditUsage Metrics:**\
+**Step 1:**\
 In the search field, enter CPUCreditUsage and press enter
-- Check the boxes for all three instances (Web, Jump, and Database) for CPUCreditUsage
-- Above the graph that appears, click the pencil icon to rename the graph, “FinalCPUCreditUsageGraph”, and click apply.
-- Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
-- Set the period for Web and Database to 1 Minute.
-- Click Actions > Attach to Dashboard
-- Select the “FinalCloudWatchDashboard” dashboard
-- Click “Add to Dashboard”
-- Click Save in the top right corner to save the dashboard.
-<br>  
+**Step 2:**\
+Check the boxes for all three instances (Web, Jump, and Database) for CPUCreditUsage
+**Step 3:**\
+Above the graph that appears, click the pencil icon to rename the graph, “FinalCPUCreditUsageGraph”, and click apply.
+**Step 4:**\
+Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
+**Step 5:**\
+Set the period for Web and Database to 1 Minute.
+**Step 6:**\
+Click Actions > Attach to Dashboard
+**Step 7:**\
+Select the “FinalCloudWatchDashboard” dashboard
+**Step 8:**\
+Click “Add to Dashboard”
+**Step 9:**\
+Click Save in the top right corner to save the dashboard.
+<br>
+
 
 ### Cloudwatch Alerts:
 
