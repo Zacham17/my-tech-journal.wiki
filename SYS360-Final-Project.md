@@ -986,18 +986,18 @@ Go to the EC2 Console
 Navigate to the instances page in the left navigation pane.
 <br>  
 
-<ins>**Web and Database Instances:**</ins>\
+### <ins>**Web and Database Instances:**</ins>
 For each instance:
 - Check the box for the instance
 - Click Actions > Monitor and Troubleshoot > Manage detailed monitoring
 - Click “Enable” Under detailed monitoring
 <br>  
 
-<ins>**Jumpbox Instance:**</ins>\
+### <ins>**Jumpbox Instance:**</ins>
 No actions are needed 
 <br>  
 
-### **Cloudwatch Monitors:**
+### <ins>**Cloudwatch Monitors:**</ins>
 **Step 1:**\
 Open the cloudwatch console
 <br>  
@@ -1011,10 +1011,10 @@ Click the EC2 Namespace in the bottom pane.
 <br>  
 
 **Step 4:**\
-Choose Per-Instance Metrics in the bottom pane
+Choose Per-Instance Metrics in the bottom pane. We will be setting up the monitorization of four metrics. The metrics to be monitored are CPU Utilization, Network Traffic In, Network Traffic Out, and CPU Credit Usage
 <br>  
 
-**CPU Utilization Metrics:**\
+<ins>**CPU Utilization Metrics:**</ins>\
 **Step 1:**\
 In the search field, enter CPUUtilization and press enter
 
@@ -1046,7 +1046,9 @@ Click “Add to Dashboard”
 Click Save in the top right corner to save the dashboard.
 <br>  
 
-**NetworkIn Metrics:**\
+<br>  
+
+<ins>**NetworkIn Metrics:**</ins>\
 **Step 1:**\
 In the search field, enter NetworkIn and press enter
 
@@ -1075,7 +1077,9 @@ Click “Add to Dashboard”
 Click Save in the top right corner to save the dashboard.
 <br>
 
-**NetworkOut Metrics:**\
+<br>  
+
+<ins>**NetworkOut Metrics:**</ins>\
 **Step 1:**\
 In the search field, enter NetworkOut and press enter
 
@@ -1104,7 +1108,9 @@ Click “Add to Dashboard”
 Click Save in the top right corner to save the dashboard.
 <br>
 
-**CPUCreditUsage Metrics:**\
+<br>  
+
+<ins>**CPUCreditUsage Metrics:**</ins>\
 **Step 1:**\
 In the search field, enter CPUCreditUsage and press enter
 
@@ -1133,75 +1139,127 @@ Click “Add to Dashboard”
 Click Save in the top right corner to save the dashboard.
 <br>
 
+<br>  
 
-### Cloudwatch Alerts:
+### <ins>Cloudwatch Alerts:</ins>
 
 **Step 1:**\
 Go to the EC2 Console
-
-- Navigate to the instances page in the left navigation pane.
 <br>  
 
-**For the database Instance:**\
-**CPU Alarm:**\
-- Check the box for the instance
-- Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms
-- Choose create an alarm
-- Turn Alarm Notification toggle to off
-- Leave Alarm Action Off
-- Alarm thresholds:
-  - Type of data: CPU utilization
-  - Alarm When: >=
-  - Percent: 70
-  - Consecutive Period: 1
-  - Period: 5 Minutes
-  - Alert Name: [InstanceName]CPUUtilizationAlarm
+**Step 2:**\
+Navigate to the instances page in the left navigation pane.
+<br>  
+
+
+**Step 3:**\
+For this project, we will configure CloudWatch alarms for the Database instance. The alarms will be for CPU utilization, Network In traffic, Network Out traffic, and CPU Credit Usage. Instructions for each are lister below:\
+### <inst>**CPU Alarm:**</ins>\
+**Step 1:Check the box for the database instance\
+
+**Step 2:** Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms\
+
+**Step 3:** Choose create an alarm\
+
+**Step 4:** Turn Alarm Notification toggle to off\
+
+**Step 5:** Leave Alarm Action Off\
+
+**Step 6:** Set alarm thresholds:
+- Type of data: CPU utilization
+- Alarm When: >=
+- Percent: 70
+- Consecutive Period: 1
+- Period: 5 Minutes
+- Alert Name: DatabaseCPUUtilizationAlarm
 <br>  
 
 **NetworkIn Alarm:**\
-- Check the box for the instance
-- Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms
-- Choose create an alarm
-- Turn Alarm Notification toggle to off
-- Leave Alarm Action Off
-- Alarm thresholds:
-  - Type of data: Network in
-  - Alarm When: >=
-  - Bytes: 100000
-  - Consecutive Period: 1
-  - Period: 5 Minutes
-  - Alert Name: [InstanceName]NetworkInAlarm
+**Step 1:**Check the box for the database instance\
+
+**Step 2:** Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms\
+
+**Step 3:** Choose create an alarm\
+
+**Step 4:** Turn Alarm Notification toggle to off\
+
+**Step 5:** Leave Alarm Action Off\
+
+**Step 6:** Set alarm thresholds:
+- Type of data: Network in
+- Alarm When: >=
+- Bytes: 100000
+- Consecutive Period: 1
+- Period: 5 Minutes
+- Alert Name: DatabaseNetworkInAlarm
 <br>  
 
-**NetworkOut Alarm:**\
-- Check the box for the instance
-- Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms
-- Choose create an alarm
-- Turn Alarm Notification toggle to off
-- Leave Alarm Action Off
-- Alarm thresholds:
-  - Type of data: Network out
-  - Alarm When: >=
-  - Bytes: 100000
-  - Consecutive Period: 1
-  - Period: 5 Minutes
-  - Alert Name: [InstanceName]NetworkOutAlarm
+### **NetworkOut Alarm:**\
+**Step 1:** Check the box for the database instance\
+
+**Step 2:** Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms\
+
+**Step 3:** Choose create an alarm\
+
+**Step 4:** Turn Alarm Notification toggle to off\
+
+**Step 5:** Leave Alarm Action Off\
+
+**Step 6:** Set alarm thresholds:
+- Type of data: Network out
+- Alarm When: >=
+- Bytes: 100000
+- Consecutive Period: 1
+- Period: 5 Minutes
+- Alert Name: DatabaseNetworkOutAlarm
 <br>  
 
-**CPU Credit Alarm:**\
-- Check the box for the instance
-- Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms
-- Choose create an alarm
-- Turn Alarm Notification toggle to off
-- Leave Alarm Action Off
-- Alarm thresholds:
-  - Type of data: CPU credit usage
-  - Alarm When: >=
-  - Count: 5
-  - Consecutive Period: 1
-  - Period: 5 Minutes
-  - Alert Name: [InstanceName]CPUCreditUsageAlarm
+### **CPU Credit Alarm:**\
+**Step 1:** Check the box for the database instance\
+
+**Step 2:** Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms\
+
+**Step 3:** Choose create an alarm\
+
+**Step 4:** Turn Alarm Notification toggle to off\
+
+**Step 5:** Leave Alarm Action Off\
+
+**Step 6:** Set alarm thresholds:
+- Type of data: CPU credit usage
+- Alarm When: >=
+- Count: 5
+- Consecutive Period: 1
+- Period: 5 Minutes
+- Alert Name: DatabaseCPUCreditUsageAlarm
 <br>  
+
+## Part 2 CloudWatch Screenshots:
+### <ins>Cloudwatch Dashboard Screenshot</ins>
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/5f1bcb65-c110-4a1d-96f6-18bb236b8e6d" width="400">
+<br>  
+
+### <ins>Cloudwatch All Alerts Screenshot</ins>
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/38445312-00b6-497e-9997-9ab1c6480268" width="400">
+<br>  
+
+### <ins>Cloudwatch CPU Utilization AlertScreenshot</ins>
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/142e832a-5071-4212-9a78-ae731c849a3e" width="400">
+<br>  
+
+### <ins>Cloudwatch Network In Alert Screenshot</ins>
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/f6421575-887f-4f2f-9aa4-ecffac7b5cac" width="400">
+<br>  
+
+### <ins>Cloudwatch Network Out Alert Screenshot</ins>
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/53eb780c-183c-4a1a-9ac8-185796554c78" width="400">
+<br>  
+
+### <ins>Cloudwatch CPU Credit Usage Alert Screenshot</ins>
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/ef368a3d-e3bf-4139-ab77-b438c9982295" width="400">
+<br>
+
+***
 
 ## Configure Cloudtrail:
 
@@ -1217,31 +1275,40 @@ On the left pane, click Dashboard.
 Click “Create Trail” in the Trails pane.
 <br>  
 
-**Name the trail “FinalManagementInsightTrail”**
+**Step 4:**\
+Name the trail “FinalManagementInsightTrail”
 <br>  
 
-**Select Create new S3 Bucket**
+**Step 5:**\
+Select the option to Create new S3 Bucket
 <br>  
 
-**In the dialogue box for trail log and bucket folder, enter “finalbucketforcloudtraillogs”**
+**Step 6:**\
+In the dialogue box for trail log and bucket folder, enter “finalbucketforcloudtraillogs”
 <br>  
 
-**Uncheck the enabled box for Log file SSE-KMS encryption(so we can see the logs).**
+**Step 7:**\
+Uncheck the enabled box for Log file SSE-KMS encryption(so we can see the logs).
 <br>  
 
-**Select New under Customer managed AWS KMS key**
+**Step 8:**\
+Select New under Customer managed AWS KMS key
 <br>  
 
-**For the AWS KMS alias, type “SYS360-Final-KMS”**
+**Step 9:**\
+For the AWS KMS alias, type “SYS360-Final-KMS”
 <br>  
 
-**Leave Additional settings as default**
+**Step 10:**\
+Leave Additional settings as default
 <br>  
 
-**DO NOT Enable Cloudwatch logs**
+**Step 11:**\
+DO NOT Enable Cloudwatch logs
 <br>  
 
-**Add two tags with the following values**
+**Step 12:**\
+Add two tags with the following values
 - Tag 1
   - Key: Compliance
   - Value: Auditing
@@ -1250,34 +1317,63 @@ Click “Create Trail” in the Trails pane.
   - Value: Complete
 <br>  
 
-**Click Next**
+**Step 13:**\
+Click Next
 <br>  
 
-**In the Events pane, select Management Events and Insight Events**
+**Step 14:**\
+In the Events pane, select Management Events and Insight Events
 <br>  
 
-**In the Management Events pane, choose Read and Write for API activity**
+**Step 15:**\
+In the Management Events pane, choose Read and Write for API activity
 <br>  
 
-**In the Insight Events pane, choose API call rate and API error rate under Insight Types**
+**Step 16:**\
+In the Insight Events pane, choose API call rate and API error rate under Insight Types
 <br>  
 
-**Click next**
+**Step 17:**\
+Click next
 <br>  
 
-**Read over the review and edit page and click “Create trail”**
-<br>  
-
-**My Trail:**
+**Step 18:**\
+Read over the review and edit page and click “Create trail”
 <br>  
 
 **Viewing the Trails:**
-- In the left pane of the cloudtrail console, select Trails
-- Find the FinalManagementInsightTrail trail, and in the S3 Bucket column, select the name of the S3 bucket(finalbucketforcloudtraillogs)
-- To view management logs, click the “Cloudtrail/” object. To view the insight logs, click the “CloudTrail-Insight/” object.
+**Step 1:**\
+In the left pane of the cloudtrail console, select Trails
 <br>  
 
-**Cloudtrail Logs:**
+**Step 2:**\
+Find the FinalManagementInsightTrail trail, and in the S3 Bucket column, select the name of the S3 bucket(finalbucketforcloudtraillogs)
 <br>  
 
-**Insight Logs:**
+**Step 3:**\To view management logs, click the “Cloudtrail/” object. To view the insight logs, click the “CloudTrail-Insight/” object.
+<br>  
+> 💡 Logs can be downloaded and viewed using a text editor or JSON formatter.
+
+### Management Event Logs and Insight explanation:
+The Cloudtrail management logs will show any management events that occurred in AWS. These event include but are not limited to API calls, VPC creations, Subnet creations, and Cloudtrail creations.The Cloudtrail insights report anomolous activity found in logs. If something that isn't normal or expected happens, then this is reported by cloudtrail insights.
+
+## Part 2 CloudTrail Screenshots:
+
+### <ins>**My CloudTrail Trail**:</ins>
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/1ca74975-8c89-486a-a243-3b6d94526968" width="400">
+<br>
+
+
+### <ins>**My CloudTrail Logs**:</ins>
+The screenshot below shows some of the logs how they appear in AWS:\
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/f85952ea-baba-4ba2-961f-434f3902fee3" width="400">
+<br>  
+
+The screenshot below shows the contents of a management event log. This log shows the creation of an AWS bucket and related information such as the user, created bucket name, region, and other info. Some of the important information is highlighted:\
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/a43b1e8e-ed05-4a65-a612-99bf9de5d108" width="400">
+<br>  
+
+### <ins>**Cloudtrail Insights**:</ins>
+Since there is no anomalous behavior, there are no cloudtrail insights recorded\
+<img src="https://github.com/Zacham17/my-tech-journal/assets/70924115/5b5d45e4-0612-4297-a8dd-596df6d25ab4" width="400">
+
