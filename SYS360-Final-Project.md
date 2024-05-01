@@ -7,16 +7,21 @@ Part one of this project involves networking configuration and the building of t
 ## VPC Creation
 **Step 1:**\
 From the VPC console, select create VPC
+<br>  
 
 
 **Step 2:**\
 Add the following details:
 - **Name:** ```ZMorrisFinalVPC```
 - **IPv4 CIDR:** ```10.10.0.0/16```
+<br>  
+
 
 
 **Step 3:**\
 Click Create VPC to create the VPC.
+<br>  
+
 
 
 ## Adding Subnets
@@ -33,16 +38,24 @@ Set the following details for the VPC:
 - **Availability Zone:** ```us-east-1a```
 - **IPv4 CIDR block:** ```10.10.0.0/16```
 - **IPv4 subnet CIDR block:** ```10.10.10.0/24```
+<br>  
+
 
 **Step 2:**\
 Click Create Subnet to create the subnet
+<br>  
+
 
 ### **For Private Subnet:**
 **Step 1:**\
 Select Create Subnet
+<br>  
+
 
 **Step 2:**\
 For the VPC ID choose ```ZMorrisFinalVPC```:
+<br>  
+
 
 **Step 3:**\
 Set the following details for the Subnet:
@@ -50,36 +63,56 @@ Set the following details for the Subnet:
 - **Availability Zone:** ```us-east-1b```
 - **IPv4 CIDR block:** ```10.10.0.0/16```
 - **IPv4 subnet CIDR block:** ```10.10.15.0/24```
+<br>  
+
 
 **Step 4:**\
 Click Create Subnet to create the subnet
+<br>  
+
 
 
 ## Internet Gateways Configuration:
 **Step 1:**\
 In the left pane, click “Internet Gateways”
+<br>  
+
 
 **Step 2:**\
 Click Create Internet Gateway
+<br>  
+
 
 **Step 3:**\
 Set the Name Tag: ```ZMorrisFinalIGW```
+<br>  
+
 
 **Step 4:**\
 Click “Create Internet Gateway” to create the IGW.
+<br>  
+
 
 
 ## Attach IGW to VPC:
 **Step 1:**\
 Select the “ZMorrisFinalIGW” Internet Gateway from the list
+<br>  
+
 
 **Step 2:**\
 Select Actions > Attach to VPC
+<br>  
+
 
 **Step 3:**\
 Choose the VPC with ZMorrisFinalVPC in the name
+<br>  
+
 
 **Step 4:**\Click “Attach Internet Gateway”
+<br>  
+
 
 
 
@@ -87,31 +120,43 @@ Choose the VPC with ZMorrisFinalVPC in the name
 
 **Step 1:**\
 Click Route Tables in the left pane
+<br>  
+
 
 ### **Public Route Table:**
 **Step 1:**\
 Click Create Route Table
+<br>  
+
 
 **Step 2:**\
 Add Details to the route table:
 - **Name Tag:** ```FinalPublicRouteTable```
 - **VPC:** Select ```ZMorrisFinalVPC``` from the list
+<br>  
+
 
 **Step 3:**\
 Click Create Route Table
+<br>  
+
 
 ### **Private Route Table:**
 **Step 1:**\
 Click Create Route Table
+<br>  
+
 
 **Step 2:**\
 Add Details:
 - **Name Tag:** ```FinalPrivateRouteTable```
 - **VPC:** Select ```ZMorrisFinalVPC``` from the list
+<br>  
+
 
 **Step 3:**\
 Click Create Route Table
-
+<br>  
 
 
 
@@ -121,373 +166,635 @@ The following section explains how to configure subnet associations for both the
 ### Public:
 **Step 1:**\
 In the Route tables list, check the box for the PublicRouteTable
+<br>  
+
 
 **Step 2:**\
 In the bottom pane, select the subnet associations tab, and click Edit Subnet Associations
+<br>  
+
 
 **Step 3:**\
 Select “FinalSubnetPublic” from the list, and click Save Associations.
+<br>  
+
 
 ### Private:
 **Step 1:**\
 In the Route tables list, check the box for the PrivateRouteTable
+<br>  
+
 
 **Step 2:**\
 In the bottom pane, select the subnet associations tab, and click Edit Subnet Associations
+<br>  
+
 
 **Step 3:**\
 Select “FinalSubnetPrivate” from the list, and click Save Associations.
+<br>  
+
 
 
 ## Allow Internet traffic to the VPC:
 **Step 1:**\
 Select the Public Route table from the list, go to the routes tab, and select edit routes
+<br>  
+
 
 **Step 2:**\
 Click Add Route
+<br>  
+
 
 **Step 3:**\
 Specify the following values:
 - **Destination:** ```0.0.0.0/0```
 - **Target:** Select Internet Gateway from the dropdown menu and choose the ```ZMorrisFinalIGW``` option from the list.
+<br>  
+
 
 **Step 4:**\
 Click Save Changes
+<br>  
+
 
 
 ## Create Elastic IPs
 
 **Step 1:**\
 Go to the EC2 Console
+<br>  
+
 
 **Step 2:**\
 In the left pane, click Elastic IP addresses
+<br>  
+
 
 **Step 3:**\
 Click Allocate Elastic IP Address
 > 💡 Make sure us-east-1 is selected at the border group
+<br>  
+
 
 **Step 4:**\
 For the tags, add a tag with the following info:
 - **Key:** Name
 - **Value:** WebElasticIP
+<br>  
+
 
 **Step 5:**\
 Click Allocate Elastic IP Address
+<br>  
+
 
 **Step 6:**\
 Add another Elastic IP. Start by clicking "Allocate Elastic IP address".
+<br>  
+
 
 **Step 7:**\Make sure us-east-1 is selected at the border group
+<br>  
+
 
 **Step 8:**\
 For the tags, add a tag with the following info:
 - **Key:** Name
 - **Value:** JumpboxElasticIP
+<br>  
+
 
 
 ## Create a NAT Gateway for the Public Subnet
 **Step 1:**\
 Go to the VPC Console in AWS
+<br>  
+
 
 **Step 2:**\
 In the left pane, click NAT gateways
+<br>  
 
-**Step 1:**\Click Create NAT Gateway
 
-Name: FinalNATGateway
-Subnet: FinalSubnetPublic
+**Step 3:**\
+Click Create NAT Gateway
+<br>  
+
+
+**Step 4:**\
+Use the following details:
+- **Name:** ```FinalNATGateway```
+- **Subnet:** ```FinalSubnetPublic```
+<br>  
+
+
+**Step 5:**\
 Click “Allocate Elastic IP”
+<br>  
 
-Click Create NAT Gateway.
+
+**Step 6:**\
+Click "Create NAT Gateway".
+<br>  
 
 
-Updating Private Subnet Routing Table to use NAT Gateway:
+
+## Updating Private Subnet Routing Table to use NAT Gateway:
+**Step 1:**\
 Click Route tables in the left pane
+<br>  
 
+
+**Step 2:**\
 Click the check box for FinalPrivateRouteTable
+<br>  
 
+
+**Step 3:**\
 In the bottom pane, go to the routes tab and click edit routes.
+<br>  
 
+
+**Step 4:**\
 Click Add Route
+<br>  
 
+
+**Step 5:**\
 Set the following options:
-Destination: 0.0.0.0/0
-Target: Select NAT Gateway from the dropdown menu to select the NAT Instance id #
+- **Destination:** ```0.0.0.0/0```
+- **Target:** Select NAT Gateway from the dropdown menu to select the NAT Instance id #
+<br>  
+
 
 
 
 ## Security Groups:
-In the EC2 or VPC console, select Security groups from the left pane
+In the EC2 or VPC console, select Security groups from the left pane. From here, we will set up a security group for each instance.
 
 ### Web Security Group:
+**Step 1:**\
 Click Create security group
+<br>  
 
+
+**Step 2:**\
 Enter Details:
-	Security Group Name: WebSecurityGroup
-	VPC Info: ZMorrisFinalVPC
-
-Inbound Rules:
-Rule 1
-Type: HTTP
-Source Type: Anywhere-IPv4
-
-Rule 2
-Type: SSH
-Source Type: Custom
-Source: 10.0.0.30/32
+- **Security Group Name:** ```WebSecurityGroup```
+- **VPC Info:** ```ZMorrisFinalVPC```
+<br>  
 
 
+**Step 3:**\
+Set Inbound Rules:
+<br>  
+
+
+- **Rule 1**
+  - Type: HTTP
+  - Source Type: Anywhere-IPv4
+
+- **Rule 2**
+  - Type: SSH
+  - Source Type: Custom
+  - Source: ```10.0.0.30/32```
+
+<br>  
+
+
+**Step 4:**\Click Create security group
+<br>  
+
+
+
+
+### Jumpbox Security Group:
+**Step 1:**\
 Click Create security group
+<br>  
 
 
-
-
-
-
-
-
-
-### Jump Security Group:
-Click Create security group
-
+**Step 2:**\
 Enter Details:
-	Security Group Name: JumpSecurityGroup
-	VPC Info: ZMorrisFinalVPC
+- **Security Group Name:** ```JumpSecurityGroup```
+- **VPC Info:** ```ZMorrisFinalVPC```
+<br>  
 
-Inbound Rules:
-Rule 2
-Type: SSH
-Source Type: Source Type: Anywhere-IPv4
 
-Click Create security group
+**Step 3:**\
+Create Inbound Rules:
+- **Rule 1**
+  - Type: SSH
+  - Source Type: Source Type: Anywhere-IPv4
+<br>  
 
+
+**Step 4:**\Click Create security group
+<br>  
 
 
 
 ### Database Security Group
+**Step 1:**\
 Click Create security group
+<br>  
 
+
+**Step 2:**\
 Enter Details:
-	Security Group Name: DBSecurityGroup
-	VPC Info: ZMorrisFinalVPC
+- **Security Group Name:** ```DBSecurityGroup```
+- **VPC Info:** ```ZMorrisFinalVPC```
+<br>  
 
-Inbound Rules:
-Rule 1
+
+**Step 1:**\Inbound Rules:
+- **Rule 1**
 Type: SSH
-Source Type: Custom
-Source: 10.10.10.30/32
-Rule 2
-Type: Custom
-Protocol: TCP
-Port Range: 3306
-Source Type: Custom
-Source: 10.10.10.25/32
+  - Source Type: Custom
+  - Source: ```10.10.10.30/32```
+- **Rule 2**
+  - Type: Custom
+  - Protocol: TCP
+  - Port Range: 3306
+  - Source Type: Custom
+  - Source: ```10.10.10.25/32```
+<br>  
 
 
+
+**Step 4:**\
 Click Create security group
-
+<br>  
 
 
 
 ## Create Instances:
+**Step 1:**\
 Go to the EC2 Console
+<br>  
 
+
+**Step 2:**\
 In the left pane, click Instances
 
+The next subsections outline how to create each instance.
 
-### Web Server Instance
+
+### Create Web Server Instance
+**Step 1:**\
 Click Launch Instance
+<br>  
 
+
+**Step 2:**\
 Change Details:
-Name: FinalEC2Web
-OS Image: Amazon Linux 2 AMI(HVM) Free Tier Eligible
-Instance Type: t2.micro
-Keypair: ZM_funkey
+- **Name:** FinalEC2Web
+- **OS Image:** Amazon Linux 2 AMI(HVM) Free Tier Eligible
+- **Instance Type:** t2.micro
+- **Keypair:** ZM_funkey
+<br>  
 
+
+**Step 3:**\
 Under Network Settings:
-	VPC: ZMorrisFinalVPC
-	Subnet: FinalSubnetPublic
-	Auto-assign public IP: Disable
-	Security Group: WebSecurity group
+- **VPC:** ZMorrisFinalVPC
+- **Subnet:** FinalSubnetPublic
+- **Auto-assign public IP:** Disable
+- **Security Group:** WebSecurity group
+<br>  
 
+
+**Step 4:**\
 Under Advanced Network Configuration:
-	Primary IP: 10.10.10.25
-	
+- **Primary IP:** 10.10.10.25
+> 💡 This sets the private IP
+<br>  
 
+
+
+**Step 5:**\
 Click Launch Instance
+<br>  
 
 
-### Jump Box Instance
+
+### Create Jump Box Instance
+**Step 1:**\
 Click Launch Instance
+<br>  
 
+
+**Step 2:**\
 Change Details:
-Name: FinalEC2Jump
-OS Image: Amazon Linux 2 AMI(HVM) Free Tier Eligible
-Instance Type: t2.micro
-Keypair: ZM_funkey
+- **Name:** FinalEC2Jump
+- **OS Image:** Amazon Linux 2 AMI(HVM) Free Tier Eligible
+- **Instance Type:** t2.micro
+- **Keypair:** ZM_funkey
+<br>  
 
+
+**Step 3:**\
 Under Network Settings:
-	VPC: ZMorrisFinalVPC
-	Subnet: FinalSubnetPublic
-Auto-assign public IP: Disable
-	Security Group: JumpSecurity group
+- **VPC:** ZMorrisFinalVPC
+- **Subnet:** FinalSubnetPublic
+- **Auto-assign public IP:** Disable
+- **Security Group:** JumpSecurity group
+<br>  
 
+
+**Step 4:**\
 Under Advanced Network Configuration:
-	Primary IP: 10.10.10.30
+- **Primary IP:** 10.10.10.30
+> 💡 This sets the private IP
+<br>  
 
+
+**Step 5:**\
 Click Launch Instance
+<br>  
+
 
 
 
 ### Database Instance
+**Step 1:**\
 Click Launch Instance
+<br>  
 
+
+**Step 2:**\
 Change Details:
-Name: FinalEC2Database
-OS Image: Amazon Linux 2 AMI(HVM) Free Tier Eligible
-Instance Type: t2.micro
-Keypair: ZM_funkey
+- **Name:** FinalEC2Database
+- **OS Image:** Amazon Linux 2 AMI(HVM) Free Tier Eligible
+- **Instance Type:** t2.micro
+- **Keypair:** ZM_funkey
+<br>  
 
+
+**Step 3:**\
 Under Network Settings:
-	VPC: ZMorrisFinalVPC
-	Subnet: FinalSubnetPrivate
-	Auto-assign public IP: Disable
-	Security Group: DBSecurity group
+- **VPC:** ZMorrisFinalVPC
+- **Subnet:** FinalSubnetPrivate
+- **Auto-assign public IP:** Disable
+- **Security Group:** DBSecurity group
+<br>  
 
+
+**Step 4:**\
 Under Advanced Network Configuration:
-	Primary IP: 10.10.15.60
+- **Primary IP:** 10.10.15.60
+> 💡 This sets the private IP
+<br>  
 
 
+**Step 5:**\
 Click Launch Instance
+<br>  
+
 
 
 
 ## Associate Elastic IPs
+**Step 1:**\
 In the left pane, select Elastic IPs
+<br>  
 
+
+**Step 2:**\
 Check the box for the Elastic IP for the Web Instance(WebElasticIP)
+<br>  
 
+
+**Step 3:**\
 Click Actions > Associate Elastic IP Address
+<br>  
 
-	Resource Type: Instance
-	Instance: Select the FinalEC2Web instance from the list
-	Private IP Address: Select 10.10.10.25 from the list
 
+**Step 4:**\
+Set the following details
+- **Resource Type:** Instance
+- **Instance:** Select the FinalEC2Web instance from the list
+- **Private IP Address:** Select 10.10.10.25 from the list
+<br>  
+
+
+**Step 5:**\
 Click Associate
+<br>  
+
+
+**Step 6:**\
 Check the box for the Elastic IP for the Jumpbox Instance(JumpboxElasticIP)
+<br>  
 
+
+**Step 7:**\
 Click Actions > Associate Elastic IP Address
+<br>  
 
-	Resource Type: Instance
-	Instance: Select the FinalEC2Web instance from the list
-	Private IP Address: Select 10.10.10.30 from the list
 
+**Step 8:**\
+Set the following details	
+- **Resource Type:** Instance
+- **Instance:** Select the FinalEC2Jump instance from the list
+- **Private IP Address:** Select 10.10.10.30 from the list
+<br>  
+
+
+**Step 9:**\
 Click Associate
+<br>  
+
 
 
 
 ## Configure EC2-Web and EC2-MySQL as a LAMP Stack
+This section explains the process of configuring the LAMP stack and shows the commands used..
 
 ### EC2 Web: Install Apache and PHP
 
+**Step 1:**\
 SSH Into the EC2-Web Instance
+<br>  
 
+
+**Step 2:**\
 Update Packages
+```
 [ec2-user ~]$ sudo yum update -y
+```
+<br>  
 
+
+**Step 3:**\
 Install Apache:
+```
 [ec2-user ~]$ sudo yum install httpd
+```
+<br>  
 
 
+
+**Step 4:**\
 Install PHP:
+```
 [ec2-user ~]$ sudo amazon-linux-extras install -y php7.2
+```
+<br>  
 
+
+**Step 5:**\
 Start and Enable Apache:
+```
 [ec2-user ~]$ sudo systemctl start httpd
+```
+```
 [ec2-user ~]$ sudo systemctl enable httpd
-
+```
+<br>  
 
 
 
 ### EC2 Database: Install MariaDB for MySQL
 
+**Step 1:**\
 Update Packages
+```
 [ec2-user ~]$ sudo yum update -y
+```
+<br>  
 
+
+**Step 2:**\
 Install Mariadb and PHP
+```
 [ec2-user ~]$ sudo amazon-linux-extras install -y lamp-mariadb10.2-php7.2 php7.2
+```
+<br>  
 
+
+**Step 3:**\
 Install MariaDB server:
+```
 [ec2-user ~]$ sudo yum install -y mariadb-server
+```
+<br>  
 
 
-
-
-
-
+**Step 4:**\
 Start the MariaDB Server:
+```
 [ec2-user ~]$ sudo systemctl start mariadb
+```
+<br>  
 
 
+**Step 5:**\
 Run a Secure Installation of MySQL
+```
 [ec2-user ~]$ sudo mysql_secure_installation
+```
+
+- When prompted, type a password for the root account, which by default is blank, so you can press enter
+- Type Y to set a password, and type a secure password twice. . Make sure to store this password in a safe place.
+- Type Y to remove the anonymous user accounts.
+- Type Y to disable the remote root login.
+- Type Y to remove the test database.
+- Type Y to reload the privilege tables and save your changes.
+<br>  
 
 
-When prompted, type a password for the root account.
-Type the current root password. By default, the root account does not have a password set. Press Enter.
-Type Y to set a password, and type a secure password twice. . Make sure to store this password in a safe place.
-Type Y to remove the anonymous user accounts.
-Type Y to disable the remote root login.
-Type Y to remove the test database.
-Type Y to reload the privilege tables and save your changes.
-
- Set the MariaDB server to start at every boot, type the following command.
+**Step 6:**\
+Set the MariaDB server to start at every boot, type the following command.
+```
 [ec2-user ~]$ sudo systemctl enable mariadb
+```
+<br>  
 
 
+**Step 7:**\
 Login to database as root user:
+```
 [ec2-user ~]$ mysql -u root -p
+```
+<br>  
 
 
+**Step 8:**\
 Create a user for wordpress:
+```
 MariaDB [(none)]> CREATE USER 'wordpressuser'@'10.10.10.25' IDENTIFIED BY 'password';
+```
+<br>  
 
+
+**Step 9:**\
 Create a database for wordpress:
+```
 MariaDB [(none)]> CREATE DATABASE wordpressdb;
+```
+<br>  
 
+
+**Step 10:**\
 Grant Privileges to Wordpress User:
+```
 MariaDB [(none)]> GRANT ALL PRIVILEGES ON wordpressdb.* TO 'wordpressuser'@'10.10.10.25' IDENTIFIED BY 'password';
+```
+<br>  
 
 
-
-
+**Step 11:**\
 Update Privilege Changes:
+```
 MariaDB [(none)]> FLUSH PRIVILEGES;
+```
+<br>  
 
 
+**Step 12:**\
 Exit MySQL:
+```
 MariaDB [(none)]> exit
-
+```
 
 
 ### EC2 Web: Install Wordpress
 
+**Step 1:**\
 Install Wordpress:
+```
 [ec2-user ~]$ wget https://wordpress.org/latest.tar.gz
+```
+<br>  
 
+
+**Step 2:**\
 Unzip the Wordpress Download:
+```
 [ec2-user ~]$ tar -xzvf latest.tar.gz
+```
+<br>  
 
 
+**Step 3:**\
 Copy the Wordpress Config:
+```
 [ec2-user ~]$ cp wordpress/wp-config-sample.php wordpress/wp-config.php
+```
+<br>  
 
+
+**Step 4:**\
 Edit wp-config.php file:
+```
 [ec2-user ~]$ nano wordpress/wp-config.php
+```
 
-
-Change config settings:
+Change config settings in the wp-config.php file my changing the following code.
+```
 // ** MySQL settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
 define('DB_NAME', 'wordpressdb');
@@ -500,76 +807,154 @@ define('DB_PASSWORD', 'password');
 
 /** Database hostname */
 define( 'DB_HOST', '10.10.15.60' );
-
+```
 
 Go to this link to generate salts for the Authentication keys and salts:
 https://api.wordpress.org/secret-key/1.1/salt/ 
 
-Paste the content in the section of wp-content.php that looks like this.\
+
+Paste the content generated by the link in the section of wp-config.php that looks like this.\
 ![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/1c9e9a6f-4a5b-48ea-b194-3146cfed78e6)
+<br>  
 
 
-
+**Step 5:**\
 Copy the contents of the wordpress directory to /var/www/html/
+```
 [ec2-user ~]$ sudo cp -r wordpress/* /var/www/html/
+```
+<br>  
 
 
+**Step 6:**\
 Edit httpd.conf
+```
 [ec2-user ~]$ sudo nano /etc/httpd/conf/httpd.conf
+```
 
-Find the section that starts with <Directory "/var/www/html">. Change the AllowOverride None line in the above section to read AllowOverride All
+Find the section that starts with <Directory "/var/www/html">. Change the ```AllowOverride None``` line in the above section to read ```AllowOverride All```
+<br>  
 
 
+
+**Step 7:**\
 Install php dependency:
+```
 [ec2-user ~]$ sudo yum install php-gd
+```
+<br>  
 
+
+**Step 8:**\
 Change file Permissions:
-Grant file ownership of /var/www and its contents to the apache user.
 
+Grant file ownership of /var/www and its contents to the apache user.
+```
 [ec2-user ~]$ sudo chown -R apache /var/www
+```
+<br>  
 
 Grant group ownership of /var/www and its contents to the apache group.
-
-
+```
 [ec2-user ~]$ sudo chgrp -R apache /var/www
+```
+<br>  
 
 Change the directory permissions of /var/www and its subdirectories to add group write permissions and to set the group ID on future subdirectories.
+```
 [ec2-user ~]$ sudo chmod 2775 /var/www 
+```
+```
 [ec2-user ~]$ find /var/www -type d -exec sudo chmod 2775 {} \;
+```
+<br>  
 
 Recursively change the file permissions of /var/www and its subdirectories to add group write permissions.
+```
 [ec2-user ~]$ find /var/www -type f -exec sudo chmod 0664 {} \;
+```
+<br>  
 
 
+**Step 9:**\
 Restart Apache:
+```
 [ec2-user ~]$ sudo systemctl restart httpd
+```
+<br>  
 
 
+**Step 10:**\
 In a browser, navigate to the web server public IP address. You should see a wordpress page to finish installation:
 
 
 Fill in the Information to finish installation:
+- Site Title: ZMorrisFinalSite
+- Username: zmorriswpadmin
+- Password: F1n4lW0rd_P4$$
+- Your Email: Provide an email address
+- Check “Discourage search engines from indexing this site”
+<br>  
 
-Site Title: ZMorrisFinalSite
-Username: zmorriswpadmin
-Password: F1n4lW0rd_P4$$
-Your Email: Provide an email address
-Check “Discourage search engines from indexing this site”
 
+**Step 11:**\
 Click “Install WordPress”. You should see a Success page. Click “Log In” and use the credentials you just made to log in
 
-You should see a wordpress dashboard when you log in.
+You should see a wordpress dashboard when you log in. It should look like the following screenshot:\
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/bdbb2eae-7ab3-4975-aa8b-dc737232acac)
+<br>  
 
 
 
-For Testing:
+### For Testing:
 On the Web Server and the jumpbox, install “nc”
 
+**Test 1:**\
 Nc from Web Server to Database on tcp/3306(should be successful)
+```
 [ec2-user ~]$ nc -v -z 10.10.15.60 3306
+```
+<br>  
 
+
+**Test 2:**\
 Nc from Jump Box to Database on tcp/3306(Should Fail)
+```
 [ec2-user ~]$ nc -v -z 10.10.15.60 3306
+```
+<br>  
+
+
+## Screenshot Deliverables for Part 1:
+
+### Wordpress Site and Admin Page
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/1b76016e-23bb-4e5f-b411-779ac6c72494)
+
+### Successful netcat to Database Server on tcp/3306 from Web Server
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/ea0a110d-36d1-47ae-af85-f25518325105)
+
+### Unsuccessful netcat to Database server on tcp/3306 from Jumpbox
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/e3f760c7-0afe-40bb-9483-526a88b5c106)
+
+### Successful SSH from Jumpbox to Database
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/127750d7-411d-4c98-b85c-ad284cc46219)
+
+### Unsuccessful SSH from Web Server to Database
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/3afbb696-edd1-4f34-b908-2df5e4a83dcb)
+
+### Web Security Group Information
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/00371d9f-79b4-4d66-b972-d2d2e2a82cc7)
+
+### Database Security Group Information
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/ecb4394a-a409-44fc-8124-a38c6145291f)
+
+### Jumpbox Security Group Information
+![image](https://github.com/Zacham17/my-tech-journal/assets/70924115/9266439c-19f0-4a71-9cc7-c95f3048d07c)
+
+
+
+***
+
 
 # Part 2 - Incorporating CloudWatch and CloudTrail
 Part two of this project involves...
