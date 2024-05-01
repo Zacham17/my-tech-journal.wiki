@@ -1154,7 +1154,8 @@ Navigate to the instances page in the left navigation pane.
 
 **Step 3:**\
 For this project, we will configure CloudWatch alarms for the Database instance. The alarms will be for CPU utilization, Network In traffic, Network Out traffic, and CPU Credit Usage. Instructions for each are lister below:\
-### <inst>**CPU Alarm:**</ins>\
+
+### <inst>**CPU Alarm:**</ins>
 **Step 1:Check the box for the database instance\
 
 **Step 2:** Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms\
@@ -1174,7 +1175,7 @@ For this project, we will configure CloudWatch alarms for the Database instance.
 - Alert Name: DatabaseCPUUtilizationAlarm
 <br>  
 
-**NetworkIn Alarm:**\
+### <ins>**NetworkIn Alarm:**<ins>
 **Step 1:**Check the box for the database instance\
 
 **Step 2:** Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms\
@@ -1194,7 +1195,7 @@ For this project, we will configure CloudWatch alarms for the Database instance.
 - Alert Name: DatabaseNetworkInAlarm
 <br>  
 
-### **NetworkOut Alarm:**\
+### **NetworkOut Alarm:**
 **Step 1:** Check the box for the database instance\
 
 **Step 2:** Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms\
@@ -1214,7 +1215,7 @@ For this project, we will configure CloudWatch alarms for the Database instance.
 - Alert Name: DatabaseNetworkOutAlarm
 <br>  
 
-### **CPU Credit Alarm:**\
+### **CPU Credit Alarm:**
 **Step 1:** Check the box for the database instance\
 
 **Step 2:** Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms\
@@ -1341,7 +1342,7 @@ Click next
 Read over the review and edit page and click “Create trail”
 <br>  
 
-**Viewing the Trails:**
+<ins>**Viewing the Trails:**</ins>
 **Step 1:**\
 In the left pane of the cloudtrail console, select Trails
 <br>  
@@ -1354,7 +1355,7 @@ Find the FinalManagementInsightTrail trail, and in the S3 Bucket column, select 
 <br>  
 > 💡 Logs can be downloaded and viewed using a text editor or JSON formatter.
 
-### Management Event Logs and Insight explanation:
+### <ins>Management Event Logs and Insight explanation:</ins>
 The Cloudtrail management logs will show any management events that occurred in AWS. These event include but are not limited to API calls, VPC creations, Subnet creations, and Cloudtrail creations.The Cloudtrail insights report anomolous activity found in logs. If something that isn't normal or expected happens, then this is reported by cloudtrail insights.
 
 ## Part 2 CloudTrail Screenshots:
