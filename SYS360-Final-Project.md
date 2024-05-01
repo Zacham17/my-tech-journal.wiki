@@ -971,4 +971,231 @@ Nc from Jump Box to Database on tcp/3306(Should Fail)
 
 
 # Part 2 - Incorporating CloudWatch and CloudTrail
-Part two of this project involves...
+Part two of this project involves setting up cloudwatch and cloudtrail to monitor and audit what is happening in the AWS environment.
+
+
+## Configure Cloudwatch:
+
+### Instance Metrics Configuration:
+
+**Step 1:**\
+Go to the EC2 Console
+<br>  
+
+**Step 2:**\
+Navigate to the instances page in the left navigation pane.
+<br>  
+
+**Web and DB Instances:**\
+For each instance:
+- Check the box for the instance
+- Click Actions > Monitor and Troubleshoot > Manage detailed monitoring
+- Click “Enable” Under detailed monitoring
+<br>  
+
+**Jumpbox Instance:**\
+No actions needed
+<br>  
+
+**Cloudwatch Monitors:**\
+Open the cloudwatch console
+- Choose Metrics > All Metrics in the navigation pane.
+- Click the EC2 Namespace in the bottom pane.
+- Choose Per-Instance Metrics in the bottom pane
+<br>  
+
+**CPU Utilization:**\
+In the search field, enter CPUUtilization and press enter
+- Check the boxes for all three instances (Web, Jump, and Database)
+- Above the graph that appears, click the pencil icon to rename the graph, “FinalCPUGraph”, and click apply.
+- Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
+- Set the period for Web and Database to 1 Minute.
+- Click Actions > Attach to Dashboard
+- Click Create New under the dashboard search bar.
+- Set the name to “FinalCloudWatchDashboard” and click Create
+- Click “Add to Dashboard”
+- Click Save in the top right corner to save the dashboard.
+<br>  
+
+**NetworkIn:**\
+In the search field, enter NetworkIn and press enter
+- Check the boxes for all three instances (Web, Jump, and Database) for NetworkIn 
+- Above the graph that appears, click the pencil icon to rename the graph, “FinalNetworkInGraph”, and click apply.
+- Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
+- Set the period for Web and Database to 1 Minute.
+- Click Actions > Attach to Dashboard
+- Select the “FinalCloudWatchDashboard” dashboard
+- Click “Add to Dashboard”
+- Click Save in the top right corner to save the dashboard.
+<br>  
+
+**NetworkOut:**\
+In the search field, enter NetworkOut and press enter
+- Check the boxes for all three instances (Web, Jump, and Database) for NetworkOut 
+- Above the graph that appears, click the pencil icon to rename the graph, “FinalNetworkOutGraph”, and click apply.
+- Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
+- Set the period for Web and Database to 1 Minute.
+- Click Actions > Attach to Dashboard
+- Select the “FinalCloudWatchDashboard” dashboard
+- Click “Add to Dashboard”
+- Click Save in the top right corner to save the dashboard.
+<br>  
+
+**CPUCreditUsage:**\
+In the search field, enter CPUCreditUsage and press enter
+- Check the boxes for all three instances (Web, Jump, and Database) for CPUCreditUsage
+- Above the graph that appears, click the pencil icon to rename the graph, “FinalCPUCreditUsageGraph”, and click apply.
+- Note: The graphed metrics tab can be used to change the period in which metrics are graphed.
+- Set the period for Web and Database to 1 Minute.
+- Click Actions > Attach to Dashboard
+- Select the “FinalCloudWatchDashboard” dashboard
+- Click “Add to Dashboard”
+- Click Save in the top right corner to save the dashboard.
+<br>  
+
+### Cloudwatch Alerts:
+
+**Step 1:**\
+Go to the EC2 Console
+- Navigate to the instances page in the left navigation pane.
+<br>  
+
+**For the database Instance:**\
+**CPU Alarm:**\
+- Check the box for the instance
+- Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms
+- Choose create an alarm
+- Turn Alarm Notification toggle to off
+- Leave Alarm Action Off
+- Alarm thresholds:
+  - Type of data: CPU utilization
+  - Alarm When: >=
+  - Percent: 70
+  - Consecutive Period: 1
+  - Period: 5 Minutes
+  - Alert Name: [InstanceName]CPUUtilizationAlarm
+<br>  
+
+**NetworkIn Alarm:**\
+- Check the box for the instance
+- Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms
+- Choose create an alarm
+- Turn Alarm Notification toggle to off
+- Leave Alarm Action Off
+- Alarm thresholds:
+  - Type of data: Network in
+  - Alarm When: >=
+  - Bytes: 100000
+  - Consecutive Period: 1
+  - Period: 5 Minutes
+  - Alert Name: [InstanceName]NetworkInAlarm
+<br>  
+
+**NetworkOut Alarm:**\
+- Check the box for the instance
+- Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms
+- Choose create an alarm
+- Turn Alarm Notification toggle to off
+- Leave Alarm Action Off
+- Alarm thresholds:
+  - Type of data: Network out
+  - Alarm When: >=
+  - Bytes: 100000
+  - Consecutive Period: 1
+  - Period: 5 Minutes
+  - Alert Name: [InstanceName]NetworkOutAlarm
+<br>  
+
+**CPU Credit Alarm:**\
+- Check the box for the instance
+- Click Actions > Monitor and Troubleshoot > Manage CloudWatch alarms
+- Choose create an alarm
+- Turn Alarm Notification toggle to off
+- Leave Alarm Action Off
+- Alarm thresholds:
+  - Type of data: CPU credit usage
+  - Alarm When: >=
+  - Count: 5
+  - Consecutive Period: 1
+  - Period: 5 Minutes
+  - Alert Name: [InstanceName]CPUCreditUsageAlarm
+<br>  
+
+## Configure Cloudtrail:
+
+**Step 1:**\
+Go to the Cloudtrail Console
+<br>  
+
+**Step 2:**\
+On the left pane, click Dashboard.
+<br>  
+
+**Step 3:**\
+Click “Create Trail” in the Trails pane.
+<br>  
+
+**Name the trail “FinalManagementInsightTrail”**
+<br>  
+
+**Select Create new S3 Bucket**
+<br>  
+
+**In the dialogue box for trail log and bucket folder, enter “finalbucketforcloudtraillogs”**
+<br>  
+
+**Uncheck the enabled box for Log file SSE-KMS encryption(so we can see the logs).**
+<br>  
+
+**Select New under Customer managed AWS KMS key**
+<br>  
+
+**For the AWS KMS alias, type “SYS360-Final-KMS”**
+<br>  
+
+**Leave Additional settings as default**
+<br>  
+
+**DO NOT Enable Cloudwatch logs**
+<br>  
+
+**Add two tags with the following values**
+- Tag 1
+  - Key: Compliance
+  - Value: Auditing
+- Tag 2
+  - Key: FinalProject
+  - Value: Complete
+<br>  
+
+**Click Next**
+<br>  
+
+**In the Events pane, select Management Events and Insight Events**
+<br>  
+
+**In the Management Events pane, choose Read and Write for API activity**
+<br>  
+
+**In the Insight Events pane, choose API call rate and API error rate under Insight Types**
+<br>  
+
+**Click next**
+<br>  
+
+**Read over the review and edit page and click “Create trail”**
+<br>  
+
+**My Trail:**
+<br>  
+
+**Viewing the Trails:**
+- In the left pane of the cloudtrail console, select Trails
+- Find the FinalManagementInsightTrail trail, and in the S3 Bucket column, select the name of the S3 bucket(finalbucketforcloudtraillogs)
+- To view management logs, click the “Cloudtrail/” object. To view the insight logs, click the “CloudTrail-Insight/” object.
+<br>  
+
+**Cloudtrail Logs:**
+<br>  
+
+**Insight Logs:**
