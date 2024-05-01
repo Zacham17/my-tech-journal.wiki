@@ -178,22 +178,22 @@ Click Allocate Elastic IP Address
 **Step 6:**\
 Add another Elastic IP. Start by clicking "Allocate Elastic IP address".
 
-**Step 1:**\Make sure us-east-1 is selected at the border group
+**Step 7:**\Make sure us-east-1 is selected at the border group
 
-For the tags, add a tag
-	Key: Name
-	Value: JumpboxElasticIP
-
-
-
+**Step 8:**\
+For the tags, add a tag with the following info:
+- **Key:** Name
+- **Value:** JumpboxElasticIP
 
 
 ## Create a NAT Gateway for the Public Subnet
+**Step 1:**\
 Go to the VPC Console in AWS
 
+**Step 2:**\
 In the left pane, click NAT gateways
 
-Click Create NAT Gateway
+**Step 1:**\Click Create NAT Gateway
 
 Name: FinalNATGateway
 Subnet: FinalSubnetPublic
