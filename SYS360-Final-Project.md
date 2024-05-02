@@ -1,6 +1,17 @@
 # Overview
 This final project involves building an environment in AWS using EC2 Instances, two subnets(one public, and one private), a NAT Gateway, and an Internet Gateway. This project also involves building a LAMP stack using the EC2 instances in the environment.
 
+### Quick Access Links:
+- [Part 1 - Environment Setup and LAMP Stack](https://github.com/Zacham17/my-tech-journal/wiki/SYS360-Final-Project#part-1---networking-and-lamp-stack)
+  - [Part 1 Devilerable Screenshots](https://github.com/Zacham17/my-tech-journal/wiki/SYS360-Final-Project#screenshot-deliverables-for-part-1)
+<br>  
+
+- [Part 2 - Incorporating Cloudwatch and Cloudtrail](https://github.com/Zacham17/my-tech-journal/wiki/SYS360-Final-Project#part-2---incorporating-cloudwatch-and-cloudtrail)
+  - [Part 2 - Cloudwatch Screenshots](https://github.com/Zacham17/my-tech-journal/wiki/SYS360-Final-Project#part-2-cloudwatch-screenshots)
+  - [Part 2 - Cloudtrail Screenshots](https://github.com/Zacham17/my-tech-journal/wiki/SYS360-Final-Project#part-2-cloudtrail-screenshots)
+
+
+
 # Part 1 - Networking and LAMP Stack
 Part one of this project involves networking configuration and the building of the LAMP stack. This section will involve the steps that I took to implement each aspects of the networking and LAMP Stack.
 
