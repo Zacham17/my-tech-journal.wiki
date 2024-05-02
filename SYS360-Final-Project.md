@@ -1354,7 +1354,7 @@ Click next
 Read over the review and edit page and click “Create trail”
 <br>  
 
-<ins>**Viewing the Trails:**</ins>
+<ins>**Viewing the Trails:**</ins>\
 **Step 1:**\
 In the left pane of the cloudtrail console, select Trails
 <br>  
@@ -1363,7 +1363,8 @@ In the left pane of the cloudtrail console, select Trails
 Find the FinalManagementInsightTrail trail, and in the S3 Bucket column, select the name of the S3 bucket(finalbucketforcloudtraillogs)
 <br>  
 
-**Step 3:**\To view management logs, click the “Cloudtrail/” object. To view the insight logs, click the “CloudTrail-Insight/” object.
+**Step 3:**\
+To view management logs, click the “Cloudtrail/” object. To view the insight logs, click the “CloudTrail-Insight/” object.
 <br>  
 > 💡 Logs can be downloaded and viewed using a text editor or JSON formatter.
 
